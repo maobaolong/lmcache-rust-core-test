@@ -149,7 +149,7 @@ def write_group(folder, c, trials):
     caption = [
         f"# {names[c]}\n",
         purpose[c] + ".\n",
-        "[Method and environment](../METHOD.md) · [All measurements](measurements.csv) · [Comparison CSV](results.csv) · [Raw JSON](raw/)\n",
+        "[Method and environment](../METHOD.md) · [All measurements](measurements.csv) · [Comparison CSV](results.csv) · [Raw JSON](raw/) · [Linux CPU tests and skips](tests.txt)\n",
         "Each reported value is the median across runs, with geometric means calculated from those medians. [Shared controls](../01-x-step8/raw/) are stored once. 🟢 favors the candidate, 🔴 favors the baseline. The factor shows the larger performance divided by the smaller. Percentages are positive for improvements. A dash marks unsupported comparisons, non-directional counts or undefined ratios. See [the reference archive](../01-x-step8/archive/) for the old Step 7 runs.\n",
     ]
 
@@ -177,6 +177,21 @@ def write_group(folder, c, trials):
         )
         caption.append(
             "[Alternating runs and per-pair changes](PAIRED.md) · [Why the first attempts fell short](ANALYSIS.md)\n"
+        )
+    lost = []
+    for m, a in data[c]["public"].items():
+        if not iscore(m):
+            continue
+        b = data["python"]["public"][m]
+        d = schema["public"][m][1]
+        if pct(a, b, d) < 0:
+            lost.append([display("public", m), val(a), val(b), compare(a, b, d)])
+    if lost:
+        caption.append(
+            "## Core metrics below Python\n\n"
+            + table(
+                ["Metric", names[c] + " A", "Python", names[c] + " vs Python"], lost
+            )
         )
     all_text = []
     with (folder / "results.csv").open("w", newline="") as f:

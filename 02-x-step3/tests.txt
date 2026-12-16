@@ -1,0 +1,2 @@
+SKIPPED [1] tests/v1/distributed/rust_core_contract/test_rust_dram_manager.py:121: requires CUDA DMA
+================= 151 passed, 1 skipped, 50 warnings in 3.71s ==================

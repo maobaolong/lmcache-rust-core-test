@@ -3,7 +3,8 @@
 import sys
 from pathlib import Path
 
-from report import collect, names, summarize, table
+from report import collect, names, summarize, table, compare, display, val
+from metrics import schema, pct
 
 
 def main(src, out):
@@ -11,6 +12,47 @@ def main(src, out):
         src.glob("0*-x-step*/raw/*/*/*.json")
         if (src / "01-x-step8").is_dir()
         else src.glob("*/*/*.json")
+    )
+    archive = out / "01-x-step8" / "archive"
+    if not archive.is_dir():
+        archive = Path(__file__).resolve().parents[1] / "01-x-step8" / "archive"
+    data.update(collect(archive.glob("*/*/*.json")))
+    data["matched"] = {
+        g: {r: data["step7"][g][r] for r in runs} for g, runs in data["x8"].items()
+    }
+    bb = ["history", "step7", "matched"]
+    summary = {k: summarize(data[k]) for k in ["x8", *bb]}
+    rows = []
+    for g, measures in summary["x8"].items():
+        if g == "summary":
+            continue
+        for k, a in measures.items():
+            direction = schema[g][k][1]
+            if direction == "·":
+                continue
+            bs = [summary[b][g][k] for b in bb]
+            if any(
+                change is not None and change < -10
+                for change in (pct(a, b, direction) for b in bs)
+            ):
+                rows.append(
+                    [
+                        g,
+                        display(g, k),
+                        val(a),
+                        *map(val, bs),
+                        *[compare(a, b, direction) for b in bs],
+                    ]
+                )
+    tails = table(
+        [
+            "Suite",
+            "Metric",
+            names["x8"] + " A",
+            *[names[b] for b in bb],
+            *[names["x8"] + " vs " + names[b] for b in bb],
+        ],
+        rows,
     )
     stages = ["initial", "intermediate", "dense", "x8", "step7"]
     values = {k: summarize(data[k]) for k in stages}
@@ -73,6 +115,11 @@ def main(src, out):
 [Complete comparison](README.md) · [Interleaved trials of the intermediate build](PAIRED-intermediate.md) · [Dense layout trials](PAIRED-dense.md) · [Interleaved trials of the final build](PAIRED.md)
 
 {perf}
+## Where performance fell short
+
+Every directional metric with a loss over 10% against at least one Step 7 control is shown below. The archive is a different measurement window on the same host. The paired column restricts the control to rounds that measured both builds on the same CPU set. Comparing those columns shows how much the control itself varied. No time correction has been applied. The measurements cannot distinguish CPU frequency changes from other host effects. A generation-2 collection in a different two-second window can create a large percentage change against a near-zero baseline. Check the seconds as well as the percentage.
+
+{tails}
 ## Python result construction
 
 The previous Step 7 #42 (line1) included Python key optimizations outside the new implementation boundary. The initial x-step8 (line1) kept the stock ObjectKey. Its hash method accesses the instance dictionary. A batch can therefore materialize many dictionaries before the caller consumes a single result. The [allocation diagnostic](../scripts/lifetime.py) isolates this effect on 1,000 cold keys following a 64,000-key fill. It records the generation-zero allocation counter and direct referents of the first key at each operation. The [outputs](allocations/) contain interpreter counters, not exact object sizes. Automatic GC is paused only in this separate allocation probe.

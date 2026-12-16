@@ -15,6 +15,20 @@
 |Peak RSS after fill (MiB) ↓|763.23|761.96|762.79|762.36|762|
 |Full collections during scaling (s) ↓|4.1255|0.84784|0.60628|0.56618|0.89016|
 
+## Where performance fell short
+
+Every directional metric with a loss over 10% against at least one Step 7 control is shown below. The archive is a different measurement window on the same host. The paired column restricts the control to rounds that measured both builds on the same CPU set. Comparing those columns shows how much the control itself varied. No time correction has been applied. The measurements cannot distinguish CPU frequency changes from other host effects. A generation-2 collection in a different two-second window can create a large percentage change against a near-zero baseline. Check the seconds as well as the percentage.
+
+|Suite|Metric|x-step8 (line1) A|Archived Step 7 #42 (line1)|Previous Step 7 #42 (line1)|Paired Step 7 #42 (line1)|x-step8 (line1) vs Archived Step 7 #42 (line1)|x-step8 (line1) vs Previous Step 7 #42 (line1)|x-step8 (line1) vs Paired Step 7 #42 (line1)|
+|---|---|---|---|---|---|---|---|---|
+|public|reserve_read p99_ms [ms] ↓|1.84008|1.64067|1.79109|1.76903|🔴 −1.12× (-12.15%)|🔴 −1.03× (-2.74%)|🔴 −1.04× (-4.02%)|
+|packed|random views p99_ms [ms] ↓|2.55044|2.01243|2.58545|3.1124|🔴 −1.27× (-26.73%)|🟢 +1.01× (+1.35%)|🟢 +1.22× (+18.06%)|
+|packed|random cycle p99_ms [ms] ↓|3.57307|2.98529|3.53998|4.06698|🔴 −1.20× (-19.69%)|🔴 −1.01× (-0.93%)|🟢 +1.14× (+12.14%)|
+|packed|overlapping read p99_ms [ms] ↓|0.0682331|0.0618231|0.067367|0.068448|🔴 −1.10× (-10.37%)|🔴 −1.01× (-1.29%)|🟢 +1.003× (+0.31%)|
+|packed|overlapping views p99_ms [ms] ↓|2.53295|2.14951|2.86701|3.14646|🔴 −1.18× (-17.84%)|🟢 +1.13× (+11.65%)|🟢 +1.24× (+19.50%)|
+|packed|overlapping cycle p99_ms [ms] ↓|3.25164|2.94699|3.61689|3.88659|🔴 −1.10× (-10.34%)|🟢 +1.11× (+10.10%)|🟢 +1.20× (+16.34%)|
+|workers|1T p99_ms [ms] ↓|0.31007|0.255829|0.267577|0.309092|🔴 −1.21× (-21.20%)|🔴 −1.16× (-15.88%)|🔴 −1.003× (-0.32%)|
+
 ## Python result construction
 
 The previous Step 7 #42 (line1) included Python key optimizations outside the new implementation boundary. The initial x-step8 (line1) kept the stock ObjectKey. Its hash method accesses the instance dictionary. A batch can therefore materialize many dictionaries before the caller consumes a single result. The [allocation diagnostic](../scripts/lifetime.py) isolates this effect on 1,000 cold keys following a 64,000-key fill. It records the generation-zero allocation counter and direct referents of the first key at each operation. The [outputs](allocations/) contain interpreter counters, not exact object sizes. Automatic GC is paused only in this separate allocation probe.

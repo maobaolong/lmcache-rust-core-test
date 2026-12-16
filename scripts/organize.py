@@ -22,6 +22,8 @@ def organize(source, dest, reference):
         folder.mkdir(parents=True, exist_ok=True)
         shutil.copy2(path, folder)
         shutil.copy2(path.parent / "SHA256SUMS", folder)
+    for c, folder in folders.items():
+        shutil.copy2(source / f"test{c[1]}.txt", folder / "tests.txt")
     shutil.copytree(reference / "01-x-step8" / "archive", shared / "archive")
     shutil.copytree(
         reference / "scripts",

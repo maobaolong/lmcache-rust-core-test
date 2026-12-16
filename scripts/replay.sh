@@ -12,6 +12,7 @@ bash bootstrap-rust.sh "$PWD"
 source env.sh
 bash prepare.sh step7 line1 line2 pr62 initial intermediate dense x8 x3 x4 x5 x6 x7
 bash lintcpu.sh x8
+for n in 3 4 5 6 7 8;do bash check-stage.sh "$n";done
 bash allocations.sh
 bash prefetch-probe.sh
 run_node() {

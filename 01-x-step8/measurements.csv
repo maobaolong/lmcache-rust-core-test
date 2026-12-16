@@ -19391,6 +19391,1064 @@ x-step8 hash reuse (line1),35,workers,16T max_ms,ms,↓,19.475546
 x-step8 hash reuse (line1),35,workers,16T min_cycles,count,·,410
 x-step8 hash reuse (line1),35,workers,16T max_cycles,count,·,434
 x-step8 hash reuse (line1),35,workers,16T total_cycles,count,·,6647
+x-step7 (line1),1,inline,random clone and finish median_ms,ms,↓,12.217581504955888
+x-step7 (line1),1,inline,random clone and finish p90_ms,ms,↓,13.00956285558641
+x-step7 (line1),1,inline,random clone and finish mean_ms,ms,↓,12.13987362726281
+x-step7 (line1),1,inline,random clone and finish p99_ms,ms,↓,13.636040035635233
+x-step7 (line1),1,inline,random inline cycle median_ms,ms,↓,12.740159872919321
+x-step7 (line1),1,inline,random inline cycle p90_ms,ms,↓,13.55410786345601
+x-step7 (line1),1,inline,random inline cycle mean_ms,ms,↓,12.661671429717293
+x-step7 (line1),1,inline,random inline cycle p99_ms,ms,↓,14.20080498792231
+x-step7 (line1),1,inline,overlapping clone and finish median_ms,ms,↓,11.932436609640718
+x-step7 (line1),1,inline,overlapping clone and finish p90_ms,ms,↓,12.593721970915794
+x-step7 (line1),1,inline,overlapping clone and finish mean_ms,ms,↓,11.819825689308345
+x-step7 (line1),1,inline,overlapping clone and finish p99_ms,ms,↓,13.5959149338305
+x-step7 (line1),1,inline,overlapping inline cycle median_ms,ms,↓,12.152206501923501
+x-step7 (line1),1,inline,overlapping inline cycle p90_ms,ms,↓,12.883579125627875
+x-step7 (line1),1,inline,overlapping inline cycle mean_ms,ms,↓,12.063211364050707
+x-step7 (line1),1,inline,overlapping inline cycle p99_ms,ms,↓,14.073641039431095
+x-step7 (line1),2,inline,random clone and finish median_ms,ms,↓,12.081068009138107
+x-step7 (line1),2,inline,random clone and finish p90_ms,ms,↓,12.807114981114864
+x-step7 (line1),2,inline,random clone and finish mean_ms,ms,↓,11.825391026989868
+x-step7 (line1),2,inline,random clone and finish p99_ms,ms,↓,13.661580858752131
+x-step7 (line1),2,inline,random inline cycle median_ms,ms,↓,12.59883854072541
+x-step7 (line1),2,inline,random inline cycle p90_ms,ms,↓,13.381298864260316
+x-step7 (line1),2,inline,random inline cycle mean_ms,ms,↓,12.344420367541412
+x-step7 (line1),2,inline,random inline cycle p99_ms,ms,↓,14.241373864933848
+x-step7 (line1),2,inline,overlapping clone and finish median_ms,ms,↓,11.837976053357124
+x-step7 (line1),2,inline,overlapping clone and finish p90_ms,ms,↓,12.578753056004643
+x-step7 (line1),2,inline,overlapping clone and finish mean_ms,ms,↓,11.580653559261313
+x-step7 (line1),2,inline,overlapping clone and finish p99_ms,ms,↓,13.62866791896522
+x-step7 (line1),2,inline,overlapping inline cycle median_ms,ms,↓,12.051934492774308
+x-step7 (line1),2,inline,overlapping inline cycle p90_ms,ms,↓,12.847733218222857
+x-step7 (line1),2,inline,overlapping inline cycle mean_ms,ms,↓,11.814599036394307
+x-step7 (line1),2,inline,overlapping inline cycle p99_ms,ms,↓,14.226438943296671
+x-step7 (line1),3,inline,random clone and finish median_ms,ms,↓,12.109887087717652
+x-step7 (line1),3,inline,random clone and finish p90_ms,ms,↓,12.777097057551146
+x-step7 (line1),3,inline,random clone and finish mean_ms,ms,↓,11.889051746111363
+x-step7 (line1),3,inline,random clone and finish p99_ms,ms,↓,13.383507961407304
+x-step7 (line1),3,inline,random inline cycle median_ms,ms,↓,12.63517583720386
+x-step7 (line1),3,inline,random inline cycle p90_ms,ms,↓,13.310682028532028
+x-step7 (line1),3,inline,random inline cycle mean_ms,ms,↓,12.405698832590133
+x-step7 (line1),3,inline,random inline cycle p99_ms,ms,↓,13.945471961051226
+x-step7 (line1),3,inline,overlapping clone and finish median_ms,ms,↓,11.850604554638267
+x-step7 (line1),3,inline,overlapping clone and finish p90_ms,ms,↓,12.313651153817773
+x-step7 (line1),3,inline,overlapping clone and finish mean_ms,ms,↓,11.583355648132661
+x-step7 (line1),3,inline,overlapping clone and finish p99_ms,ms,↓,13.077202020213008
+x-step7 (line1),3,inline,overlapping inline cycle median_ms,ms,↓,12.070994009263813
+x-step7 (line1),3,inline,overlapping inline cycle p90_ms,ms,↓,12.575577013194561
+x-step7 (line1),3,inline,overlapping inline cycle mean_ms,ms,↓,11.817307885115344
+x-step7 (line1),3,inline,overlapping inline cycle p99_ms,ms,↓,13.301393017172813
+x-step7 (line1),1,packed,random decode median_ms,ms,↓,0.02387946005910635
+x-step7 (line1),1,packed,random decode p90_ms,ms,↓,0.028789043426513672
+x-step7 (line1),1,packed,random decode mean_ms,ms,↓,0.02493244130164385
+x-step7 (line1),1,packed,random decode p99_ms,ms,↓,0.036490848287940025
+x-step7 (line1),1,packed,random reserve median_ms,ms,↓,0.5902316188439727
+x-step7 (line1),1,packed,random reserve p90_ms,ms,↓,0.6542019546031952
+x-step7 (line1),1,packed,random reserve mean_ms,ms,↓,0.591224750969559
+x-step7 (line1),1,packed,random reserve p99_ms,ms,↓,0.7137900684028864
+x-step7 (line1),1,packed,random read median_ms,ms,↓,0.05014450289309025
+x-step7 (line1),1,packed,random read p90_ms,ms,↓,0.05848216824233532
+x-step7 (line1),1,packed,random read mean_ms,ms,↓,0.0523443139779071
+x-step7 (line1),1,packed,random read p99_ms,ms,↓,0.07425108924508095
+x-step7 (line1),1,packed,random views median_ms,ms,↓,3.837733529508114
+x-step7 (line1),1,packed,random views p90_ms,ms,↓,4.014716949313879
+x-step7 (line1),1,packed,random views mean_ms,ms,↓,4.508145297101389
+x-step7 (line1),1,packed,random views p99_ms,ms,↓,40.00238608568907
+x-step7 (line1),1,packed,random finish median_ms,ms,↓,0.3220060607418418
+x-step7 (line1),1,packed,random finish p90_ms,ms,↓,0.34491298720240593
+x-step7 (line1),1,packed,random finish mean_ms,ms,↓,0.3209341239805023
+x-step7 (line1),1,packed,random finish p99_ms,ms,↓,0.3885349724441767
+x-step7 (line1),1,packed,random cycle median_ms,ms,↓,4.831602098420262
+x-step7 (line1),1,packed,random cycle p90_ms,ms,↓,5.0755031406879425
+x-step7 (line1),1,packed,random cycle mean_ms,ms,↓,5.497580927331001
+x-step7 (line1),1,packed,random cycle p99_ms,ms,↓,41.04617587290704
+x-step7 (line1),1,packed,overlapping decode median_ms,ms,↓,0.023757456801831722
+x-step7 (line1),1,packed,overlapping decode p90_ms,ms,↓,0.026789959520101547
+x-step7 (line1),1,packed,overlapping decode mean_ms,ms,↓,0.02435966239621242
+x-step7 (line1),1,packed,overlapping decode p99_ms,ms,↓,0.035673147067427635
+x-step7 (line1),1,packed,overlapping reserve median_ms,ms,↓,0.3529484383761883
+x-step7 (line1),1,packed,overlapping reserve p90_ms,ms,↓,0.493957893922925
+x-step7 (line1),1,packed,overlapping reserve mean_ms,ms,↓,0.38200768564517296
+x-step7 (line1),1,packed,overlapping reserve p99_ms,ms,↓,0.5822258535772562
+x-step7 (line1),1,packed,overlapping read median_ms,ms,↓,0.04537601489573717
+x-step7 (line1),1,packed,overlapping read p90_ms,ms,↓,0.04994682967662811
+x-step7 (line1),1,packed,overlapping read mean_ms,ms,↓,0.04675110414003333
+x-step7 (line1),1,packed,overlapping read p99_ms,ms,↓,0.06948085501790047
+x-step7 (line1),1,packed,overlapping views median_ms,ms,↓,3.839620971120894
+x-step7 (line1),1,packed,overlapping views p90_ms,ms,↓,4.045033827424049
+x-step7 (line1),1,packed,overlapping views mean_ms,ms,↓,4.458741096314043
+x-step7 (line1),1,packed,overlapping views p99_ms,ms,↓,40.7771619502455
+x-step7 (line1),1,packed,overlapping finish median_ms,ms,↓,0.2012350596487522
+x-step7 (line1),1,packed,overlapping finish p90_ms,ms,↓,0.2695620059967041
+x-step7 (line1),1,packed,overlapping finish mean_ms,ms,↓,0.2169895179880162
+x-step7 (line1),1,packed,overlapping finish p99_ms,ms,↓,0.3213880117982626
+x-step7 (line1),1,packed,overlapping cycle median_ms,ms,↓,4.480605362914503
+x-step7 (line1),1,packed,overlapping cycle p90_ms,ms,↓,4.90397703833878
+x-step7 (line1),1,packed,overlapping cycle mean_ms,ms,↓,5.128849066483478
+x-step7 (line1),1,packed,overlapping cycle p99_ms,ms,↓,41.410055942833424
+x-step7 (line1),2,packed,random decode median_ms,ms,↓,0.02416351344436407
+x-step7 (line1),2,packed,random decode p90_ms,ms,↓,0.027835136279463768
+x-step7 (line1),2,packed,random decode mean_ms,ms,↓,0.025035704020410776
+x-step7 (line1),2,packed,random decode p99_ms,ms,↓,0.036948127672076225
+x-step7 (line1),2,packed,random reserve median_ms,ms,↓,0.5890934262424707
+x-step7 (line1),2,packed,random reserve p90_ms,ms,↓,0.6433359812945127
+x-step7 (line1),2,packed,random reserve mean_ms,ms,↓,0.5905730874898533
+x-step7 (line1),2,packed,random reserve p99_ms,ms,↓,0.7408999372273684
+x-step7 (line1),2,packed,random read median_ms,ms,↓,0.05002203397452831
+x-step7 (line1),2,packed,random read p90_ms,ms,↓,0.05816691555082798
+x-step7 (line1),2,packed,random read mean_ms,ms,↓,0.051531235221773386
+x-step7 (line1),2,packed,random read p99_ms,ms,↓,0.07404177449643612
+x-step7 (line1),2,packed,random views median_ms,ms,↓,3.801404032856226
+x-step7 (line1),2,packed,random views p90_ms,ms,↓,4.376701079308987
+x-step7 (line1),2,packed,random views mean_ms,ms,↓,4.494097858356933
+x-step7 (line1),2,packed,random views p99_ms,ms,↓,43.53369609452784
+x-step7 (line1),2,packed,random finish median_ms,ms,↓,0.32488699071109295
+x-step7 (line1),2,packed,random finish p90_ms,ms,↓,0.3500920720398426
+x-step7 (line1),2,packed,random finish mean_ms,ms,↓,0.324883076051871
+x-step7 (line1),2,packed,random finish p99_ms,ms,↓,0.4049008712172508
+x-step7 (line1),2,packed,random cycle median_ms,ms,↓,4.7885129461064935
+x-step7 (line1),2,packed,random cycle p90_ms,ms,↓,5.331818014383316
+x-step7 (line1),2,packed,random cycle mean_ms,ms,↓,5.486120961140841
+x-step7 (line1),2,packed,random cycle p99_ms,ms,↓,44.84937503002584
+x-step7 (line1),2,packed,overlapping decode median_ms,ms,↓,0.023984466679394245
+x-step7 (line1),2,packed,overlapping decode p90_ms,ms,↓,0.027667032554745674
+x-step7 (line1),2,packed,overlapping decode mean_ms,ms,↓,0.024988381968190275
+x-step7 (line1),2,packed,overlapping decode p99_ms,ms,↓,0.03452296368777752
+x-step7 (line1),2,packed,overlapping reserve median_ms,ms,↓,0.37168245762586594
+x-step7 (line1),2,packed,overlapping reserve p90_ms,ms,↓,0.553622143343091
+x-step7 (line1),2,packed,overlapping reserve mean_ms,ms,↓,0.4059569855841497
+x-step7 (line1),2,packed,overlapping reserve p99_ms,ms,↓,0.6105140782892704
+x-step7 (line1),2,packed,overlapping read median_ms,ms,↓,0.04572293255478144
+x-step7 (line1),2,packed,overlapping read p90_ms,ms,↓,0.0546691007912159
+x-step7 (line1),2,packed,overlapping read mean_ms,ms,↓,0.0477495378193756
+x-step7 (line1),2,packed,overlapping read p99_ms,ms,↓,0.061175087466835976
+x-step7 (line1),2,packed,overlapping views median_ms,ms,↓,3.796891076490283
+x-step7 (line1),2,packed,overlapping views p90_ms,ms,↓,4.490897990763187
+x-step7 (line1),2,packed,overlapping views mean_ms,ms,↓,4.525888147763908
+x-step7 (line1),2,packed,overlapping views p99_ms,ms,↓,42.70530305802822
+x-step7 (line1),2,packed,overlapping finish median_ms,ms,↓,0.20802451763302088
+x-step7 (line1),2,packed,overlapping finish p90_ms,ms,↓,0.3062151372432709
+x-step7 (line1),2,packed,overlapping finish mean_ms,ms,↓,0.22726435059060654
+x-step7 (line1),2,packed,overlapping finish p99_ms,ms,↓,0.34192390739917755
+x-step7 (line1),2,packed,overlapping cycle median_ms,ms,↓,4.472431144677103
+x-step7 (line1),2,packed,overlapping cycle p90_ms,ms,↓,5.385373951867223
+x-step7 (line1),2,packed,overlapping cycle mean_ms,ms,↓,5.23184740372623
+x-step7 (line1),2,packed,overlapping cycle p99_ms,ms,↓,43.383463053032756
+x-step7 (line1),3,packed,random decode median_ms,ms,↓,0.023847096599638462
+x-step7 (line1),3,packed,random decode p90_ms,ms,↓,0.026896130293607712
+x-step7 (line1),3,packed,random decode mean_ms,ms,↓,0.024596510144571464
+x-step7 (line1),3,packed,random decode p99_ms,ms,↓,0.036741141229867935
+x-step7 (line1),3,packed,random reserve median_ms,ms,↓,0.6024851463735104
+x-step7 (line1),3,packed,random reserve p90_ms,ms,↓,0.6405219901353121
+x-step7 (line1),3,packed,random reserve mean_ms,ms,↓,0.5984838384514053
+x-step7 (line1),3,packed,random reserve p99_ms,ms,↓,0.737698981538415
+x-step7 (line1),3,packed,random read median_ms,ms,↓,0.05001842509955168
+x-step7 (line1),3,packed,random read p90_ms,ms,↓,0.051990849897265434
+x-step7 (line1),3,packed,random read mean_ms,ms,↓,0.05118944371740023
+x-step7 (line1),3,packed,random read p99_ms,ms,↓,0.07489998824894428
+x-step7 (line1),3,packed,random views median_ms,ms,↓,3.7800449645146728
+x-step7 (line1),3,packed,random views p90_ms,ms,↓,3.9435019716620445
+x-step7 (line1),3,packed,random views mean_ms,ms,↓,4.520419081673026
+x-step7 (line1),3,packed,random views p99_ms,ms,↓,41.78079287521541
+x-step7 (line1),3,packed,random finish median_ms,ms,↓,0.3187743714079261
+x-step7 (line1),3,packed,random finish p90_ms,ms,↓,0.3418039996176958
+x-step7 (line1),3,packed,random finish mean_ms,ms,↓,0.3190938662737608
+x-step7 (line1),3,packed,random finish p99_ms,ms,↓,0.4081388469785452
+x-step7 (line1),3,packed,random cycle median_ms,ms,↓,4.776446148753166
+x-step7 (line1),3,packed,random cycle p90_ms,ms,↓,4.973451141268015
+x-step7 (line1),3,packed,random cycle mean_ms,ms,↓,5.513782740260164
+x-step7 (line1),3,packed,random cycle p99_ms,ms,↓,42.896161088719964
+x-step7 (line1),3,packed,overlapping decode median_ms,ms,↓,0.023602042347192764
+x-step7 (line1),3,packed,overlapping decode p90_ms,ms,↓,0.025431159883737564
+x-step7 (line1),3,packed,overlapping decode mean_ms,ms,↓,0.024068584510435663
+x-step7 (line1),3,packed,overlapping decode p99_ms,ms,↓,0.033948104828596115
+x-step7 (line1),3,packed,overlapping reserve median_ms,ms,↓,0.3574669826775789
+x-step7 (line1),3,packed,overlapping reserve p90_ms,ms,↓,0.4762329626828432
+x-step7 (line1),3,packed,overlapping reserve mean_ms,ms,↓,0.3845038327078025
+x-step7 (line1),3,packed,overlapping reserve p99_ms,ms,↓,0.5872920155525208
+x-step7 (line1),3,packed,overlapping read median_ms,ms,↓,0.04557811189442873
+x-step7 (line1),3,packed,overlapping read p90_ms,ms,↓,0.04947604611515999
+x-step7 (line1),3,packed,overlapping read mean_ms,ms,↓,0.046562987845391035
+x-step7 (line1),3,packed,overlapping read p99_ms,ms,↓,0.05938694812357426
+x-step7 (line1),3,packed,overlapping views median_ms,ms,↓,3.776676021516323
+x-step7 (line1),3,packed,overlapping views p90_ms,ms,↓,3.905941965058446
+x-step7 (line1),3,packed,overlapping views mean_ms,ms,↓,4.42295018505926
+x-step7 (line1),3,packed,overlapping views p99_ms,ms,↓,41.326398961246014
+x-step7 (line1),3,packed,overlapping finish median_ms,ms,↓,0.20173995289951563
+x-step7 (line1),3,packed,overlapping finish p90_ms,ms,↓,0.2638408914208412
+x-step7 (line1),3,packed,overlapping finish mean_ms,ms,↓,0.21707230092336735
+x-step7 (line1),3,packed,overlapping finish p99_ms,ms,↓,0.3131050616502762
+x-step7 (line1),3,packed,overlapping cycle median_ms,ms,↓,4.4251540675759315
+x-step7 (line1),3,packed,overlapping cycle p90_ms,ms,↓,4.7262790612876415
+x-step7 (line1),3,packed,overlapping cycle mean_ms,ms,↓,5.095157891046256
+x-step7 (line1),3,packed,overlapping cycle p99_ms,ms,↓,42.00543207116425
+x-step7 (line1),1,production,random reserve median_ms,ms,↓,0.49010361544787884
+x-step7 (line1),1,production,random reserve p90_ms,ms,↓,0.5116269458085299
+x-step7 (line1),1,production,random reserve mean_ms,ms,↓,0.48824866147090995
+x-step7 (line1),1,production,random reserve p99_ms,ms,↓,0.5537979304790497
+x-step7 (line1),1,production,random storage median_ms,ms,↓,0.44363492634147406
+x-step7 (line1),1,production,random storage p90_ms,ms,↓,0.46390295028686523
+x-step7 (line1),1,production,random storage mean_ms,ms,↓,0.4387336689978838
+x-step7 (line1),1,production,random storage p99_ms,ms,↓,0.5075039807707071
+x-step7 (line1),1,production,random finish median_ms,ms,↓,0.5424070404842496
+x-step7 (line1),1,production,random finish p90_ms,ms,↓,0.565527006983757
+x-step7 (line1),1,production,random finish mean_ms,ms,↓,0.5336791013057033
+x-step7 (line1),1,production,random finish p99_ms,ms,↓,0.6029871292412281
+x-step7 (line1),1,production,random cycle median_ms,ms,↓,1.4755144948139787
+x-step7 (line1),1,production,random cycle p90_ms,ms,↓,1.5412319917231798
+x-step7 (line1),1,production,random cycle mean_ms,ms,↓,1.460661431774497
+x-step7 (line1),1,production,random cycle p99_ms,ms,↓,1.6240389086306095
+x-step7 (line1),1,production,random ordered median_ms,ms,↓,0.1484010135754943
+x-step7 (line1),1,production,random ordered p90_ms,ms,↓,0.15562702901661396
+x-step7 (line1),1,production,random ordered mean_ms,ms,↓,0.14699695942302543
+x-step7 (line1),1,production,random ordered p99_ms,ms,↓,0.16122614033520222
+x-step7 (line1),1,production,overlapping reserve median_ms,ms,↓,0.195987056940794
+x-step7 (line1),1,production,overlapping reserve p90_ms,ms,↓,0.24022790603339672
+x-step7 (line1),1,production,overlapping reserve mean_ms,ms,↓,0.21571142598986626
+x-step7 (line1),1,production,overlapping reserve p99_ms,ms,↓,0.5552328657358885
+x-step7 (line1),1,production,overlapping storage median_ms,ms,↓,0.4030176205560565
+x-step7 (line1),1,production,overlapping storage p90_ms,ms,↓,0.43495907448232174
+x-step7 (line1),1,production,overlapping storage mean_ms,ms,↓,0.39790573840339977
+x-step7 (line1),1,production,overlapping storage p99_ms,ms,↓,0.4812988918274641
+x-step7 (line1),1,production,overlapping finish median_ms,ms,↓,0.5274445284157991
+x-step7 (line1),1,production,overlapping finish p90_ms,ms,↓,0.5677428562194109
+x-step7 (line1),1,production,overlapping finish mean_ms,ms,↓,0.5198789667338133
+x-step7 (line1),1,production,overlapping finish p99_ms,ms,↓,0.6103839259594679
+x-step7 (line1),1,production,overlapping cycle median_ms,ms,↓,1.127253519371152
+x-step7 (line1),1,production,overlapping cycle p90_ms,ms,↓,1.2312219478189945
+x-step7 (line1),1,production,overlapping cycle mean_ms,ms,↓,1.1334961311270793
+x-step7 (line1),1,production,overlapping cycle p99_ms,ms,↓,1.6385798808187246
+x-step7 (line1),1,production,overlapping ordered median_ms,ms,↓,0.14633301179856062
+x-step7 (line1),1,production,overlapping ordered p90_ms,ms,↓,0.1570859458297491
+x-step7 (line1),1,production,overlapping ordered mean_ms,ms,↓,0.14496317210917672
+x-step7 (line1),1,production,overlapping ordered p99_ms,ms,↓,0.16576494090259075
+x-step7 (line1),2,production,random reserve median_ms,ms,↓,0.48929941840469837
+x-step7 (line1),2,production,random reserve p90_ms,ms,↓,0.5354059394448996
+x-step7 (line1),2,production,random reserve mean_ms,ms,↓,0.49076219943041605
+x-step7 (line1),2,production,random reserve p99_ms,ms,↓,0.5622080061584711
+x-step7 (line1),2,production,random storage median_ms,ms,↓,0.439124065451324
+x-step7 (line1),2,production,random storage p90_ms,ms,↓,0.47723203897476196
+x-step7 (line1),2,production,random storage mean_ms,ms,↓,0.4325870843604207
+x-step7 (line1),2,production,random storage p99_ms,ms,↓,0.4975171759724617
+x-step7 (line1),2,production,random finish median_ms,ms,↓,0.5421229870989919
+x-step7 (line1),2,production,random finish p90_ms,ms,↓,0.5668450612574816
+x-step7 (line1),2,production,random finish mean_ms,ms,↓,0.5267244600690901
+x-step7 (line1),2,production,random finish p99_ms,ms,↓,0.5945868324488401
+x-step7 (line1),2,production,random cycle median_ms,ms,↓,1.470628078095615
+x-step7 (line1),2,production,random cycle p90_ms,ms,↓,1.5670221764594316
+x-step7 (line1),2,production,random cycle mean_ms,ms,↓,1.450073743859927
+x-step7 (line1),2,production,random cycle p99_ms,ms,↓,1.6392420511692762
+x-step7 (line1),2,production,random ordered median_ms,ms,↓,0.14751392882317305
+x-step7 (line1),2,production,random ordered p90_ms,ms,↓,0.1575781498104334
+x-step7 (line1),2,production,random ordered mean_ms,ms,↓,0.14510029228404164
+x-step7 (line1),2,production,random ordered p99_ms,ms,↓,0.1714020036160946
+x-step7 (line1),2,production,overlapping reserve median_ms,ms,↓,0.18961902242153883
+x-step7 (line1),2,production,overlapping reserve p90_ms,ms,↓,0.23931101895868778
+x-step7 (line1),2,production,overlapping reserve mean_ms,ms,↓,0.2085849215897421
+x-step7 (line1),2,production,overlapping reserve p99_ms,ms,↓,0.5101629067212343
+x-step7 (line1),2,production,overlapping storage median_ms,ms,↓,0.39756251499056816
+x-step7 (line1),2,production,overlapping storage p90_ms,ms,↓,0.42468495666980743
+x-step7 (line1),2,production,overlapping storage mean_ms,ms,↓,0.39162269172569114
+x-step7 (line1),2,production,overlapping storage p99_ms,ms,↓,0.4384149797260761
+x-step7 (line1),2,production,overlapping finish median_ms,ms,↓,0.5272935377433896
+x-step7 (line1),2,production,overlapping finish p90_ms,ms,↓,0.5577709525823593
+x-step7 (line1),2,production,overlapping finish mean_ms,ms,↓,0.5174022408512731
+x-step7 (line1),2,production,overlapping finish p99_ms,ms,↓,0.58026984333992
+x-step7 (line1),2,production,overlapping cycle median_ms,ms,↓,1.116631436161697
+x-step7 (line1),2,production,overlapping cycle p90_ms,ms,↓,1.1992300860583782
+x-step7 (line1),2,production,overlapping cycle mean_ms,ms,↓,1.1176098541667063
+x-step7 (line1),2,production,overlapping cycle p99_ms,ms,↓,1.4999848790466785
+x-step7 (line1),2,production,overlapping ordered median_ms,ms,↓,0.14606898184865713
+x-step7 (line1),2,production,overlapping ordered p90_ms,ms,↓,0.15547196380794048
+x-step7 (line1),2,production,overlapping ordered mean_ms,ms,↓,0.14423022357126078
+x-step7 (line1),2,production,overlapping ordered p99_ms,ms,↓,0.16241916455328465
+x-step7 (line1),3,production,random reserve median_ms,ms,↓,0.4969964502379298
+x-step7 (line1),3,production,random reserve p90_ms,ms,↓,0.5524659063667059
+x-step7 (line1),3,production,random reserve mean_ms,ms,↓,0.5029568371052543
+x-step7 (line1),3,production,random reserve p99_ms,ms,↓,0.5980590358376503
+x-step7 (line1),3,production,random storage median_ms,ms,↓,0.4548134747892618
+x-step7 (line1),3,production,random storage p90_ms,ms,↓,0.4948240239173174
+x-step7 (line1),3,production,random storage mean_ms,ms,↓,0.4579364461824298
+x-step7 (line1),3,production,random storage p99_ms,ms,↓,0.5205180495977402
+x-step7 (line1),3,production,random finish median_ms,ms,↓,0.5476016085594893
+x-step7 (line1),3,production,random finish p90_ms,ms,↓,0.5912990309298038
+x-step7 (line1),3,production,random finish mean_ms,ms,↓,0.546634259323279
+x-step7 (line1),3,production,random finish p99_ms,ms,↓,0.6133378483355045
+x-step7 (line1),3,production,random cycle median_ms,ms,↓,1.4984000008553267
+x-step7 (line1),3,production,random cycle p90_ms,ms,↓,1.6176518984138966
+x-step7 (line1),3,production,random cycle mean_ms,ms,↓,1.5075275426109631
+x-step7 (line1),3,production,random cycle p99_ms,ms,↓,1.72326504252851
+x-step7 (line1),3,production,random ordered median_ms,ms,↓,0.14819810166954994
+x-step7 (line1),3,production,random ordered p90_ms,ms,↓,0.16018305905163288
+x-step7 (line1),3,production,random ordered mean_ms,ms,↓,0.14903776735688248
+x-step7 (line1),3,production,random ordered p99_ms,ms,↓,0.16691815108060837
+x-step7 (line1),3,production,overlapping reserve median_ms,ms,↓,0.19482302013784647
+x-step7 (line1),3,production,overlapping reserve p90_ms,ms,↓,0.23553287610411644
+x-step7 (line1),3,production,overlapping reserve mean_ms,ms,↓,0.2118402028766771
+x-step7 (line1),3,production,overlapping reserve p99_ms,ms,↓,0.5054189823567867
+x-step7 (line1),3,production,overlapping storage median_ms,ms,↓,0.4114859038963914
+x-step7 (line1),3,production,overlapping storage p90_ms,ms,↓,0.4267010372132063
+x-step7 (line1),3,production,overlapping storage mean_ms,ms,↓,0.4030981908241908
+x-step7 (line1),3,production,overlapping storage p99_ms,ms,↓,0.4458359908312559
+x-step7 (line1),3,production,overlapping finish median_ms,ms,↓,0.5267105298116803
+x-step7 (line1),3,production,overlapping finish p90_ms,ms,↓,0.5414870101958513
+x-step7 (line1),3,production,overlapping finish mean_ms,ms,↓,0.5139858508482575
+x-step7 (line1),3,production,overlapping finish p99_ms,ms,↓,0.5631360691040754
+x-step7 (line1),3,production,overlapping cycle median_ms,ms,↓,1.135097467340529
+x-step7 (line1),3,production,overlapping cycle p90_ms,ms,↓,1.2093388941138983
+x-step7 (line1),3,production,overlapping cycle mean_ms,ms,↓,1.1289242445491254
+x-step7 (line1),3,production,overlapping cycle p99_ms,ms,↓,1.4686919748783112
+x-step7 (line1),3,production,overlapping ordered median_ms,ms,↓,0.14603359159082174
+x-step7 (line1),3,production,overlapping ordered p90_ms,ms,↓,0.15139090828597546
+x-step7 (line1),3,production,overlapping ordered mean_ms,ms,↓,0.14338232188796002
+x-step7 (line1),3,production,overlapping ordered p99_ms,ms,↓,0.1588761806488037
+x-step7 (line1),1,public,fill (s),s,↓,2.347128981491551
+x-step7 (line1),1,public,fill (keys/s),keys/s,↑,426052.4274062353
+x-step7 (line1),1,public,peak RSS after fill (MiB),MiB,↓,763.66796875
+x-step7 (line1),1,public,GC tracked objects,count,↓,210526
+x-step7 (line1),1,public,GC median (ms),ms,↓,33.05178391747177
+x-step7 (line1),1,public,GC 1 (ms),ms,↓,33.05178391747177
+x-step7 (line1),1,public,GC 2 (ms),ms,↓,32.647743821144104
+x-step7 (line1),1,public,GC 3 (ms),ms,↓,33.31547603011131
+x-step7 (line1),1,public,reserve_write median_ms,ms,↓,1.6880410257726908
+x-step7 (line1),1,public,reserve_write p90_ms,ms,↓,2.002445049583912
+x-step7 (line1),1,public,reserve_write mean_ms,ms,↓,1.713254121908297
+x-step7 (line1),1,public,reserve_write p99_ms,ms,↓,2.180874114856124
+x-step7 (line1),1,public,finish_write median_ms,ms,↓,0.3420369466766715
+x-step7 (line1),1,public,finish_write p90_ms,ms,↓,0.3549819812178612
+x-step7 (line1),1,public,finish_write mean_ms,ms,↓,0.3399544123870631
+x-step7 (line1),1,public,finish_write p99_ms,ms,↓,0.37222192622721195
+x-step7 (line1),1,public,reserve_read median_ms,ms,↓,1.6569489380344748
+x-step7 (line1),1,public,reserve_read p90_ms,ms,↓,2.004707930609584
+x-step7 (line1),1,public,reserve_read mean_ms,ms,↓,1.6811858722940087
+x-step7 (line1),1,public,reserve_read p99_ms,ms,↓,2.147877821698785
+x-step7 (line1),1,public,unsafe_read median_ms,ms,↓,0.23113354109227657
+x-step7 (line1),1,public,unsafe_read p90_ms,ms,↓,35.03581113182008
+x-step7 (line1),1,public,unsafe_read mean_ms,ms,↓,5.349241821871449
+x-step7 (line1),1,public,unsafe_read p99_ms,ms,↓,38.93268387764692
+x-step7 (line1),1,public,finish_read median_ms,ms,↓,0.07273838855326176
+x-step7 (line1),1,public,finish_read p90_ms,ms,↓,0.10535493493080139
+x-step7 (line1),1,public,finish_read mean_ms,ms,↓,0.07800196452687184
+x-step7 (line1),1,public,finish_read p99_ms,ms,↓,0.11954596266150475
+x-step7 (line1),1,public,touch median_ms,ms,↓,0.4606945440173149
+x-step7 (line1),1,public,touch p90_ms,ms,↓,0.4884549416601658
+x-step7 (line1),1,public,touch mean_ms,ms,↓,0.45849538951491314
+x-step7 (line1),1,public,touch p99_ms,ms,↓,0.5214149132370949
+x-step7 (line1),1,public,evict median_ms,ms,↓,0.46502554323524237
+x-step7 (line1),1,public,evict p90_ms,ms,↓,0.4940261133015156
+x-step7 (line1),1,public,evict mean_ms,ms,↓,0.46659813417742646
+x-step7 (line1),1,public,evict p99_ms,ms,↓,0.5318070761859417
+x-step7 (line1),1,public,read disjoint 1T seconds,s,·,2.2717756240163
+x-step7 (line1),1,public,read disjoint 1T keys_per_s,key-ops/s,↑,1379977.8318149198
+x-step7 (line1),1,public,read disjoint 1T calls_per_s,calls/s,↑,1379.97783181492
+x-step7 (line1),1,public,read disjoint 1T gc_seconds,s,↓,0.5959446432534605
+x-step7 (line1),1,public,read disjoint 2T seconds,s,·,2.0013516740873456
+x-step7 (line1),1,public,read disjoint 2T keys_per_s,key-ops/s,↑,2059608.0405907223
+x-step7 (line1),1,public,read disjoint 2T calls_per_s,calls/s,↑,2059.6080405907223
+x-step7 (line1),1,public,read disjoint 2T gc_seconds,s,↓,0.0
+x-step7 (line1),1,public,read disjoint 4T seconds,s,·,2.0015757570508868
+x-step7 (line1),1,public,read disjoint 4T keys_per_s,key-ops/s,↑,2104342.034101144
+x-step7 (line1),1,public,read disjoint 4T calls_per_s,calls/s,↑,2104.342034101144
+x-step7 (line1),1,public,read disjoint 4T gc_seconds,s,↓,0.0
+x-step7 (line1),1,public,read disjoint 8T seconds,s,·,2.003618329996243
+x-step7 (line1),1,public,read disjoint 8T keys_per_s,key-ops/s,↑,2016851.1834325138
+x-step7 (line1),1,public,read disjoint 8T calls_per_s,calls/s,↑,2016.8511834325138
+x-step7 (line1),1,public,read disjoint 8T gc_seconds,s,↓,0.0
+x-step7 (line1),1,public,read disjoint 16T seconds,s,·,2.010443879989907
+x-step7 (line1),1,public,read disjoint 16T keys_per_s,key-ops/s,↑,1968222.0624929182
+x-step7 (line1),1,public,read disjoint 16T calls_per_s,calls/s,↑,1968.2220624929182
+x-step7 (line1),1,public,read disjoint 16T gc_seconds,s,↓,0.0
+x-step7 (line1),1,public,read overlapping 1T seconds,s,·,2.000202069990337
+x-step7 (line1),1,public,read overlapping 1T keys_per_s,key-ops/s,↑,13291657.077491395
+x-step7 (line1),1,public,read overlapping 1T calls_per_s,calls/s,↑,13291.657077491394
+x-step7 (line1),1,public,read overlapping 1T gc_seconds,s,↓,0.0
+x-step7 (line1),1,public,read overlapping 2T seconds,s,·,2.000409055966884
+x-step7 (line1),1,public,read overlapping 2T keys_per_s,key-ops/s,↑,8836192.75131527
+x-step7 (line1),1,public,read overlapping 2T calls_per_s,calls/s,↑,8836.19275131527
+x-step7 (line1),1,public,read overlapping 2T gc_seconds,s,↓,0.0
+x-step7 (line1),1,public,read overlapping 4T seconds,s,·,2.00090091698803
+x-step7 (line1),1,public,read overlapping 4T keys_per_s,key-ops/s,↑,8861008.483463084
+x-step7 (line1),1,public,read overlapping 4T calls_per_s,calls/s,↑,8861.008483463085
+x-step7 (line1),1,public,read overlapping 4T gc_seconds,s,↓,0.0
+x-step7 (line1),1,public,read overlapping 8T seconds,s,·,2.0021448489278555
+x-step7 (line1),1,public,read overlapping 8T keys_per_s,key-ops/s,↑,8792570.632153267
+x-step7 (line1),1,public,read overlapping 8T calls_per_s,calls/s,↑,8792.570632153267
+x-step7 (line1),1,public,read overlapping 8T gc_seconds,s,↓,0.0
+x-step7 (line1),1,public,read overlapping 16T seconds,s,·,2.0039183909539133
+x-step7 (line1),1,public,read overlapping 16T keys_per_s,key-ops/s,↑,8347645.331024219
+x-step7 (line1),1,public,read overlapping 16T calls_per_s,calls/s,↑,8347.64533102422
+x-step7 (line1),1,public,read overlapping 16T gc_seconds,s,↓,0.0
+x-step7 (line1),1,public,write disjoint 1T seconds,s,·,2.0017763287760317
+x-step7 (line1),1,public,write disjoint 1T keys_per_s,key-ops/s,↑,1038577.5723860147
+x-step7 (line1),1,public,write disjoint 1T calls_per_s,calls/s,↑,1038.5775723860147
+x-step7 (line1),1,public,write disjoint 1T gc_seconds,s,↓,0.3181440099142492
+x-step7 (line1),1,public,write disjoint 1T attempted_keys,count,·,693000
+x-step7 (line1),1,public,write disjoint 1T committed_keys,count,·,693000
+x-step7 (line1),1,public,write disjoint 1T committed/s,keys/s,↑,346192.5241286716
+x-step7 (line1),1,public,write disjoint 2T seconds,s,·,2.0098361601121724
+x-step7 (line1),1,public,write disjoint 2T keys_per_s,key-ops/s,↑,629902.0910885305
+x-step7 (line1),1,public,write disjoint 2T calls_per_s,calls/s,↑,629.9020910885305
+x-step7 (line1),1,public,write disjoint 2T gc_seconds,s,↓,0.2933352200780064
+x-step7 (line1),1,public,write disjoint 2T attempted_keys,count,·,422000
+x-step7 (line1),1,public,write disjoint 2T committed_keys,count,·,422000
+x-step7 (line1),1,public,write disjoint 2T committed/s,keys/s,↑,209967.36369617685
+x-step7 (line1),1,public,write disjoint 4T seconds,s,·,2.145122784888372
+x-step7 (line1),1,public,write disjoint 4T keys_per_s,key-ops/s,↑,391585.9762981875
+x-step7 (line1),1,public,write disjoint 4T calls_per_s,calls/s,↑,391.5859762981875
+x-step7 (line1),1,public,write disjoint 4T gc_seconds,s,↓,0.6215573998633772
+x-step7 (line1),1,public,write disjoint 4T attempted_keys,count,·,280000
+x-step7 (line1),1,public,write disjoint 4T committed_keys,count,·,280000
+x-step7 (line1),1,public,write disjoint 4T committed/s,keys/s,↑,130528.65876606251
+x-step7 (line1),1,public,write disjoint 8T seconds,s,·,2.1331740501336753
+x-step7 (line1),1,public,write disjoint 8T keys_per_s,key-ops/s,↑,260175.675756613
+x-step7 (line1),1,public,write disjoint 8T calls_per_s,calls/s,↑,260.175675756613
+x-step7 (line1),1,public,write disjoint 8T gc_seconds,s,↓,0.5620148868765682
+x-step7 (line1),1,public,write disjoint 8T attempted_keys,count,·,185000
+x-step7 (line1),1,public,write disjoint 8T committed_keys,count,·,185000
+x-step7 (line1),1,public,write disjoint 8T committed/s,keys/s,↑,86725.22525220433
+x-step7 (line1),1,public,write disjoint 16T seconds,s,·,2.0740343609359115
+x-step7 (line1),1,public,write disjoint 16T keys_per_s,key-ops/s,↑,300862.9036012783
+x-step7 (line1),1,public,write disjoint 16T calls_per_s,calls/s,↑,300.8629036012783
+x-step7 (line1),1,public,write disjoint 16T gc_seconds,s,↓,0.2746097669005394
+x-step7 (line1),1,public,write disjoint 16T attempted_keys,count,·,208000
+x-step7 (line1),1,public,write disjoint 16T committed_keys,count,·,208000
+x-step7 (line1),1,public,write disjoint 16T committed/s,keys/s,↑,100287.63453375944
+x-step7 (line1),1,public,write overlapping 1T seconds,s,·,2.0027199981268495
+x-step7 (line1),1,public,write overlapping 1T keys_per_s,key-ops/s,↑,1069545.4192315547
+x-step7 (line1),1,public,write overlapping 1T calls_per_s,calls/s,↑,1069.545419231555
+x-step7 (line1),1,public,write overlapping 1T gc_seconds,s,↓,0.29771114187315106
+x-step7 (line1),1,public,write overlapping 1T attempted_keys,count,·,714000
+x-step7 (line1),1,public,write overlapping 1T committed_keys,count,·,714000
+x-step7 (line1),1,public,write overlapping 1T committed/s,keys/s,↑,356515.1397438516
+x-step7 (line1),1,public,write overlapping 2T seconds,s,·,2.0026617757976055
+x-step7 (line1),1,public,write overlapping 2T keys_per_s,key-ops/s,↑,1172439.6143052443
+x-step7 (line1),1,public,write overlapping 2T calls_per_s,calls/s,↑,1172.4396143052443
+x-step7 (line1),1,public,write overlapping 2T gc_seconds,s,↓,0.28228356409817934
+x-step7 (line1),1,public,write overlapping 2T attempted_keys,count,·,939000
+x-step7 (line1),1,public,write overlapping 2T committed_keys,count,·,470000
+x-step7 (line1),1,public,write overlapping 2T committed/s,keys/s,↑,234687.65703725076
+x-step7 (line1),1,public,write overlapping 4T seconds,s,·,2.1407961391378194
+x-step7 (line1),1,public,write overlapping 4T keys_per_s,key-ops/s,↑,1145835.3998096788
+x-step7 (line1),1,public,write overlapping 4T calls_per_s,calls/s,↑,1145.8353998096788
+x-step7 (line1),1,public,write overlapping 4T gc_seconds,s,↓,0.3059685549233109
+x-step7 (line1),1,public,write overlapping 4T attempted_keys,count,·,1090000
+x-step7 (line1),1,public,write overlapping 4T committed_keys,count,·,273000
+x-step7 (line1),1,public,write overlapping 4T committed/s,keys/s,↑,127522.65150755903
+x-step7 (line1),1,public,write overlapping 8T seconds,s,·,2.0136814520228654
+x-step7 (line1),1,public,write overlapping 8T keys_per_s,key-ops/s,↑,1638789.4901077573
+x-step7 (line1),1,public,write overlapping 8T calls_per_s,calls/s,↑,1638.7894901077573
+x-step7 (line1),1,public,write overlapping 8T gc_seconds,s,↓,0.2592170580755919
+x-step7 (line1),1,public,write overlapping 8T attempted_keys,count,·,1549000
+x-step7 (line1),1,public,write overlapping 8T committed_keys,count,·,202000
+x-step7 (line1),1,public,write overlapping 8T committed/s,keys/s,↑,100313.78090962635
+x-step7 (line1),1,public,write overlapping 16T seconds,s,·,2.0138363600708544
+x-step7 (line1),1,public,write overlapping 16T keys_per_s,key-ops/s,↑,2146649.095087299
+x-step7 (line1),1,public,write overlapping 16T calls_per_s,calls/s,↑,2146.649095087299
+x-step7 (line1),1,public,write overlapping 16T gc_seconds,s,↓,0.0
+x-step7 (line1),1,public,write overlapping 16T attempted_keys,count,·,2093000
+x-step7 (line1),1,public,write overlapping 16T committed_keys,count,·,137000
+x-step7 (line1),1,public,write overlapping 16T committed/s,keys/s,↑,68029.3606354291
+x-step7 (line1),1,public,write disjoint 1T attempted/s,keys/s,·,346192.5241286716
+x-step7 (line1),1,public,write disjoint 1T success_pct,%,↑,100.0
+x-step7 (line1),1,public,write disjoint 2T attempted/s,keys/s,·,209967.36369617685
+x-step7 (line1),1,public,write disjoint 2T success_pct,%,↑,100.0
+x-step7 (line1),1,public,write disjoint 4T attempted/s,keys/s,·,130528.65876606251
+x-step7 (line1),1,public,write disjoint 4T success_pct,%,↑,100.0
+x-step7 (line1),1,public,write disjoint 8T attempted/s,keys/s,·,86725.22525220433
+x-step7 (line1),1,public,write disjoint 8T success_pct,%,↑,100.0
+x-step7 (line1),1,public,write disjoint 16T attempted/s,keys/s,·,100287.63453375944
+x-step7 (line1),1,public,write disjoint 16T success_pct,%,↑,100.0
+x-step7 (line1),1,public,write overlapping 1T attempted/s,keys/s,·,356515.1397438516
+x-step7 (line1),1,public,write overlapping 1T success_pct,%,↑,100.0
+x-step7 (line1),1,public,write overlapping 2T attempted/s,keys/s,·,468875.97863399674
+x-step7 (line1),1,public,write overlapping 2T success_pct,%,↑,50.053248136315226
+x-step7 (line1),1,public,write overlapping 4T attempted/s,keys/s,·,509156.3741510599
+x-step7 (line1),1,public,write overlapping 4T success_pct,%,↑,25.045871559633028
+x-step7 (line1),1,public,write overlapping 8T attempted/s,keys/s,·,769237.8545990655
+x-step7 (line1),1,public,write overlapping 8T success_pct,%,↑,13.04067140090381
+x-step7 (line1),1,public,write overlapping 16T attempted/s,keys/s,·,1039309.867225935
+x-step7 (line1),1,public,write overlapping 16T success_pct,%,↑,6.5456282847587195
+x-step7 (line1),1,public,GC total (s),s,↓,3.810786245856434
+x-step7 (line1),2,public,fill (s),s,↓,2.3161290022544563
+x-step7 (line1),2,public,fill (keys/s),keys/s,↑,431754.8802448514
+x-step7 (line1),2,public,peak RSS after fill (MiB),MiB,↓,762.03125
+x-step7 (line1),2,public,GC tracked objects,count,↓,210526
+x-step7 (line1),2,public,GC median (ms),ms,↓,32.262088963761926
+x-step7 (line1),2,public,GC 1 (ms),ms,↓,32.80310705304146
+x-step7 (line1),2,public,GC 2 (ms),ms,↓,32.262088963761926
+x-step7 (line1),2,public,GC 3 (ms),ms,↓,31.978790881112218
+x-step7 (line1),2,public,reserve_write median_ms,ms,↓,1.6382200410589576
+x-step7 (line1),2,public,reserve_write p90_ms,ms,↓,1.8715709447860718
+x-step7 (line1),2,public,reserve_write mean_ms,ms,↓,1.6482713267517586
+x-step7 (line1),2,public,reserve_write p99_ms,ms,↓,2.0757480524480343
+x-step7 (line1),2,public,finish_write median_ms,ms,↓,0.33067550975829363
+x-step7 (line1),2,public,finish_write p90_ms,ms,↓,0.34616608172655106
+x-step7 (line1),2,public,finish_write mean_ms,ms,↓,0.3282826649956405
+x-step7 (line1),2,public,finish_write p99_ms,ms,↓,0.36405399441719055
+x-step7 (line1),2,public,reserve_read median_ms,ms,↓,1.6205623978748918
+x-step7 (line1),2,public,reserve_read p90_ms,ms,↓,1.9780721049755812
+x-step7 (line1),2,public,reserve_read mean_ms,ms,↓,1.6422348415168624
+x-step7 (line1),2,public,reserve_read p99_ms,ms,↓,2.1110440138727427
+x-step7 (line1),2,public,unsafe_read median_ms,ms,↓,0.22815715055912733
+x-step7 (line1),2,public,unsafe_read p90_ms,ms,↓,33.612127881497145
+x-step7 (line1),2,public,unsafe_read mean_ms,ms,↓,5.0953260545308385
+x-step7 (line1),2,public,unsafe_read p99_ms,ms,↓,37.46100189164281
+x-step7 (line1),2,public,finish_read median_ms,ms,↓,0.07197645027190447
+x-step7 (line1),2,public,finish_read p90_ms,ms,↓,0.09870296344161034
+x-step7 (line1),2,public,finish_read mean_ms,ms,↓,0.07594178353125851
+x-step7 (line1),2,public,finish_read p99_ms,ms,↓,0.112954992800951
+x-step7 (line1),2,public,touch median_ms,ms,↓,0.4434215370565653
+x-step7 (line1),2,public,touch p90_ms,ms,↓,0.4687428008764982
+x-step7 (line1),2,public,touch mean_ms,ms,↓,0.4407887579873204
+x-step7 (line1),2,public,touch p99_ms,ms,↓,0.5118809640407562
+x-step7 (line1),2,public,evict median_ms,ms,↓,0.4436844028532505
+x-step7 (line1),2,public,evict p90_ms,ms,↓,0.470360042527318
+x-step7 (line1),2,public,evict mean_ms,ms,↓,0.44671764054025215
+x-step7 (line1),2,public,evict p99_ms,ms,↓,0.5197890568524599
+x-step7 (line1),2,public,read disjoint 1T seconds,s,·,2.0012358960229903
+x-step7 (line1),2,public,read disjoint 1T keys_per_s,key-ops/s,↑,1560535.6700858031
+x-step7 (line1),2,public,read disjoint 1T calls_per_s,calls/s,↑,1560.5356700858033
+x-step7 (line1),2,public,read disjoint 1T gc_seconds,s,↓,0.28248217911459506
+x-step7 (line1),2,public,read disjoint 2T seconds,s,·,2.0003637499175966
+x-step7 (line1),2,public,read disjoint 2T keys_per_s,key-ops/s,↑,1691692.323528359
+x-step7 (line1),2,public,read disjoint 2T calls_per_s,calls/s,↑,1691.6923235283589
+x-step7 (line1),2,public,read disjoint 2T gc_seconds,s,↓,0.31881971610710025
+x-step7 (line1),2,public,read disjoint 4T seconds,s,·,2.0026261969469488
+x-step7 (line1),2,public,read disjoint 4T keys_per_s,key-ops/s,↑,2062791.3518248226
+x-step7 (line1),2,public,read disjoint 4T calls_per_s,calls/s,↑,2062.791351824823
+x-step7 (line1),2,public,read disjoint 4T gc_seconds,s,↓,0.0
+x-step7 (line1),2,public,read disjoint 8T seconds,s,·,2.005077606998384
+x-step7 (line1),2,public,read disjoint 8T keys_per_s,key-ops/s,↑,2046803.5679395564
+x-step7 (line1),2,public,read disjoint 8T calls_per_s,calls/s,↑,2046.8035679395564
+x-step7 (line1),2,public,read disjoint 8T gc_seconds,s,↓,0.0
+x-step7 (line1),2,public,read disjoint 16T seconds,s,·,2.018211930990219
+x-step7 (line1),2,public,read disjoint 16T keys_per_s,key-ops/s,↑,1951727.6354953279
+x-step7 (line1),2,public,read disjoint 16T calls_per_s,calls/s,↑,1951.7276354953278
+x-step7 (line1),2,public,read disjoint 16T gc_seconds,s,↓,0.0
+x-step7 (line1),2,public,read overlapping 1T seconds,s,·,2.000263629015535
+x-step7 (line1),2,public,read overlapping 1T keys_per_s,key-ops/s,↑,12865304.166264044
+x-step7 (line1),2,public,read overlapping 1T calls_per_s,calls/s,↑,12865.304166264044
+x-step7 (line1),2,public,read overlapping 1T gc_seconds,s,↓,0.0
+x-step7 (line1),2,public,read overlapping 2T seconds,s,·,2.000169175909832
+x-step7 (line1),2,public,read overlapping 2T keys_per_s,key-ops/s,↑,8256801.574040704
+x-step7 (line1),2,public,read overlapping 2T calls_per_s,calls/s,↑,8256.801574040705
+x-step7 (line1),2,public,read overlapping 2T gc_seconds,s,↓,0.0
+x-step7 (line1),2,public,read overlapping 4T seconds,s,·,2.00119916186668
+x-step7 (line1),2,public,read overlapping 4T keys_per_s,key-ops/s,↑,8534382.946707333
+x-step7 (line1),2,public,read overlapping 4T calls_per_s,calls/s,↑,8534.382946707334
+x-step7 (line1),2,public,read overlapping 4T gc_seconds,s,↓,0.0
+x-step7 (line1),2,public,read overlapping 8T seconds,s,·,2.0023863611277193
+x-step7 (line1),2,public,read overlapping 8T keys_per_s,key-ops/s,↑,8671653.152002499
+x-step7 (line1),2,public,read overlapping 8T calls_per_s,calls/s,↑,8671.653152002498
+x-step7 (line1),2,public,read overlapping 8T gc_seconds,s,↓,0.0
+x-step7 (line1),2,public,read overlapping 16T seconds,s,·,2.0040461160242558
+x-step7 (line1),2,public,read overlapping 16T keys_per_s,key-ops/s,↑,8246816.212386984
+x-step7 (line1),2,public,read overlapping 16T calls_per_s,calls/s,↑,8246.816212386984
+x-step7 (line1),2,public,read overlapping 16T gc_seconds,s,↓,0.0
+x-step7 (line1),2,public,write disjoint 1T seconds,s,·,2.0019381570164114
+x-step7 (line1),2,public,write disjoint 1T keys_per_s,key-ops/s,↑,1080452.95626096
+x-step7 (line1),2,public,write disjoint 1T calls_per_s,calls/s,↑,1080.4529562609603
+x-step7 (line1),2,public,write disjoint 1T gc_seconds,s,↓,0.2955033560283482
+x-step7 (line1),2,public,write disjoint 1T attempted_keys,count,·,721000
+x-step7 (line1),2,public,write disjoint 1T committed_keys,count,·,721000
+x-step7 (line1),2,public,write disjoint 1T committed/s,keys/s,↑,360150.98542032007
+x-step7 (line1),2,public,write disjoint 2T seconds,s,·,2.003681808942929
+x-step7 (line1),2,public,write disjoint 2T keys_per_s,key-ops/s,↑,586919.5371995794
+x-step7 (line1),2,public,write disjoint 2T calls_per_s,calls/s,↑,586.9195371995794
+x-step7 (line1),2,public,write disjoint 2T gc_seconds,s,↓,0.2906019848305732
+x-step7 (line1),2,public,write disjoint 2T attempted_keys,count,·,392000
+x-step7 (line1),2,public,write disjoint 2T committed_keys,count,·,392000
+x-step7 (line1),2,public,write disjoint 2T committed/s,keys/s,↑,195639.84573319316
+x-step7 (line1),2,public,write disjoint 4T seconds,s,·,2.0159137200098485
+x-step7 (line1),2,public,write disjoint 4T keys_per_s,key-ops/s,↑,531272.737205622
+x-step7 (line1),2,public,write disjoint 4T calls_per_s,calls/s,↑,531.272737205622
+x-step7 (line1),2,public,write disjoint 4T gc_seconds,s,↓,0.30264354194514453
+x-step7 (line1),2,public,write disjoint 4T attempted_keys,count,·,357000
+x-step7 (line1),2,public,write disjoint 4T committed_keys,count,·,357000
+x-step7 (line1),2,public,write disjoint 4T committed/s,keys/s,↑,177090.912401874
+x-step7 (line1),2,public,write disjoint 8T seconds,s,·,2.1468803118914366
+x-step7 (line1),2,public,write disjoint 8T keys_per_s,key-ops/s,↑,247335.63257291244
+x-step7 (line1),2,public,write disjoint 8T calls_per_s,calls/s,↑,247.33563257291243
+x-step7 (line1),2,public,write disjoint 8T gc_seconds,s,↓,0.6059365370310843
+x-step7 (line1),2,public,write disjoint 8T attempted_keys,count,·,177000
+x-step7 (line1),2,public,write disjoint 8T committed_keys,count,·,177000
+x-step7 (line1),2,public,write disjoint 8T committed/s,keys/s,↑,82445.21085763747
+x-step7 (line1),2,public,write disjoint 16T seconds,s,·,2.07859679707326
+x-step7 (line1),2,public,write disjoint 16T keys_per_s,key-ops/s,↑,305975.6470786019
+x-step7 (line1),2,public,write disjoint 16T calls_per_s,calls/s,↑,305.97564707860187
+x-step7 (line1),2,public,write disjoint 16T gc_seconds,s,↓,0.292919595958665
+x-step7 (line1),2,public,write disjoint 16T attempted_keys,count,·,212000
+x-step7 (line1),2,public,write disjoint 16T committed_keys,count,·,212000
+x-step7 (line1),2,public,write disjoint 16T committed/s,keys/s,↑,101991.88235953395
+x-step7 (line1),2,public,write overlapping 1T seconds,s,·,2.001056211767718
+x-step7 (line1),2,public,write overlapping 1T keys_per_s,key-ops/s,↑,974485.3685431378
+x-step7 (line1),2,public,write overlapping 1T calls_per_s,calls/s,↑,974.4853685431377
+x-step7 (line1),2,public,write overlapping 1T gc_seconds,s,↓,0.3196690250188112
+x-step7 (line1),2,public,write overlapping 1T attempted_keys,count,·,650000
+x-step7 (line1),2,public,write overlapping 1T committed_keys,count,·,650000
+x-step7 (line1),2,public,write overlapping 1T committed/s,keys/s,↑,324828.4561810459
+x-step7 (line1),2,public,write overlapping 2T seconds,s,·,2.0031726178713143
+x-step7 (line1),2,public,write overlapping 2T keys_per_s,key-ops/s,↑,1145682.5934645603
+x-step7 (line1),2,public,write overlapping 2T calls_per_s,calls/s,↑,1145.6825934645603
+x-step7 (line1),2,public,write overlapping 2T gc_seconds,s,↓,0.33501512184739113
+x-step7 (line1),2,public,write overlapping 2T attempted_keys,count,·,918000
+x-step7 (line1),2,public,write overlapping 2T committed_keys,count,·,459000
+x-step7 (line1),2,public,write overlapping 2T committed/s,keys/s,↑,229136.51869291207
+x-step7 (line1),2,public,write overlapping 4T seconds,s,·,2.229362338082865
+x-step7 (line1),2,public,write overlapping 4T keys_per_s,key-ops/s,↑,1218285.5848976162
+x-step7 (line1),2,public,write overlapping 4T calls_per_s,calls/s,↑,1218.285584897616
+x-step7 (line1),2,public,write overlapping 4T gc_seconds,s,↓,0.30959556880407035
+x-step7 (line1),2,public,write overlapping 4T attempted_keys,count,·,1207000
+x-step7 (line1),2,public,write overlapping 4T committed_keys,count,·,302000
+x-step7 (line1),2,public,write overlapping 4T committed/s,keys/s,↑,135464.74471247426
+x-step7 (line1),2,public,write overlapping 8T seconds,s,·,2.010229674167931
+x-step7 (line1),2,public,write overlapping 8T keys_per_s,key-ops/s,↑,1596832.4621059406
+x-step7 (line1),2,public,write overlapping 8T calls_per_s,calls/s,↑,1596.8324621059405
+x-step7 (line1),2,public,write overlapping 8T gc_seconds,s,↓,0.2869240229483694
+x-step7 (line1),2,public,write overlapping 8T attempted_keys,count,·,1510000
+x-step7 (line1),2,public,write overlapping 8T committed_keys,count,·,190000
+x-step7 (line1),2,public,write overlapping 8T committed/s,keys/s,↑,94516.5631776102
+x-step7 (line1),2,public,write overlapping 16T seconds,s,·,2.016294889850542
+x-step7 (line1),2,public,write overlapping 16T keys_per_s,key-ops/s,↑,1844472.2638143825
+x-step7 (line1),2,public,write overlapping 16T calls_per_s,calls/s,↑,1844.4722638143824
+x-step7 (line1),2,public,write overlapping 16T gc_seconds,s,↓,0.28932367800734937
+x-step7 (line1),2,public,write overlapping 16T attempted_keys,count,·,1801000
+x-step7 (line1),2,public,write overlapping 16T committed_keys,count,·,117000
+x-step7 (line1),2,public,write overlapping 16T committed/s,keys/s,↑,58027.2263689924
+x-step7 (line1),2,public,write disjoint 1T attempted/s,keys/s,·,360150.98542032007
+x-step7 (line1),2,public,write disjoint 1T success_pct,%,↑,100.0
+x-step7 (line1),2,public,write disjoint 2T attempted/s,keys/s,·,195639.84573319316
+x-step7 (line1),2,public,write disjoint 2T success_pct,%,↑,100.0
+x-step7 (line1),2,public,write disjoint 4T attempted/s,keys/s,·,177090.912401874
+x-step7 (line1),2,public,write disjoint 4T success_pct,%,↑,100.0
+x-step7 (line1),2,public,write disjoint 8T attempted/s,keys/s,·,82445.21085763747
+x-step7 (line1),2,public,write disjoint 8T success_pct,%,↑,100.0
+x-step7 (line1),2,public,write disjoint 16T attempted/s,keys/s,·,101991.88235953395
+x-step7 (line1),2,public,write disjoint 16T success_pct,%,↑,100.0
+x-step7 (line1),2,public,write overlapping 1T attempted/s,keys/s,·,324828.4561810459
+x-step7 (line1),2,public,write overlapping 1T success_pct,%,↑,100.0
+x-step7 (line1),2,public,write overlapping 2T attempted/s,keys/s,·,458273.03738582414
+x-step7 (line1),2,public,write overlapping 2T success_pct,%,↑,50.0
+x-step7 (line1),2,public,write overlapping 4T attempted/s,keys/s,·,541410.420092571
+x-step7 (line1),2,public,write overlapping 4T success_pct,%,↑,25.020712510356255
+x-step7 (line1),2,public,write overlapping 8T attempted/s,keys/s,·,751157.9494641651
+x-step7 (line1),2,public,write overlapping 8T success_pct,%,↑,12.582781456953642
+x-step7 (line1),2,public,write overlapping 16T attempted/s,keys/s,·,893222.5187226951
+x-step7 (line1),2,public,write overlapping 16T success_pct,%,↑,6.496390893947806
+x-step7 (line1),2,public,GC total (s),s,↓,3.929434327641502
+x-step7 (line1),3,public,fill (s),s,↓,2.3760554594919086
+x-step7 (line1),3,public,fill (keys/s),keys/s,↑,420865.5972255118
+x-step7 (line1),3,public,peak RSS after fill (MiB),MiB,↓,763.10546875
+x-step7 (line1),3,public,GC tracked objects,count,↓,210526
+x-step7 (line1),3,public,GC median (ms),ms,↓,32.59450988844037
+x-step7 (line1),3,public,GC 1 (ms),ms,↓,33.96514197811484
+x-step7 (line1),3,public,GC 2 (ms),ms,↓,32.59450988844037
+x-step7 (line1),3,public,GC 3 (ms),ms,↓,32.289867056533694
+x-step7 (line1),3,public,reserve_write median_ms,ms,↓,1.6917389584705234
+x-step7 (line1),3,public,reserve_write p90_ms,ms,↓,2.0473028998821974
+x-step7 (line1),3,public,reserve_write mean_ms,ms,↓,1.7304137240474424
+x-step7 (line1),3,public,reserve_write p99_ms,ms,↓,2.164689125493169
+x-step7 (line1),3,public,finish_write median_ms,ms,↓,0.3417020197957754
+x-step7 (line1),3,public,finish_write p90_ms,ms,↓,0.3559610340744257
+x-step7 (line1),3,public,finish_write mean_ms,ms,↓,0.34098117534692085
+x-step7 (line1),3,public,finish_write p99_ms,ms,↓,0.37355581298470497
+x-step7 (line1),3,public,reserve_read median_ms,ms,↓,1.6500373603776097
+x-step7 (line1),3,public,reserve_read p90_ms,ms,↓,2.046750159934163
+x-step7 (line1),3,public,reserve_read mean_ms,ms,↓,1.693454422056675
+x-step7 (line1),3,public,reserve_read p99_ms,ms,↓,2.138111973181367
+x-step7 (line1),3,public,unsafe_read median_ms,ms,↓,0.23155543021857738
+x-step7 (line1),3,public,unsafe_read p90_ms,ms,↓,35.09947704151273
+x-step7 (line1),3,public,unsafe_read mean_ms,ms,↓,5.344681822850059
+x-step7 (line1),3,public,unsafe_read p99_ms,ms,↓,40.074121905490756
+x-step7 (line1),3,public,finish_read median_ms,ms,↓,0.07299240678548813
+x-step7 (line1),3,public,finish_read p90_ms,ms,↓,0.1052438747137785
+x-step7 (line1),3,public,finish_read mean_ms,ms,↓,0.07836279148856798
+x-step7 (line1),3,public,finish_read p99_ms,ms,↓,0.1151091419160366
+x-step7 (line1),3,public,touch median_ms,ms,↓,0.4616115475073457
+x-step7 (line1),3,public,touch p90_ms,ms,↓,0.4850339610129595
+x-step7 (line1),3,public,touch mean_ms,ms,↓,0.46034060418605804
+x-step7 (line1),3,public,touch p99_ms,ms,↓,0.5078800022602081
+x-step7 (line1),3,public,evict median_ms,ms,↓,0.4595400532707572
+x-step7 (line1),3,public,evict p90_ms,ms,↓,0.4827571101486683
+x-step7 (line1),3,public,evict mean_ms,ms,↓,0.46291759082426626
+x-step7 (line1),3,public,evict p99_ms,ms,↓,0.6183399818837643
+x-step7 (line1),3,public,read disjoint 1T seconds,s,·,2.2512307970318943
+x-step7 (line1),3,public,read disjoint 1T keys_per_s,key-ops/s,↑,1392571.567576856
+x-step7 (line1),3,public,read disjoint 1T calls_per_s,calls/s,↑,1392.571567576856
+x-step7 (line1),3,public,read disjoint 1T gc_seconds,s,↓,0.6066193671431392
+x-step7 (line1),3,public,read disjoint 2T seconds,s,·,2.002140370197594
+x-step7 (line1),3,public,read disjoint 2T keys_per_s,key-ops/s,↑,2006352.8310972303
+x-step7 (line1),3,public,read disjoint 2T calls_per_s,calls/s,↑,2006.3528310972304
+x-step7 (line1),3,public,read disjoint 2T gc_seconds,s,↓,0.0
+x-step7 (line1),3,public,read disjoint 4T seconds,s,·,2.0013053049333394
+x-step7 (line1),3,public,read disjoint 4T keys_per_s,key-ops/s,↑,1996696.8508750848
+x-step7 (line1),3,public,read disjoint 4T calls_per_s,calls/s,↑,1996.6968508750847
+x-step7 (line1),3,public,read disjoint 4T gc_seconds,s,↓,0.0
+x-step7 (line1),3,public,read disjoint 8T seconds,s,·,2.006436752155423
+x-step7 (line1),3,public,read disjoint 8T keys_per_s,key-ops/s,↑,2021494.071837961
+x-step7 (line1),3,public,read disjoint 8T calls_per_s,calls/s,↑,2021.494071837961
+x-step7 (line1),3,public,read disjoint 8T gc_seconds,s,↓,0.0
+x-step7 (line1),3,public,read disjoint 16T seconds,s,·,2.0149500840343535
+x-step7 (line1),3,public,read disjoint 16T keys_per_s,key-ops/s,↑,1981686.8078464628
+x-step7 (line1),3,public,read disjoint 16T calls_per_s,calls/s,↑,1981.686807846463
+x-step7 (line1),3,public,read disjoint 16T gc_seconds,s,↓,0.0
+x-step7 (line1),3,public,read overlapping 1T seconds,s,·,2.000207142904401
+x-step7 (line1),3,public,read overlapping 1T keys_per_s,key-ops/s,↑,13471604.726335024
+x-step7 (line1),3,public,read overlapping 1T calls_per_s,calls/s,↑,13471.604726335023
+x-step7 (line1),3,public,read overlapping 1T gc_seconds,s,↓,0.0
+x-step7 (line1),3,public,read overlapping 2T seconds,s,·,2.0003499160520732
+x-step7 (line1),3,public,read overlapping 2T keys_per_s,key-ops/s,↑,8224561.047034193
+x-step7 (line1),3,public,read overlapping 2T calls_per_s,calls/s,↑,8224.561047034193
+x-step7 (line1),3,public,read overlapping 2T gc_seconds,s,↓,0.0
+x-step7 (line1),3,public,read overlapping 4T seconds,s,·,2.0011107448954135
+x-step7 (line1),3,public,read overlapping 4T keys_per_s,key-ops/s,↑,8626209.241059363
+x-step7 (line1),3,public,read overlapping 4T calls_per_s,calls/s,↑,8626.209241059361
+x-step7 (line1),3,public,read overlapping 4T gc_seconds,s,↓,0.0
+x-step7 (line1),3,public,read overlapping 8T seconds,s,·,2.002443833043799
+x-step7 (line1),3,public,read overlapping 8T keys_per_s,key-ops/s,↑,8550052.549526624
+x-step7 (line1),3,public,read overlapping 8T calls_per_s,calls/s,↑,8550.052549526625
+x-step7 (line1),3,public,read overlapping 8T gc_seconds,s,↓,0.0
+x-step7 (line1),3,public,read overlapping 16T seconds,s,·,2.004178335890174
+x-step7 (line1),3,public,read overlapping 16T keys_per_s,key-ops/s,↑,8144484.803419448
+x-step7 (line1),3,public,read overlapping 16T calls_per_s,calls/s,↑,8144.484803419448
+x-step7 (line1),3,public,read overlapping 16T gc_seconds,s,↓,0.0
+x-step7 (line1),3,public,write disjoint 1T seconds,s,·,2.0002367910929024
+x-step7 (line1),3,public,write disjoint 1T keys_per_s,key-ops/s,↑,1054375.1666759767
+x-step7 (line1),3,public,write disjoint 1T calls_per_s,calls/s,↑,1054.3751666759767
+x-step7 (line1),3,public,write disjoint 1T gc_seconds,s,↓,0.29859133902937174
+x-step7 (line1),3,public,write disjoint 1T attempted_keys,count,·,703000
+x-step7 (line1),3,public,write disjoint 1T committed_keys,count,·,703000
+x-step7 (line1),3,public,write disjoint 1T committed/s,keys/s,↑,351458.3888919923
+x-step7 (line1),3,public,write disjoint 2T seconds,s,·,2.007733535952866
+x-step7 (line1),3,public,write disjoint 2T keys_per_s,key-ops/s,↑,566310.2098159565
+x-step7 (line1),3,public,write disjoint 2T calls_per_s,calls/s,↑,566.3102098159566
+x-step7 (line1),3,public,write disjoint 2T gc_seconds,s,↓,0.3089803790207952
+x-step7 (line1),3,public,write disjoint 2T attempted_keys,count,·,379000
+x-step7 (line1),3,public,write disjoint 2T committed_keys,count,·,379000
+x-step7 (line1),3,public,write disjoint 2T committed/s,keys/s,↑,188770.0699386522
+x-step7 (line1),3,public,write disjoint 4T seconds,s,·,2.011168689932674
+x-step7 (line1),3,public,write disjoint 4T keys_per_s,key-ops/s,↑,446009.3300428359
+x-step7 (line1),3,public,write disjoint 4T calls_per_s,calls/s,↑,446.0093300428359
+x-step7 (line1),3,public,write disjoint 4T gc_seconds,s,↓,0.29566757194697857
+x-step7 (line1),3,public,write disjoint 4T attempted_keys,count,·,299000
+x-step7 (line1),3,public,write disjoint 4T committed_keys,count,·,299000
+x-step7 (line1),3,public,write disjoint 4T committed/s,keys/s,↑,148669.7766809453
+x-step7 (line1),3,public,write disjoint 8T seconds,s,·,2.037661246024072
+x-step7 (line1),3,public,write disjoint 8T keys_per_s,key-ops/s,↑,303288.8814104183
+x-step7 (line1),3,public,write disjoint 8T calls_per_s,calls/s,↑,303.2888814104183
+x-step7 (line1),3,public,write disjoint 8T gc_seconds,s,↓,0.2955582020804286
+x-step7 (line1),3,public,write disjoint 8T attempted_keys,count,·,206000
+x-step7 (line1),3,public,write disjoint 8T committed_keys,count,·,206000
+x-step7 (line1),3,public,write disjoint 8T committed/s,keys/s,↑,101096.29380347277
+x-step7 (line1),3,public,write disjoint 16T seconds,s,·,2.0982489748857915
+x-step7 (line1),3,public,write disjoint 16T keys_per_s,key-ops/s,↑,287382.4828308669
+x-step7 (line1),3,public,write disjoint 16T calls_per_s,calls/s,↑,287.3824828308669
+x-step7 (line1),3,public,write disjoint 16T gc_seconds,s,↓,0.30216763098724186
+x-step7 (line1),3,public,write disjoint 16T attempted_keys,count,·,201000
+x-step7 (line1),3,public,write disjoint 16T committed_keys,count,·,201000
+x-step7 (line1),3,public,write disjoint 16T committed/s,keys/s,↑,95794.1609436223
+x-step7 (line1),3,public,write overlapping 1T seconds,s,·,2.0009560661856085
+x-step7 (line1),3,public,write overlapping 1T keys_per_s,key-ops/s,↑,890574.2760244601
+x-step7 (line1),3,public,write overlapping 1T calls_per_s,calls/s,↑,890.5742760244601
+x-step7 (line1),3,public,write overlapping 1T gc_seconds,s,↓,0.5536717621143907
+x-step7 (line1),3,public,write overlapping 1T attempted_keys,count,·,594000
+x-step7 (line1),3,public,write overlapping 1T committed_keys,count,·,594000
+x-step7 (line1),3,public,write overlapping 1T committed/s,keys/s,↑,296858.0920081534
+x-step7 (line1),3,public,write overlapping 2T seconds,s,·,2.003744585905224
+x-step7 (line1),3,public,write overlapping 2T keys_per_s,key-ops/s,↑,1135374.2467991407
+x-step7 (line1),3,public,write overlapping 2T calls_per_s,calls/s,↑,1135.3742467991408
+x-step7 (line1),3,public,write overlapping 2T gc_seconds,s,↓,0.3117666330654174
+x-step7 (line1),3,public,write overlapping 2T attempted_keys,count,·,910000
+x-step7 (line1),3,public,write overlapping 2T committed_keys,count,·,455000
+x-step7 (line1),3,public,write overlapping 2T committed/s,keys/s,↑,227074.84935982816
+x-step7 (line1),3,public,write overlapping 4T seconds,s,·,2.0046054548583925
+x-step7 (line1),3,public,write overlapping 4T keys_per_s,key-ops/s,↑,1169806.2550496517
+x-step7 (line1),3,public,write overlapping 4T calls_per_s,calls/s,↑,1169.8062550496518
+x-step7 (line1),3,public,write overlapping 4T gc_seconds,s,↓,0.28650377807207406
+x-step7 (line1),3,public,write overlapping 4T attempted_keys,count,·,1042000
+x-step7 (line1),3,public,write overlapping 4T committed_keys,count,·,261000
+x-step7 (line1),3,public,write overlapping 4T committed/s,keys/s,↑,130200.18446394846
+x-step7 (line1),3,public,write overlapping 8T seconds,s,·,2.007842950988561
+x-step7 (line1),3,public,write overlapping 8T keys_per_s,key-ops/s,↑,1849746.265349794
+x-step7 (line1),3,public,write overlapping 8T calls_per_s,calls/s,↑,1849.746265349794
+x-step7 (line1),3,public,write overlapping 8T gc_seconds,s,↓,0.0
+x-step7 (line1),3,public,write overlapping 8T attempted_keys,count,·,1747000
+x-step7 (line1),3,public,write overlapping 8T committed_keys,count,·,220000
+x-step7 (line1),3,public,write overlapping 8T committed/s,keys/s,↑,109570.3226647697
+x-step7 (line1),3,public,write overlapping 16T seconds,s,·,2.0111353709362447
+x-step7 (line1),3,public,write overlapping 16T keys_per_s,key-ops/s,↑,1802961.6764743126
+x-step7 (line1),3,public,write overlapping 16T calls_per_s,calls/s,↑,1802.9616764743125
+x-step7 (line1),3,public,write overlapping 16T gc_seconds,s,↓,0.29171731299720705
+x-step7 (line1),3,public,write overlapping 16T attempted_keys,count,·,1756000
+x-step7 (line1),3,public,write overlapping 16T committed_keys,count,·,114000
+x-step7 (line1),3,public,write overlapping 16T committed/s,keys/s,↑,56684.399094890134
+x-step7 (line1),3,public,write disjoint 1T attempted/s,keys/s,·,351458.3888919923
+x-step7 (line1),3,public,write disjoint 1T success_pct,%,↑,100.0
+x-step7 (line1),3,public,write disjoint 2T attempted/s,keys/s,·,188770.0699386522
+x-step7 (line1),3,public,write disjoint 2T success_pct,%,↑,100.0
+x-step7 (line1),3,public,write disjoint 4T attempted/s,keys/s,·,148669.7766809453
+x-step7 (line1),3,public,write disjoint 4T success_pct,%,↑,100.0
+x-step7 (line1),3,public,write disjoint 8T attempted/s,keys/s,·,101096.29380347277
+x-step7 (line1),3,public,write disjoint 8T success_pct,%,↑,100.0
+x-step7 (line1),3,public,write disjoint 16T attempted/s,keys/s,·,95794.1609436223
+x-step7 (line1),3,public,write disjoint 16T success_pct,%,↑,100.0
+x-step7 (line1),3,public,write overlapping 1T attempted/s,keys/s,·,296858.0920081534
+x-step7 (line1),3,public,write overlapping 1T success_pct,%,↑,100.0
+x-step7 (line1),3,public,write overlapping 2T attempted/s,keys/s,·,454149.6987196563
+x-step7 (line1),3,public,write overlapping 2T success_pct,%,↑,50.0
+x-step7 (line1),3,public,write overlapping 4T attempted/s,keys/s,·,519803.0352928517
+x-step7 (line1),3,public,write overlapping 4T success_pct,%,↑,25.047984644913626
+x-step7 (line1),3,public,write overlapping 8T attempted/s,keys/s,·,870087.9713425122
+x-step7 (line1),3,public,write overlapping 8T success_pct,%,↑,12.593016599885518
+x-step7 (line1),3,public,write overlapping 16T attempted/s,keys/s,·,873138.6386897111
+x-step7 (line1),3,public,write overlapping 16T success_pct,%,↑,6.492027334851937
+x-step7 (line1),3,public,GC total (s),s,↓,3.5512439764570445
+x-step7 (line1),1,workers,1T switches,count,↓,2
+x-step7 (line1),1,workers,1T p50_ms,ms,↓,0.199349
+x-step7 (line1),1,workers,1T p99_ms,ms,↓,0.30096
+x-step7 (line1),1,workers,1T max_ms,ms,↓,0.335033
+x-step7 (line1),1,workers,1T min_cycles,count,·,9839
+x-step7 (line1),1,workers,1T max_cycles,count,·,9839
+x-step7 (line1),1,workers,1T total_cycles,count,·,9839
+x-step7 (line1),1,workers,2T switches,count,↓,43642
+x-step7 (line1),1,workers,2T p50_ms,ms,↓,0.6254
+x-step7 (line1),1,workers,2T p99_ms,ms,↓,0.912689
+x-step7 (line1),1,workers,2T max_ms,ms,↓,5.337462
+x-step7 (line1),1,workers,2T min_cycles,count,·,3140
+x-step7 (line1),1,workers,2T max_cycles,count,·,3141
+x-step7 (line1),1,workers,2T total_cycles,count,·,6281
+x-step7 (line1),1,workers,4T switches,count,↓,42010
+x-step7 (line1),1,workers,4T p50_ms,ms,↓,1.323615
+x-step7 (line1),1,workers,4T p99_ms,ms,↓,1.930335
+x-step7 (line1),1,workers,4T max_ms,ms,↓,6.276101
+x-step7 (line1),1,workers,4T min_cycles,count,·,1500
+x-step7 (line1),1,workers,4T max_cycles,count,·,1523
+x-step7 (line1),1,workers,4T total_cycles,count,·,6024
+x-step7 (line1),1,workers,8T switches,count,↓,42862
+x-step7 (line1),1,workers,8T p50_ms,ms,↓,2.596009
+x-step7 (line1),1,workers,8T p99_ms,ms,↓,4.053357
+x-step7 (line1),1,workers,8T max_ms,ms,↓,18.383473
+x-step7 (line1),1,workers,8T min_cycles,count,·,765
+x-step7 (line1),1,workers,8T max_cycles,count,·,790
+x-step7 (line1),1,workers,8T total_cycles,count,·,6193
+x-step7 (line1),1,workers,16T switches,count,↓,40797
+x-step7 (line1),1,workers,16T p50_ms,ms,↓,5.439578
+x-step7 (line1),1,workers,16T p99_ms,ms,↓,7.974865
+x-step7 (line1),1,workers,16T max_ms,ms,↓,26.13087
+x-step7 (line1),1,workers,16T min_cycles,count,·,362
+x-step7 (line1),1,workers,16T max_cycles,count,·,407
+x-step7 (line1),1,workers,16T total_cycles,count,·,5911
+x-step7 (line1),2,workers,1T switches,count,↓,2
+x-step7 (line1),2,workers,1T p50_ms,ms,↓,0.197195
+x-step7 (line1),2,workers,1T p99_ms,ms,↓,0.255431
+x-step7 (line1),2,workers,1T max_ms,ms,↓,0.749001
+x-step7 (line1),2,workers,1T min_cycles,count,·,9950
+x-step7 (line1),2,workers,1T max_cycles,count,·,9950
+x-step7 (line1),2,workers,1T total_cycles,count,·,9950
+x-step7 (line1),2,workers,2T switches,count,↓,40811
+x-step7 (line1),2,workers,2T p50_ms,ms,↓,0.6724
+x-step7 (line1),2,workers,2T p99_ms,ms,↓,0.961108
+x-step7 (line1),2,workers,2T max_ms,ms,↓,5.620569
+x-step7 (line1),2,workers,2T min_cycles,count,·,2915
+x-step7 (line1),2,workers,2T max_cycles,count,·,2938
+x-step7 (line1),2,workers,2T total_cycles,count,·,5853
+x-step7 (line1),2,workers,4T switches,count,↓,44858
+x-step7 (line1),2,workers,4T p50_ms,ms,↓,1.165353
+x-step7 (line1),2,workers,4T p99_ms,ms,↓,2.625571
+x-step7 (line1),2,workers,4T max_ms,ms,↓,7.032987
+x-step7 (line1),2,workers,4T min_cycles,count,·,1601
+x-step7 (line1),2,workers,4T max_cycles,count,·,1620
+x-step7 (line1),2,workers,4T total_cycles,count,·,6427
+x-step7 (line1),2,workers,8T switches,count,↓,41585
+x-step7 (line1),2,workers,8T p50_ms,ms,↓,2.422125
+x-step7 (line1),2,workers,8T p99_ms,ms,↓,8.131926
+x-step7 (line1),2,workers,8T max_ms,ms,↓,11.079567
+x-step7 (line1),2,workers,8T min_cycles,count,·,739
+x-step7 (line1),2,workers,8T max_cycles,count,·,763
+x-step7 (line1),2,workers,8T total_cycles,count,·,5962
+x-step7 (line1),2,workers,16T switches,count,↓,40357
+x-step7 (line1),2,workers,16T p50_ms,ms,↓,5.499202
+x-step7 (line1),2,workers,16T p99_ms,ms,↓,8.011532
+x-step7 (line1),2,workers,16T max_ms,ms,↓,15.636078
+x-step7 (line1),2,workers,16T min_cycles,count,·,356
+x-step7 (line1),2,workers,16T max_cycles,count,·,375
+x-step7 (line1),2,workers,16T total_cycles,count,·,5784
+x-step7 (line1),3,workers,1T switches,count,↓,2
+x-step7 (line1),3,workers,1T p50_ms,ms,↓,0.198501
+x-step7 (line1),3,workers,1T p99_ms,ms,↓,0.259814
+x-step7 (line1),3,workers,1T max_ms,ms,↓,0.322167
+x-step7 (line1),3,workers,1T min_cycles,count,·,9675
+x-step7 (line1),3,workers,1T max_cycles,count,·,9675
+x-step7 (line1),3,workers,1T total_cycles,count,·,9675
+x-step7 (line1),3,workers,2T switches,count,↓,44082
+x-step7 (line1),3,workers,2T p50_ms,ms,↓,0.614614
+x-step7 (line1),3,workers,2T p99_ms,ms,↓,0.884121
+x-step7 (line1),3,workers,2T max_ms,ms,↓,5.330607
+x-step7 (line1),3,workers,2T min_cycles,count,·,3171
+x-step7 (line1),3,workers,2T max_cycles,count,·,3172
+x-step7 (line1),3,workers,2T total_cycles,count,·,6343
+x-step7 (line1),3,workers,4T switches,count,↓,44152
+x-step7 (line1),3,workers,4T p50_ms,ms,↓,1.140791
+x-step7 (line1),3,workers,4T p99_ms,ms,↓,2.685649
+x-step7 (line1),3,workers,4T max_ms,ms,↓,11.180313
+x-step7 (line1),3,workers,4T min_cycles,count,·,1576
+x-step7 (line1),3,workers,4T max_cycles,count,·,1600
+x-step7 (line1),3,workers,4T total_cycles,count,·,6354
+x-step7 (line1),3,workers,8T switches,count,↓,41650
+x-step7 (line1),3,workers,8T p50_ms,ms,↓,2.65153
+x-step7 (line1),3,workers,8T p99_ms,ms,↓,4.030969
+x-step7 (line1),3,workers,8T max_ms,ms,↓,8.086352
+x-step7 (line1),3,workers,8T min_cycles,count,·,742
+x-step7 (line1),3,workers,8T max_cycles,count,·,766
+x-step7 (line1),3,workers,8T total_cycles,count,·,5972
+x-step7 (line1),3,workers,16T switches,count,↓,38973
+x-step7 (line1),3,workers,16T p50_ms,ms,↓,5.718314
+x-step7 (line1),3,workers,16T p99_ms,ms,↓,8.986879
+x-step7 (line1),3,workers,16T max_ms,ms,↓,11.940868
+x-step7 (line1),3,workers,16T min_cycles,count,·,344
+x-step7 (line1),3,workers,16T max_cycles,count,·,368
+x-step7 (line1),3,workers,16T total_cycles,count,·,5588
+x-step7 (line1),4,workers,1T switches,count,↓,2
+x-step7 (line1),4,workers,1T p50_ms,ms,↓,0.199491
+x-step7 (line1),4,workers,1T p99_ms,ms,↓,0.303126
+x-step7 (line1),4,workers,1T max_ms,ms,↓,0.32694
+x-step7 (line1),4,workers,1T min_cycles,count,·,9893
+x-step7 (line1),4,workers,1T max_cycles,count,·,9893
+x-step7 (line1),4,workers,1T total_cycles,count,·,9893
+x-step7 (line1),4,workers,2T switches,count,↓,43501
+x-step7 (line1),4,workers,2T p50_ms,ms,↓,0.630521
+x-step7 (line1),4,workers,2T p99_ms,ms,↓,0.905871
+x-step7 (line1),4,workers,2T max_ms,ms,↓,5.713286
+x-step7 (line1),4,workers,2T min_cycles,count,·,3108
+x-step7 (line1),4,workers,2T max_cycles,count,·,3127
+x-step7 (line1),4,workers,2T total_cycles,count,·,6235
+x-step7 (line1),4,workers,4T switches,count,↓,44167
+x-step7 (line1),4,workers,4T p50_ms,ms,↓,1.153487
+x-step7 (line1),4,workers,4T p99_ms,ms,↓,2.675152
+x-step7 (line1),4,workers,4T max_ms,ms,↓,6.559275
+x-step7 (line1),4,workers,4T min_cycles,count,·,1577
+x-step7 (line1),4,workers,4T max_cycles,count,·,1596
+x-step7 (line1),4,workers,4T total_cycles,count,·,6330
+x-step7 (line1),4,workers,8T switches,count,↓,42052
+x-step7 (line1),4,workers,8T p50_ms,ms,↓,2.645317
+x-step7 (line1),4,workers,8T p99_ms,ms,↓,3.137447
+x-step7 (line1),4,workers,8T max_ms,ms,↓,8.285126
+x-step7 (line1),4,workers,8T min_cycles,count,·,751
+x-step7 (line1),4,workers,8T max_cycles,count,·,775
+x-step7 (line1),4,workers,8T total_cycles,count,·,6032
+x-step7 (line1),4,workers,16T switches,count,↓,42721
+x-step7 (line1),4,workers,16T p50_ms,ms,↓,5.255047
+x-step7 (line1),4,workers,16T p99_ms,ms,↓,6.801766
+x-step7 (line1),4,workers,16T max_ms,ms,↓,11.710077
+x-step7 (line1),4,workers,16T min_cycles,count,·,381
+x-step7 (line1),4,workers,16T max_cycles,count,·,402
+x-step7 (line1),4,workers,16T total_cycles,count,·,6123
+x-step7 (line1),5,workers,1T switches,count,↓,2
+x-step7 (line1),5,workers,1T p50_ms,ms,↓,0.197607
+x-step7 (line1),5,workers,1T p99_ms,ms,↓,0.251416
+x-step7 (line1),5,workers,1T max_ms,ms,↓,0.320501
+x-step7 (line1),5,workers,1T min_cycles,count,·,9773
+x-step7 (line1),5,workers,1T max_cycles,count,·,9773
+x-step7 (line1),5,workers,1T total_cycles,count,·,9773
+x-step7 (line1),5,workers,2T switches,count,↓,42319
+x-step7 (line1),5,workers,2T p50_ms,ms,↓,0.639946
+x-step7 (line1),5,workers,2T p99_ms,ms,↓,0.928935
+x-step7 (line1),5,workers,2T max_ms,ms,↓,5.36273
+x-step7 (line1),5,workers,2T min_cycles,count,·,3047
+x-step7 (line1),5,workers,2T max_cycles,count,·,3048
+x-step7 (line1),5,workers,2T total_cycles,count,·,6095
+x-step7 (line1),5,workers,4T switches,count,↓,43395
+x-step7 (line1),5,workers,4T p50_ms,ms,↓,1.243321
+x-step7 (line1),5,workers,4T p99_ms,ms,↓,2.558471
+x-step7 (line1),5,workers,4T max_ms,ms,↓,6.329222
+x-step7 (line1),5,workers,4T min_cycles,count,·,1550
+x-step7 (line1),5,workers,4T max_cycles,count,·,1574
+x-step7 (line1),5,workers,4T total_cycles,count,·,6232
+x-step7 (line1),5,workers,8T switches,count,↓,42000
+x-step7 (line1),5,workers,8T p50_ms,ms,↓,2.598038
+x-step7 (line1),5,workers,8T p99_ms,ms,↓,3.976463
+x-step7 (line1),5,workers,8T max_ms,ms,↓,8.07485
+x-step7 (line1),5,workers,8T min_cycles,count,·,749
+x-step7 (line1),5,workers,8T max_cycles,count,·,769
+x-step7 (line1),5,workers,8T total_cycles,count,·,6019
+x-step7 (line1),5,workers,16T switches,count,↓,39271
+x-step7 (line1),5,workers,16T p50_ms,ms,↓,5.624672
+x-step7 (line1),5,workers,16T p99_ms,ms,↓,9.46208
+x-step7 (line1),5,workers,16T max_ms,ms,↓,18.132928
+x-step7 (line1),5,workers,16T min_cycles,count,·,345
+x-step7 (line1),5,workers,16T max_cycles,count,·,373
+x-step7 (line1),5,workers,16T total_cycles,count,·,5649
+x-step7 (line1),6,workers,1T switches,count,↓,2
+x-step7 (line1),6,workers,1T p50_ms,ms,↓,0.197197
+x-step7 (line1),6,workers,1T p99_ms,ms,↓,0.305611
+x-step7 (line1),6,workers,1T max_ms,ms,↓,0.324078
+x-step7 (line1),6,workers,1T min_cycles,count,·,9984
+x-step7 (line1),6,workers,1T max_cycles,count,·,9984
+x-step7 (line1),6,workers,1T total_cycles,count,·,9984
+x-step7 (line1),6,workers,2T switches,count,↓,44758
+x-step7 (line1),6,workers,2T p50_ms,ms,↓,0.612385
+x-step7 (line1),6,workers,2T p99_ms,ms,↓,0.879209
+x-step7 (line1),6,workers,2T max_ms,ms,↓,5.764869
+x-step7 (line1),6,workers,2T min_cycles,count,·,3197
+x-step7 (line1),6,workers,2T max_cycles,count,·,3221
+x-step7 (line1),6,workers,2T total_cycles,count,·,6418
+x-step7 (line1),6,workers,4T switches,count,↓,45849
+x-step7 (line1),6,workers,4T p50_ms,ms,↓,1.141616
+x-step7 (line1),6,workers,4T p99_ms,ms,↓,2.529826
+x-step7 (line1),6,workers,4T max_ms,ms,↓,6.315352
+x-step7 (line1),6,workers,4T min_cycles,count,·,1636
+x-step7 (line1),6,workers,4T max_cycles,count,·,1660
+x-step7 (line1),6,workers,4T total_cycles,count,·,6572
+x-step7 (line1),6,workers,8T switches,count,↓,41786
+x-step7 (line1),6,workers,8T p50_ms,ms,↓,2.640926
+x-step7 (line1),6,workers,8T p99_ms,ms,↓,3.958944
+x-step7 (line1),6,workers,8T max_ms,ms,↓,9.221276
+x-step7 (line1),6,workers,8T min_cycles,count,·,745
+x-step7 (line1),6,workers,8T max_cycles,count,·,765
+x-step7 (line1),6,workers,8T total_cycles,count,·,5988
+x-step7 (line1),6,workers,16T switches,count,↓,43080
+x-step7 (line1),6,workers,16T p50_ms,ms,↓,5.083449
+x-step7 (line1),6,workers,16T p99_ms,ms,↓,8.449772
+x-step7 (line1),6,workers,16T max_ms,ms,↓,12.309976
+x-step7 (line1),6,workers,16T min_cycles,count,·,380
+x-step7 (line1),6,workers,16T max_cycles,count,·,404
+x-step7 (line1),6,workers,16T total_cycles,count,·,6177
+x-step7 (line1),7,workers,1T switches,count,↓,2
+x-step7 (line1),7,workers,1T p50_ms,ms,↓,0.1973
+x-step7 (line1),7,workers,1T p99_ms,ms,↓,0.302266
+x-step7 (line1),7,workers,1T max_ms,ms,↓,0.327462
+x-step7 (line1),7,workers,1T min_cycles,count,·,10010
+x-step7 (line1),7,workers,1T max_cycles,count,·,10010
+x-step7 (line1),7,workers,1T total_cycles,count,·,10010
+x-step7 (line1),7,workers,2T switches,count,↓,42052
+x-step7 (line1),7,workers,2T p50_ms,ms,↓,0.639163
+x-step7 (line1),7,workers,2T p99_ms,ms,↓,0.919977
+x-step7 (line1),7,workers,2T max_ms,ms,↓,10.424082
+x-step7 (line1),7,workers,2T min_cycles,count,·,3026
+x-step7 (line1),7,workers,2T max_cycles,count,·,3072
+x-step7 (line1),7,workers,2T total_cycles,count,·,6098
+x-step7 (line1),7,workers,4T switches,count,↓,46341
+x-step7 (line1),7,workers,4T p50_ms,ms,↓,1.132495
+x-step7 (line1),7,workers,4T p99_ms,ms,↓,2.464811
+x-step7 (line1),7,workers,4T max_ms,ms,↓,11.343251
+x-step7 (line1),7,workers,4T min_cycles,count,·,1655
+x-step7 (line1),7,workers,4T max_cycles,count,·,1679
+x-step7 (line1),7,workers,4T total_cycles,count,·,6667
+x-step7 (line1),7,workers,8T switches,count,↓,42072
+x-step7 (line1),7,workers,8T p50_ms,ms,↓,2.547858
+x-step7 (line1),7,workers,8T p99_ms,ms,↓,4.264849
+x-step7 (line1),7,workers,8T max_ms,ms,↓,36.102931
+x-step7 (line1),7,workers,8T min_cycles,count,·,695
+x-step7 (line1),7,workers,8T max_cycles,count,·,777
+x-step7 (line1),7,workers,8T total_cycles,count,·,6055
+x-step7 (line1),7,workers,16T switches,count,↓,38783
+x-step7 (line1),7,workers,16T p50_ms,ms,↓,5.5506
+x-step7 (line1),7,workers,16T p99_ms,ms,↓,10.046157
+x-step7 (line1),7,workers,16T max_ms,ms,↓,11.741468
+x-step7 (line1),7,workers,16T min_cycles,count,·,344
+x-step7 (line1),7,workers,16T max_cycles,count,·,366
+x-step7 (line1),7,workers,16T total_cycles,count,·,5561
 x-step8 dense layout (line1),1,inline,random clone and finish median_ms,ms,↓,4.965248634107411
 x-step8 dense layout (line1),1,inline,random clone and finish p90_ms,ms,↓,5.265463143587112
 x-step8 dense layout (line1),1,inline,random clone and finish mean_ms,ms,↓,5.013888829077284
