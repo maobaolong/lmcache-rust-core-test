@@ -1,5 +1,7 @@
 # Y series · CPU acceptance on yotta-26
 
+[Server refactor retest](04-recheck/) · **PASS after [17 inline pairs](04-recheck/tuned/confirmation/tables.md)**. Of 162 checks, 74 improved and 88 regressed against pre-refactor y-step8 (line1), worst −8.93%. Both earlier failures remain visible. [Reader handoff](04-recheck/tuned/) · [Server read breakdown](04-recheck/tuned/profile/).
+
 [Standard Server integration and gRPC read latency](03-server/README.md) covers the updated #70–75. The original tables below describe earlier revisions.
 
 [Findings and regressions](FINDINGS.md) · [Protocol, revisions and replay](METHOD.md) · [All blocks](BLOCKS.md) · [GC windows](GC.md) · [Controls](controls/raw/) · [Diagnostics](diagnostic/) · [Issue #54](https://github.com/maobaolong/LMCache/issues/54)

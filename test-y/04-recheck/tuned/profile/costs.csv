@@ -1,0 +1,334 @@
+chunks,group,phase,backend,mean_ms,share_pct
+4,By function,Outside Server dispatch,python,1.5578401181818182,52.15468431797867
+4,By function,Outside Server dispatch,rust,1.552485103030303,53.69341292206684
+4,By function,Outside Server dispatch,full,1.5426384303030303,53.385012344235925
+4,By function,Server dispatch outside handlers,python,0.5067140939393939,16.964201461009797
+4,By function,Server dispatch outside handlers,rust,0.4802917909090909,16.611112983966223
+4,By function,Server dispatch outside handlers,full,0.4719171181818182,16.331306600888798
+4,By function,"Hashing, sessions and keys",python,0.1148490393939394,3.84501292777396
+4,By function,"Hashing, sessions and keys",rust,0.11374092424242424,3.9337822949575845
+4,By function,"Hashing, sessions and keys",full,0.11516258787878787,3.9853513660330395
+4,By function,Prefetch and storage outside L1,python,0.28266508787878786,9.463300022879034
+4,By function,Prefetch and storage outside L1,rust,0.2829616212121212,9.786358103652178
+4,By function,Prefetch and storage outside L1,full,0.29412781818181816,10.178676283421188
+4,By function,"L1 reserve, access and release",python,0.0659955909090909,2.2094560090410895
+4,By function,"L1 reserve, access and release",rust,0.08511598484848484,2.9437755710618734
+4,By function,"L1 reserve, access and release",full,0.0793777393939394,2.746970070342784
+4,By function,Views and Server encoding,python,0.10414963333333334,3.4868091949467073
+4,By function,Views and Server encoding,rust,0.040408012121212124,1.3975297256953938
+4,By function,Views and Server encoding,full,0.040467554545454545,1.4004324386795928
+4,By function,Client decode,python,0.07817024545454546,2.617049353882988
+4,By function,Client decode,rust,0.08130565151515151,2.8119934363167203
+4,By function,Client decode,full,0.07670639393939394,2.6545246811542014
+4,By function,Remaining handler work,python,0.2570540757575758,8.605872975869424
+4,By function,Remaining handler work,rust,0.24563440909090908,8.495379266082809
+4,By function,Remaining handler work,full,0.25969576666666666,8.987110289040606
+4,By function,GC overlap,python,0.01952318787878788,0.6536137366183367
+4,By function,GC overlap,rust,0.009444884848484849,0.3266556962003719
+4,By function,GC overlap,full,0.009553633333333334,0.3306159262038592
+4,By function,Total,python,2.9869610727272726,100.0
+4,By function,Total,rust,2.891388381818182,100.0
+4,By function,Total,full,2.8896470424242424,100.0
+4,Client boundaries,lookup,python,0.6781788545454546,22.70464321539474
+4,Client boundaries,lookup,rust,0.6931813969696969,23.97399814319673
+4,Client boundaries,lookup,full,0.6963755636363637,24.098983488728987
+4,Client boundaries,wait_prefetch_status,python,0.49011011818181816,16.408319567898438
+4,Client boundaries,wait_prefetch_status,rust,0.4832244,16.712538621191236
+4,Client boundaries,wait_prefetch_status,full,0.4855261727272727,16.80226566078967
+4,Client boundaries,prepare_retrieve,python,0.7363548818181819,24.6523092832223
+4,Client boundaries,prepare_retrieve,rust,0.6412026757575757,22.176290109956465
+4,Client boundaries,prepare_retrieve,full,0.6367758727272728,22.036458549382402
+4,Client boundaries,decode,python,0.07817024545454546,2.617049353882988
+4,Client boundaries,decode,rust,0.08130565151515151,2.8119934363167203
+4,Client boundaries,decode,full,0.07670639393939394,2.6545246811542014
+4,Client boundaries,commit_retrieve,python,0.5419862909090909,18.145073796165185
+4,Client boundaries,commit_retrieve,rust,0.5227952121212122,18.081113398970793
+4,Client boundaries,commit_retrieve,full,0.5219621272727273,18.063179329847568
+4,Client boundaries,end_session,python,0.4621606818181818,15.472604783436353
+4,Client boundaries,end_session,rust,0.4696790454545455,16.244066290368046
+4,Client boundaries,end_session,full,0.4723009121212121,16.344588290097175
+4,By exclusive span,"Client, RPC and scheduling outside dispatch",python,1.5578401181818182,52.15468431797867
+4,By exclusive span,"Client, RPC and scheduling outside dispatch",rust,1.552485103030303,53.69341292206684
+4,By exclusive span,"Client, RPC and scheduling outside dispatch",full,1.5426384303030303,53.385012344235925
+4,By exclusive span,Server dispatch and protobuf outside handlers,python,0.5067140939393939,16.964201461009797
+4,By exclusive span,Server dispatch and protobuf outside handlers,rust,0.4802917909090909,16.611112983966223
+4,By exclusive span,Server dispatch and protobuf outside handlers,full,0.4719171181818182,16.331306600888798
+4,By exclusive span,Lookup hashing,python,0.013592942424242424,0.45507598168432983
+4,By exclusive span,Lookup hashing,rust,0.013736081818181818,0.4750687214681344
+4,By exclusive span,Lookup hashing,full,0.01496090909090909,0.5177417473920197
+4,By exclusive span,Session token updates,python,0.003980921212121212,0.1332766351884993
+4,By exclusive span,Session token updates,rust,0.004030169696969697,0.13938527671731943
+4,By exclusive span,Session token updates,full,0.00408809696969697,0.1414739208518456
+4,By exclusive span,Lookup ObjectKey construction,python,0.020294439393939392,0.6794343448007967
+4,By exclusive span,Lookup ObjectKey construction,rust,0.021566269696969696,0.7458793786605814
+4,By exclusive span,Lookup ObjectKey construction,full,0.02211349090909091,0.7652661582689007
+4,By exclusive span,Retrieve key resolution,python,0.07698073636363637,2.5772259661003343
+4,By exclusive span,Retrieve key resolution,rust,0.07440840303030304,2.5734489181115494
+4,By exclusive span,Retrieve key resolution,full,0.0740000909090909,2.5608695395202736
+4,By exclusive span,Submit prefetch outside L1,python,0.17130013333333333,5.7349302238119275
+4,By exclusive span,Submit prefetch outside L1,rust,0.1721914303030303,5.955319990417605
+4,By exclusive span,Submit prefetch outside L1,full,0.17819541515151516,6.166684461297383
+4,By exclusive span,Consume prefetch result,python,0.08377536060606061,2.804702122534484
+4,By exclusive span,Consume prefetch result,rust,0.08412343939393939,2.9094479289925186
+4,By exclusive span,Consume prefetch result,full,0.08875563636363637,3.0715044107662246
+4,By exclusive span,L1 reservation,python,0.01930671212121212,0.6463663787751993
+4,By exclusive span,L1 reservation,rust,0.0344958,1.1930531441890946
+4,By exclusive span,L1 reservation,full,0.02946979696969697,1.019840711929079
+4,By exclusive span,L1 result access,python,0.014299827272727272,0.47874166835628296
+4,By exclusive span,L1 result access,rust,0.025217736363636365,0.8721670365078655
+4,By exclusive span,L1 result access,full,0.025303836363636364,0.8756722185145471
+4,By exclusive span,L1 read release,python,0.032389051515151514,1.0843479619096068
+4,By exclusive span,L1 read release,rust,0.025402448484848485,0.8785553903649135
+4,By exclusive span,L1 read release,full,0.02460410606060606,0.8514571398991578
+4,By exclusive span,Storage read orchestration,python,0.01549280303030303,0.5186811161270737
+4,By exclusive span,Storage read orchestration,rust,0.015669781818181818,0.5419466273267738
+4,By exclusive span,Storage read orchestration,full,0.016236860606060607,0.5618977116471237
+4,By exclusive span,Storage finish orchestration,python,0.01209679090909091,0.4049865604055503
+4,By exclusive span,Storage finish orchestration,rust,0.010976969696969697,0.3796435569152798
+4,By exclusive span,Storage finish orchestration,full,0.010939906060606061,0.3785896997104577
+4,By exclusive span,Collect inline views,python,0.05627262727272727,1.8839424385717563
+4,By exclusive span,Collect inline views,rust,0.025148651515151516,0.8697777051776551
+4,By exclusive span,Collect inline views,full,0.02499901212121212,0.8651233785368967
+4,By exclusive span,Build response frames,python,0.03691249393939394,1.235787579437406
+4,By exclusive span,Build response frames,rust,0.008773539393939394,0.30343690419141683
+4,By exclusive span,Build response frames,full,0.008997609090909091,0.31137398300937924
+4,By exclusive span,Encode response envelope,python,0.010964512121212121,0.36707917693754444
+4,By exclusive span,Encode response envelope,rust,0.006485821212121212,0.22431511632632195
+4,By exclusive span,Encode response envelope,full,0.006470933333333333,0.22393507713331673
+4,By exclusive span,Client tensor validation and reconstruction,python,0.05877098484848485,1.967584558938475
+4,By exclusive span,Client tensor validation and reconstruction,rust,0.061951960606060605,2.1426371149455736
+4,By exclusive span,Client tensor validation and reconstruction,full,0.057953954545454545,2.0055720887224555
+4,By exclusive span,Client envelope decode and residual,python,0.019399260606060606,0.6494647949445129
+4,By exclusive span,Client envelope decode and residual,rust,0.01935369090909091,0.6693563213711468
+4,By exclusive span,Client envelope decode and residual,full,0.018752439393939394,0.6489525924317459
+4,By exclusive span,Remaining server handlers,python,0.2570540757575758,8.605872975869424
+4,By exclusive span,Remaining server handlers,rust,0.24563440909090908,8.495379266082809
+4,By exclusive span,Remaining server handlers,full,0.25969576666666666,8.987110289040606
+4,By exclusive span,Server GC overlap,python,0.01775242121212121,0.5943305178701976
+4,By exclusive span,Server GC overlap,rust,0.007371054545454545,0.2549313192169442
+4,By exclusive span,Server GC overlap,full,0.007383290909090909,0.2555083994928587
+4,By exclusive span,Client GC overlap,python,0.0017707666666666668,0.05928321874813895
+4,By exclusive span,Client GC overlap,rust,0.002073830303030303,0.07172437698342772
+4,By exclusive span,Client GC overlap,full,0.002170342424242424,0.07510752671100052
+128,By function,Outside Server dispatch,python,1.9124384666666667,21.80157342826777
+128,By function,Outside Server dispatch,rust,1.8160805333333334,28.83545184491243
+128,By function,Outside Server dispatch,full,1.903674193939394,24.687165102364546
+128,By function,Server dispatch outside handlers,python,0.6463464878787879,7.36827388760554
+128,By function,Server dispatch outside handlers,rust,0.6374598484848485,10.121490994846862
+128,By function,Server dispatch outside handlers,full,0.6582994636363636,8.536937464051332
+128,By function,"Hashing, sessions and keys",python,0.7220082515151515,8.230809087760521
+128,By function,"Hashing, sessions and keys",rust,0.7685848848484849,12.203474476485798
+128,By function,"Hashing, sessions and keys",full,0.7725587757575758,10.018671319455358
+128,By function,Prefetch and storage outside L1,python,0.819904106060606,9.346810307353092
+128,By function,Prefetch and storage outside L1,rust,0.6691923,10.625334057305494
+128,By function,Prefetch and storage outside L1,full,0.5644348848484848,7.319685919024588
+128,By function,"L1 reserve, access and release",python,0.7380113727272727,8.413242786030375
+128,By function,"L1 reserve, access and release",rust,0.23727769393939394,3.767459312447486
+128,By function,"L1 reserve, access and release",full,0.23298815757575758,3.0214293660544156
+128,By function,Views and Server encoding,python,1.2772374393939394,14.560356479763865
+128,By function,Views and Server encoding,rust,0.33078186060606063,5.2521043189475645
+128,By function,Views and Server encoding,full,0.33723583333333335,4.373330647880046
+128,By function,Client decode,python,0.8997090666666667,10.256577465313269
+128,By function,Client decode,rust,1.0050075606060607,15.957357939649174
+128,By function,Client decode,full,0.8902114212121213,11.54441048864367
+128,By function,Remaining handler work,python,0.824659906060606,9.401025867601092
+128,By function,Remaining handler work,rust,0.6809624515151516,10.812218741653455
+128,By function,Remaining handler work,full,0.5460742939393939,7.081582707565006
+128,By function,GC overlap,python,0.9317052939393939,10.621330690304475
+128,By function,GC overlap,rust,0.15273532121212122,2.425108313751736
+128,By function,GC overlap,full,1.8057129242424241,23.416786984961043
+128,By function,Total,python,8.772020390909091,100.0
+128,By function,Total,rust,6.298082454545455,100.0
+128,By function,Total,full,7.711189948484848,100.0
+128,Client boundaries,lookup,python,1.6298100454545454,18.579642691478508
+128,Client boundaries,lookup,rust,1.2947132787878788,20.557261486048944
+128,Client boundaries,lookup,full,1.1955667,15.504308777076798
+128,Client boundaries,wait_prefetch_status,python,0.5202462878787879,5.930746449449053
+128,Client boundaries,wait_prefetch_status,rust,0.49621191515151514,7.878777687221114
+128,Client boundaries,wait_prefetch_status,full,0.5098425757575757,6.611723730884796
+128,Client boundaries,prepare_retrieve,python,4.021699978787879,45.84690640887907
+128,Client boundaries,prepare_retrieve,rust,1.8400176727272728,29.21552212132908
+128,Client boundaries,prepare_retrieve,full,3.3756350484848485,43.77579946851288
+128,Client boundaries,decode,python,0.9078524969696969,10.349411612295754
+128,Client boundaries,decode,rust,1.0115714696969698,16.061578694748558
+128,Client boundaries,decode,full,1.072722903030303,13.911249887458412
+128,Client boundaries,commit_retrieve,python,0.7959252696969698,9.07345439508815
+128,Client boundaries,commit_retrieve,rust,0.7580543060606061,12.03627154029244
+128,Client boundaries,commit_retrieve,full,0.7894403303030303,10.237594140164392
+128,Client boundaries,end_session,python,0.8964863121212121,10.219838442809461
+128,Client boundaries,end_session,rust,0.8975138121212122,14.250588470359865
+128,Client boundaries,end_session,full,0.7679823909090909,9.959323995902732
+128,By exclusive span,"Client, RPC and scheduling outside dispatch",python,1.9124384666666667,21.80157342826777
+128,By exclusive span,"Client, RPC and scheduling outside dispatch",rust,1.8160805333333334,28.83545184491243
+128,By exclusive span,"Client, RPC and scheduling outside dispatch",full,1.903674193939394,24.687165102364546
+128,By exclusive span,Server dispatch and protobuf outside handlers,python,0.6463464878787879,7.36827388760554
+128,By exclusive span,Server dispatch and protobuf outside handlers,rust,0.6374598484848485,10.121490994846862
+128,By exclusive span,Server dispatch and protobuf outside handlers,full,0.6582994636363636,8.536937464051332
+128,By exclusive span,Lookup hashing,python,0.11933692424242424,1.3604268905496324
+128,By exclusive span,Lookup hashing,rust,0.1329995484848485,2.11174670139258
+128,By exclusive span,Lookup hashing,full,0.1270615696969697,1.64775567124936
+128,By exclusive span,Session token updates,python,0.0041912,0.047779186700746414
+128,By exclusive span,Session token updates,rust,0.004167363636363637,0.06616876908869247
+128,By exclusive span,Session token updates,full,0.004203309090909091,0.05450921477735078
+128,By exclusive span,Lookup ObjectKey construction,python,0.12728125151515152,1.4509912864208547
+128,By exclusive span,Lookup ObjectKey construction,rust,0.14909064545454545,2.3672387036937517
+128,By exclusive span,Lookup ObjectKey construction,full,0.14898034242424243,1.9320019791953795
+128,By exclusive span,Retrieve key resolution,python,0.47119887575757574,5.371611724089289
+128,By exclusive span,Retrieve key resolution,rust,0.48232732727272726,7.658320302310774
+128,By exclusive span,Retrieve key resolution,full,0.49231355454545456,6.384404454233267
+128,By exclusive span,Submit prefetch outside L1,python,0.561261690909091,6.398317216530369
+128,By exclusive span,Submit prefetch outside L1,rust,0.43337994545454545,6.8811411819762105
+128,By exclusive span,Submit prefetch outside L1,full,0.3247221727272727,4.211051405770085
+128,By exclusive span,Consume prefetch result,python,0.09248061515151515,1.0542681278688968
+128,By exclusive span,Consume prefetch result,rust,0.09519693939393939,1.5115225956629674
+128,By exclusive span,Consume prefetch result,full,0.09813466666666666,1.2726267582858453
+128,By exclusive span,L1 reservation,python,0.24023171515151515,2.7386132777402112
+128,By exclusive span,L1 reservation,rust,0.1035902303030303,1.644789998394942
+128,By exclusive span,L1 reservation,full,0.0959720606060606,1.2445817214620412
+128,By exclusive span,L1 result access,python,0.1693394303030303,1.9304495744050676
+128,By exclusive span,L1 result access,rust,0.07892460909090909,1.2531529979247507
+128,By exclusive span,L1 result access,full,0.0804706606060606,1.0435569755595513
+128,By exclusive span,L1 read release,python,0.32844022727272726,3.744179933885097
+128,By exclusive span,L1 read release,rust,0.05476285454545454,0.8695163161277935
+128,By exclusive span,L1 read release,full,0.05654543636363636,0.7332906690328233
+128,By exclusive span,Storage read orchestration,python,0.1191615,1.3584270748332206
+128,By exclusive span,Storage read orchestration,rust,0.09943872424242424,1.5788730134940878
+128,By exclusive span,Storage read orchestration,full,0.09936742424242424,1.288613364555346
+128,By exclusive span,Storage finish orchestration,python,0.0470003,0.5357978881206079
+128,By exclusive span,Storage finish orchestration,rust,0.04117669090909091,0.6537972661722276
+128,By exclusive span,Storage finish orchestration,full,0.04221062121212121,0.547394390413312
+128,By exclusive span,Collect inline views,python,0.6384285090909091,7.278009861360403
+128,By exclusive span,Collect inline views,rust,0.17505078484848485,2.779429867929835
+128,By exclusive span,Collect inline views,full,0.17548723333333333,2.275747770521648
+128,By exclusive span,Build response frames,python,0.5749975242424242,6.554904099839128
+128,By exclusive span,Build response frames,rust,0.11443043636363637,1.816909149562651
+128,By exclusive span,Build response frames,full,0.11665432424242424,1.5127927728630954
+128,By exclusive span,Encode response envelope,python,0.06381140606060606,0.7274425185643344
+128,By exclusive span,Encode response envelope,rust,0.041300639393939395,0.6557653014550784
+128,By exclusive span,Encode response envelope,full,0.045094275757575755,0.5847901044953019
+128,By exclusive span,Client tensor validation and reconstruction,python,0.7691384151515152,8.76808740605088
+128,By exclusive span,Client tensor validation and reconstruction,rust,0.8672512969696969,13.770084835008534
+128,By exclusive span,Client tensor validation and reconstruction,full,0.7545577454545455,9.785230950027454
+128,By exclusive span,Client envelope decode and residual,python,0.13057065151515151,1.4884900592623882
+128,By exclusive span,Client envelope decode and residual,rust,0.13775626363636365,2.1872731046406377
+128,By exclusive span,Client envelope decode and residual,full,0.13565367575757575,1.759179538616216
+128,By exclusive span,Remaining server handlers,python,0.824659906060606,9.401025867601092
+128,By exclusive span,Remaining server handlers,rust,0.6809624515151516,10.812218741653455
+128,By exclusive span,Remaining server handlers,full,0.5460742939393939,7.081582707565006
+128,By exclusive span,Server GC overlap,python,0.9235618636363636,10.528496543321989
+128,By exclusive span,Server GC overlap,rust,0.14617141212121212,2.3208875586523523
+128,By exclusive span,Server GC overlap,full,1.6232014424242425,21.0499475861463
+128,By exclusive span,Client GC overlap,python,0.008143430303030302,0.09283414698248729
+128,By exclusive span,Client GC overlap,rust,0.006563909090909091,0.104220755099384
+128,By exclusive span,Client GC overlap,full,0.18251148181818183,2.3668393988147454
+512,By function,Outside Server dispatch,python,3.7427617,12.390608481240461
+512,By function,Outside Server dispatch,rust,3.939117381818182,17.06920826372178
+512,By function,Outside Server dispatch,full,3.7232904303030305,17.665402716045055
+512,By function,Server dispatch outside handlers,python,0.9671940242424243,3.201946434308996
+512,By function,Server dispatch outside handlers,rust,1.2933329,5.604343939157644
+512,By function,Server dispatch outside handlers,full,1.164713587878788,5.526062219393923
+512,By function,"Hashing, sessions and keys",python,2.6379723,8.733145354580659
+512,By function,"Hashing, sessions and keys",rust,2.5573806666666665,11.081787867108513
+512,By function,"Hashing, sessions and keys",full,2.520239993939394,11.957448731819417
+512,By function,Prefetch and storage outside L1,python,2.5205472909090907,8.3444037166742
+512,By function,Prefetch and storage outside L1,rust,1.8120201151515152,7.851948983885842
+512,By function,Prefetch and storage outside L1,full,1.3189879575757575,6.2580273777603574
+512,By function,"L1 reserve, access and release",python,2.860909409090909,9.47119032139889
+512,By function,"L1 reserve, access and release",rust,0.6320482212121212,2.738827426260881
+512,By function,"L1 reserve, access and release",full,0.6282946424242424,2.980986331988729
+512,By function,Views and Server encoding,python,5.139320915151515,17.01399085041745
+512,By function,Views and Server encoding,rust,1.2772182787878787,5.53451514278049
+512,By function,Views and Server encoding,full,1.2582277212121211,5.9697463358760245
+512,By function,Client decode,python,3.3894236363636363,11.22086433000641
+512,By function,Client decode,rust,4.062137190909091,17.602284721820823
+512,By function,Client decode,full,3.3651876818181816,15.966360058985238
+512,By function,Remaining handler work,python,2.338770493939394,7.742622117213714
+512,By function,Remaining handler work,rust,1.8842871666666667,8.165100696147807
+512,By function,Remaining handler work,full,1.276138387878788,6.054724702592844
+512,By function,GC overlap,python,6.609540096969697,21.88122839415922
+512,By function,GC overlap,rust,5.619787272727272,24.351982959116214
+512,By function,GC overlap,full,5.82165636969697,27.62124152553841
+512,By function,Total,python,30.206439866666667,100.0
+512,By function,Total,rust,23.077329193939395,100.0
+512,By function,Total,full,21.076736772727273,100.0
+512,Client boundaries,lookup,python,4.547452251515152,15.05457866464212
+512,Client boundaries,lookup,rust,3.1274864424242423,13.552202753365359
+512,Client boundaries,lookup,full,2.5906419515151513,12.291475570674546
+512,Client boundaries,wait_prefetch_status,python,0.5562538484848485,1.8415074763533597
+512,Client boundaries,wait_prefetch_status,rust,0.578473409090909,2.5066739925988863
+512,Client boundaries,wait_prefetch_status,full,0.5457991939393939,2.5895811093757324
+512,Client boundaries,prepare_retrieve,python,16.74875939090909,55.44764449183447
+512,Client boundaries,prepare_retrieve,rust,6.738511184848485,29.199701266202695
+512,Client boundaries,prepare_retrieve,full,10.998075087878789,52.18110946904267
+512,Client boundaries,decode,python,4.558934148484848,15.092590085452976
+512,Client boundaries,decode,rust,4.542725018181818,19.68479532447297
+512,Client boundaries,decode,full,3.9956153212121213,18.95746653904384
+512,Client boundaries,commit_retrieve,python,1.4781859636363637,4.893611991883782
+512,Client boundaries,commit_retrieve,rust,5.762256963636363,24.96934075521034
+512,Client boundaries,commit_retrieve,full,1.379289303030303,6.544131180757859
+512,Client boundaries,end_session,python,2.3168542636363636,7.670067289833293
+512,Client boundaries,end_session,rust,2.327876175757576,10.087285908149745
+512,Client boundaries,end_session,full,1.5673159151515152,7.43623613110536
+512,By exclusive span,"Client, RPC and scheduling outside dispatch",python,3.7427617,12.390608481240461
+512,By exclusive span,"Client, RPC and scheduling outside dispatch",rust,3.939117381818182,17.06920826372178
+512,By exclusive span,"Client, RPC and scheduling outside dispatch",full,3.7232904303030305,17.665402716045055
+512,By exclusive span,Server dispatch and protobuf outside handlers,python,0.9671940242424243,3.201946434308996
+512,By exclusive span,Server dispatch and protobuf outside handlers,rust,1.2933329,5.604343939157644
+512,By exclusive span,Server dispatch and protobuf outside handlers,full,1.164713587878788,5.526062219393923
+512,By exclusive span,Lookup hashing,python,0.5156854696969697,1.707203735273807
+512,By exclusive span,Lookup hashing,rust,0.4564745787878788,1.9780216980557648
+512,By exclusive span,Lookup hashing,full,0.4480280787878788,2.12569945537117
+512,By exclusive span,Session token updates,python,0.004594557575757576,0.015210523305752927
+512,By exclusive span,Session token updates,rust,0.004252136363636363,0.018425599981271083
+512,By exclusive span,Session token updates,full,0.004337433333333333,0.020579245165436875
+512,By exclusive span,Lookup ObjectKey construction,python,0.47235978484848484,1.5637717881799837
+512,By exclusive span,Lookup ObjectKey construction,rust,0.5029810818181818,2.179546331341824
+512,By exclusive span,Lookup ObjectKey construction,full,0.4848641181818182,2.300470530187668
+512,By exclusive span,Retrieve key resolution,python,1.6453324878787878,5.446959307821114
+512,By exclusive span,Retrieve key resolution,rust,1.5936728696969698,6.905794237729654
+512,By exclusive span,Retrieve key resolution,full,1.5830103636363637,7.510699501095143
+512,By exclusive span,Submit prefetch outside L1,python,1.8438909060606061,6.104297342552347
+512,By exclusive span,Submit prefetch outside L1,rust,1.2072021272727274,5.231117158868473
+512,By exclusive span,Submit prefetch outside L1,full,0.7279427181818182,3.453773352257055
+512,By exclusive span,Consume prefetch result,python,0.11767582121212121,0.38957196455971144
+512,By exclusive span,Consume prefetch result,rust,0.11763312121212122,0.5097345547378777
+512,By exclusive span,Consume prefetch result,full,0.11891824242424243,0.5642156264821764
+512,By exclusive span,L1 reservation,python,0.9661185272727273,3.198385945305841
+512,By exclusive span,L1 reservation,rust,0.2670755393939394,1.1573069706180696
+512,By exclusive span,L1 reservation,full,0.26005906363636366,1.2338677777333777
+512,By exclusive span,L1 result access,python,0.6236691,2.064689194598632
+512,By exclusive span,L1 result access,rust,0.21821325454545454,0.9455741291013956
+512,By exclusive span,L1 result access,full,0.2229298,1.057705480710207
+512,By exclusive span,L1 read release,python,1.271121781818182,4.208115181494417
+512,By exclusive span,L1 read release,rust,0.14675942727272728,0.6359463265414157
+512,By exclusive span,L1 read release,full,0.1453057787878788,0.6894130735451445
+512,By exclusive span,Storage read orchestration,python,0.41122740606060604,1.3613898489057052
+512,By exclusive span,Storage read orchestration,rust,0.33841944242424243,1.466458443176859
+512,By exclusive span,Storage read orchestration,full,0.33046203333333335,1.5678994186659023
+512,By exclusive span,Storage finish orchestration,python,0.14775315757575758,0.4891445606564373
+512,By exclusive span,Storage finish orchestration,rust,0.14876542424242425,0.6446388271026323
+512,By exclusive span,Storage finish orchestration,full,0.14166496363636363,0.672138980355224
+512,By exclusive span,Collect inline views,python,2.511264996969697,8.313674196809012
+512,By exclusive span,Collect inline views,rust,0.6457866303030303,2.79835948465227
+512,By exclusive span,Collect inline views,full,0.6311550121212122,2.994557549050523
+512,By exclusive span,Build response frames,python,2.347895578787879,7.77283118815608
+512,By exclusive span,Build response frames,rust,0.4418580424242424,1.9146844884471461
+512,By exclusive span,Build response frames,full,0.4357506393939394,2.0674483156130172
+512,By exclusive span,Encode response envelope,python,0.2801603393939394,0.9274854654523561
+512,By exclusive span,Encode response envelope,rust,0.18957360606060605,0.8214711696810746
+512,By exclusive span,Encode response envelope,full,0.1913220696969697,0.9077404712124851
+512,By exclusive span,Client tensor validation and reconstruction,python,2.8825800393939396,9.5429320771261
+512,By exclusive span,Client tensor validation and reconstruction,rust,3.5414863242424244,15.346170670271912
+512,By exclusive span,Client tensor validation and reconstruction,full,2.8664870393939395,13.600241205759595
+512,By exclusive span,Client envelope decode and residual,python,0.5068435969696969,1.677932252880313
+512,By exclusive span,Client envelope decode and residual,rust,0.5206508666666667,2.256114051548915
+512,By exclusive span,Client envelope decode and residual,full,0.49870064242424245,2.3661188532256454
+512,By exclusive span,Remaining server handlers,python,2.338770493939394,7.742622117213714
+512,By exclusive span,Remaining server handlers,rust,1.8842871666666667,8.165100696147807
+512,By exclusive span,Remaining server handlers,full,1.276138387878788,6.054724702592844
+512,By exclusive span,Server GC overlap,python,5.440029584848485,18.009502638712657
+512,By exclusive span,Server GC overlap,rust,5.139199445454546,22.269472356464068
+512,By exclusive span,Server GC overlap,full,5.19122873030303,24.630135045479808
+512,By exclusive span,Client GC overlap,python,1.1695105121212122,3.8717257554465645
+512,By exclusive span,Client GC overlap,rust,0.48058782727272725,2.0825106026521474
+512,By exclusive span,Client GC overlap,full,0.6304276393939394,2.9911064800586007
