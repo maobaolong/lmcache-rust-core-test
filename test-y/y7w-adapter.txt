@@ -1,0 +1,4 @@
+PASS python controllers, attach/store/evict/reload/release/detach cycle 1
+PASS python controllers, attach/store/evict/reload/release/detach cycle 2
+PASS rust controllers, attach/store/evict/reload/release/detach cycle 1
+PASS rust controllers, attach/store/evict/reload/release/detach cycle 2

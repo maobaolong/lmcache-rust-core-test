@@ -1,0 +1,30 @@
+# Y series · CPU acceptance on yotta-26
+
+[Findings and regressions](FINDINGS.md) · [Protocol, revisions and replay](METHOD.md) · [All blocks](BLOCKS.md) · [GC windows](GC.md) · [Controls](controls/raw/) · [Diagnostics](diagnostic/) · [Issue #54](https://github.com/maobaolong/LMCache/issues/54)
+
+|Report (A)|Question|Gate|Wins vs Python|Wins vs paired x-step8 (line1)|Losses >10% vs paired x-step8 (line1)|Lowest change vs paired x-step8 (line1)|
+|---|---|---|---|---|---|---|
+|[1a · Initial y-step7 (line1)](01-split/)|Reassign the original optimizations|FAIL|154/154|93/162|2|write overlapping 16T keys_per_s (-12.406%)|
+|[1b · y-step7 (line1)](01-y-step7/)|Reuse validated write order|PASS|154/154|48/162|0|overlapping views mean_ms (-9.992%)|
+|[2 · y-step8 (line1)](02-y-step8/)|Share storage, controller and MP lifecycles|PASS|154/154|77/162|0|overlapping views mean_ms (-6.524%)|
+
+Counts cover 58 core ObjectKey, 40 storage, 16 inline CPU copy and 48 packed metrics. Python lacks eight ordered-read timings. The gate permits small regressions. Reports also include memory, GC, worker fairness, outliers and all missing comparisons.
+
+## Geometric means · improvement of A against B
+
+|A|B|Read throughput|Write throughput|Successful writes/s|Batch latency|
+|---|---|---|---|---|---|
+|Initial y-step7 (line1)|x-step8 (line1)|+0.09%|-1.66%|-1.53%|+0.49%|
+|Initial y-step7 (line1)|Python|+680.81%|+309.05%|+305.30%|+80.72%|
+|Initial y-step7 (line1)|#59 (line2)|+32.01%|+87.78%|+85.74%|+24.44%|
+|Initial y-step7 (line1)|#63 (line1)|+3.39%|+27.64%|+27.68%|+0.20%|
+|y-step7 (line1)|x-step8 (line1)|+0.70%|+4.09%|+3.88%|+0.61%|
+|y-step7 (line1)|Python|+676.41%|+324.56%|+319.71%|+80.51%|
+|y-step7 (line1)|#59 (line2)|+31.27%|+94.90%|+92.34%|+23.63%|
+|y-step7 (line1)|#63 (line1)|+2.80%|+32.48%|+32.22%|-0.87%|
+|y-step8 (line1)|x-step8 (line1)|-0.70%|+1.86%|+1.95%|+0.15%|
+|y-step8 (line1)|Python|+671.75%|+321.28%|+317.15%|+80.57%|
+|y-step8 (line1)|#59 (line2)|+30.48%|+93.40%|+91.17%|+23.84%|
+|y-step8 (line1)|#63 (line1)|+2.19%|+31.46%|+31.41%|-0.59%|
+
+Each measurement phase uses its own alternating x-step8 control. The same host can produce different GC timing and tail behavior even for identical code. Additional blocks were triggered by threshold misses. The observed medians do not establish an equivalence bound.

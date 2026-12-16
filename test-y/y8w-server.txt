@@ -1,0 +1,1 @@
+PASS y-step8 optional MP server accepted a gRPC channel and closed cleanly on SIGTERM

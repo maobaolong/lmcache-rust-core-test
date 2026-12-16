@@ -1,0 +1,92 @@
+--- initial/rust_dram.py
++++ diagnostic/rust_dram.py
+@@ -480,0 +481 @@
++                ReadOrder | None,
+@@ -561 +562 @@
+-                anchor, previous, batch = cached
++                anchor, previous, batch, _ = cached
+@@ -594 +595 @@
+-                    self._batches[token] = (anchor, identities, batch)
++                    self._batches[token] = (anchor, identities, batch, None)
+@@ -973,0 +975,23 @@
++    def _write_plan(
++        self, keys: list[ObjectKey]
++    ) -> tuple[list[ObjectKey], "ObjectKeyBatch", "ReadOrder"] | None:
++        """Reuse only the encoding and hashes of a validated distinct batch."""
++        if type(keys) is not list or not keys or type(keys[0]) is not ObjectKey:
++            return None
++        token = id(keys[0].identity)
++        with self._batch_lock:
++            plan = self._batches.get(token)
++        if plan is None or plan[3] is None or len(plan[1]) != len(keys):
++            return None
++        # Snapshot before validating. Never associate a cached hash with a
++        # reordered key, a subclass, or a replacement identity.
++        snapshot = keys.copy()
++        if not self._batch_type._same_identities(snapshot, snapshot, ObjectKey):
++            return None
++        anchor = plan[0]()
++        if anchor is None or not self._batch_type._same_identities(
++            plan[1], [key.identity for key in snapshot]
++        ):
++            return None
++        return snapshot, plan[2], plan[3]
++
+@@ -988,11 +1012,18 @@
+-        # This order belongs to the private deduplicated key snapshot.
+-        order = self._read_order(len(keys))
+-        temporary = (
+-            order._write_flags(keys, is_temporary, ObjectKey)
+-            if type(keys) is list and type(is_temporary) is list
+-            else None
+-        )
+-        if temporary is None:
+-            order = None
+-            temporary = dict(zip(keys, is_temporary, strict=True))
+-        keys = list(temporary)
++        reused = self._write_plan(keys) if type(is_temporary) is list else None
++        temporary = None
++        if reused is not None:
++            keys, batch, order = reused
++            flags = is_temporary.copy()
++        else:
++            # Keep the last flag and the first key for duplicate requests.
++            order = self._read_order(len(keys))
++            temporary = (
++                order._write_flags(keys, is_temporary, ObjectKey)
++                if type(keys) is list and type(is_temporary) is list
++                else None
++            )
++            if temporary is None:
++                order = None
++                temporary = dict(zip(keys, is_temporary, strict=True))
++            keys = list(temporary)
++            flags = list(temporary.values())
+@@ -1008 +1039,8 @@
+-        batch = self._batch(keys)
++        if reused is None:
++            batch = self._batch(keys)
++            if order is not None:
++                token = id(keys[0].identity)
++                with self._batch_lock:
++                    cached = self._batches.get(token)
++                    if cached is not None and cached[2] is batch:
++                        self._batches[token] = (cached[0], cached[1], batch, order)
+@@ -1021 +1058,0 @@
+-        flags = list(temporary.values())
+@@ -1048 +1085,6 @@
+-            return dict.fromkeys(temporary, (_ERRORS[codes[0]], None))
++            failure = (_ERRORS[codes[0]], None)
++            if temporary is None and order is not None:
++                rejected = order.success(keys, ObjectKey, failure)
++                if rejected is not None:
++                    return rejected
++            return dict.fromkeys(temporary if temporary is not None else keys, failure)
+@@ -1266,0 +1309,7 @@
++            if self._core._staging_empty():
++                reused = self._write_plan(keys)
++                if reused is not None:
++                    snapshot, _, plan = reused
++                    result = plan.success(snapshot, ObjectKey, L1Error.KEY_NOT_EXIST)
++                    if result is not None:
++                        return result

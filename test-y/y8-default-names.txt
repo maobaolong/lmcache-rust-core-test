@@ -1,0 +1,7 @@
+_ ERROR at teardown of TestMemoryTagFiltering.test_disallowed_l1_hits_are_misses_and_stay_unlocked _
+E           FileNotFoundError: [Errno 2] No such file or directory: '/lmcache_l1_pool_PID'
+_ ERROR at teardown of TestMemoryTagFiltering.test_allowed_l2_loads_into_disallowed_affinity_l1 _
+E           FileNotFoundError: [Errno 2] No such file or directory: '/lmcache_l1_pool_PID'
+_ ERROR at teardown of TestMemoryTagFiltering.test_key_resident_in_disallowed_affinity_l1_is_a_miss _
+E           FileNotFoundError: [Errno 2] No such file or directory: '/lmcache_l1_pool_PID'
+================== 163 passed, 1 warning, 3 errors in 43.21s ===================

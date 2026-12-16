@@ -1,5 +1,9 @@
 # LMCache Rust Core tests
 
+The [Y series](test-y/) compares the initial split, the write-order update and the architecture refactor against paired x-step8 (line1) runs. [Reproduce the two rounds](test-y/METHOD.md).
+
+## X series
+
 CPU-only runs on yotta-26. Each folder contains its full comparison, measurements and raw data. Both counts below cover the 58 core ObjectKey metrics. Open a report for production paths, tail latency, memory and worker diagnostics.
 
 |Report|What changed|Wins vs Python|Losses >10% vs #42 (line1)|

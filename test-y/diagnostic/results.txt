@@ -1,0 +1,16 @@
+RESULT y7 overlapping 8 2.4695 148940 0.1011
+RESULT y7 overlapping 16 2.8856 92142 0.1671
+RESULT y7 disjoint 8 1.0041 334694 0.0531
+RESULT y7 disjoint 16 0.9129 304309 0.0
+RESULT diagnostic overlapping 8 2.7062 162318 0.1498
+RESULT diagnostic overlapping 16 3.5794 116227 0.0585
+RESULT diagnostic disjoint 8 1.0346 344866 0.0467
+RESULT diagnostic disjoint 16 0.9619 320628 0.0
+RESULT diagnostic overlapping 8 2.8681 171530 0.0974
+RESULT diagnostic overlapping 16 3.4658 110131 0.1048
+RESULT diagnostic disjoint 8 1.0133 337765 0.0479
+RESULT diagnostic disjoint 16 0.8886 296187 0.1057
+RESULT y7 overlapping 8 2.5177 150917 0.1561
+RESULT y7 overlapping 16 3.1197 99995 0.0583
+RESULT y7 disjoint 8 1.034 344669 0.0
+RESULT y7 disjoint 16 0.9667 322242 0.0
