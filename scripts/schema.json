@@ -1,0 +1,1042 @@
+{
+  "public": {
+    "fill (s)": [
+      "s",
+      "↓"
+    ],
+    "fill (keys/s)": [
+      "keys/s",
+      "↑"
+    ],
+    "peak RSS after fill (MiB)": [
+      "MiB",
+      "↓"
+    ],
+    "GC tracked objects": [
+      "count",
+      "↓"
+    ],
+    "GC median (ms)": [
+      "ms",
+      "↓"
+    ],
+    "GC 1 (ms)": [
+      "ms",
+      "↓"
+    ],
+    "GC 2 (ms)": [
+      "ms",
+      "↓"
+    ],
+    "GC 3 (ms)": [
+      "ms",
+      "↓"
+    ],
+    "reserve_write median_ms": [
+      "ms",
+      "↓"
+    ],
+    "reserve_write p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "reserve_write mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "reserve_write p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "finish_write median_ms": [
+      "ms",
+      "↓"
+    ],
+    "finish_write p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "finish_write mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "finish_write p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "reserve_read median_ms": [
+      "ms",
+      "↓"
+    ],
+    "reserve_read p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "reserve_read mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "reserve_read p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "unsafe_read median_ms": [
+      "ms",
+      "↓"
+    ],
+    "unsafe_read p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "unsafe_read mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "unsafe_read p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "finish_read median_ms": [
+      "ms",
+      "↓"
+    ],
+    "finish_read p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "finish_read mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "finish_read p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "touch median_ms": [
+      "ms",
+      "↓"
+    ],
+    "touch p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "touch mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "touch p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "evict median_ms": [
+      "ms",
+      "↓"
+    ],
+    "evict p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "evict mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "evict p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "read disjoint 1T seconds": [
+      "s",
+      "·"
+    ],
+    "read disjoint 1T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "read disjoint 1T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "read disjoint 1T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "read disjoint 2T seconds": [
+      "s",
+      "·"
+    ],
+    "read disjoint 2T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "read disjoint 2T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "read disjoint 2T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "read disjoint 4T seconds": [
+      "s",
+      "·"
+    ],
+    "read disjoint 4T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "read disjoint 4T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "read disjoint 4T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "read disjoint 8T seconds": [
+      "s",
+      "·"
+    ],
+    "read disjoint 8T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "read disjoint 8T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "read disjoint 8T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "read disjoint 16T seconds": [
+      "s",
+      "·"
+    ],
+    "read disjoint 16T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "read disjoint 16T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "read disjoint 16T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "read overlapping 1T seconds": [
+      "s",
+      "·"
+    ],
+    "read overlapping 1T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "read overlapping 1T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "read overlapping 1T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "read overlapping 2T seconds": [
+      "s",
+      "·"
+    ],
+    "read overlapping 2T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "read overlapping 2T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "read overlapping 2T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "read overlapping 4T seconds": [
+      "s",
+      "·"
+    ],
+    "read overlapping 4T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "read overlapping 4T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "read overlapping 4T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "read overlapping 8T seconds": [
+      "s",
+      "·"
+    ],
+    "read overlapping 8T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "read overlapping 8T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "read overlapping 8T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "read overlapping 16T seconds": [
+      "s",
+      "·"
+    ],
+    "read overlapping 16T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "read overlapping 16T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "read overlapping 16T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "write disjoint 1T seconds": [
+      "s",
+      "·"
+    ],
+    "write disjoint 1T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "write disjoint 1T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "write disjoint 1T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "write disjoint 1T attempted_keys": [
+      "count",
+      "·"
+    ],
+    "write disjoint 1T committed_keys": [
+      "count",
+      "·"
+    ],
+    "write disjoint 1T committed/s": [
+      "keys/s",
+      "↑"
+    ],
+    "write disjoint 2T seconds": [
+      "s",
+      "·"
+    ],
+    "write disjoint 2T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "write disjoint 2T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "write disjoint 2T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "write disjoint 2T attempted_keys": [
+      "count",
+      "·"
+    ],
+    "write disjoint 2T committed_keys": [
+      "count",
+      "·"
+    ],
+    "write disjoint 2T committed/s": [
+      "keys/s",
+      "↑"
+    ],
+    "write disjoint 4T seconds": [
+      "s",
+      "·"
+    ],
+    "write disjoint 4T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "write disjoint 4T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "write disjoint 4T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "write disjoint 4T attempted_keys": [
+      "count",
+      "·"
+    ],
+    "write disjoint 4T committed_keys": [
+      "count",
+      "·"
+    ],
+    "write disjoint 4T committed/s": [
+      "keys/s",
+      "↑"
+    ],
+    "write disjoint 8T seconds": [
+      "s",
+      "·"
+    ],
+    "write disjoint 8T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "write disjoint 8T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "write disjoint 8T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "write disjoint 8T attempted_keys": [
+      "count",
+      "·"
+    ],
+    "write disjoint 8T committed_keys": [
+      "count",
+      "·"
+    ],
+    "write disjoint 8T committed/s": [
+      "keys/s",
+      "↑"
+    ],
+    "write disjoint 16T seconds": [
+      "s",
+      "·"
+    ],
+    "write disjoint 16T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "write disjoint 16T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "write disjoint 16T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "write disjoint 16T attempted_keys": [
+      "count",
+      "·"
+    ],
+    "write disjoint 16T committed_keys": [
+      "count",
+      "·"
+    ],
+    "write disjoint 16T committed/s": [
+      "keys/s",
+      "↑"
+    ],
+    "write overlapping 1T seconds": [
+      "s",
+      "·"
+    ],
+    "write overlapping 1T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "write overlapping 1T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "write overlapping 1T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "write overlapping 1T attempted_keys": [
+      "count",
+      "·"
+    ],
+    "write overlapping 1T committed_keys": [
+      "count",
+      "·"
+    ],
+    "write overlapping 1T committed/s": [
+      "keys/s",
+      "↑"
+    ],
+    "write overlapping 2T seconds": [
+      "s",
+      "·"
+    ],
+    "write overlapping 2T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "write overlapping 2T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "write overlapping 2T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "write overlapping 2T attempted_keys": [
+      "count",
+      "·"
+    ],
+    "write overlapping 2T committed_keys": [
+      "count",
+      "·"
+    ],
+    "write overlapping 2T committed/s": [
+      "keys/s",
+      "↑"
+    ],
+    "write overlapping 4T seconds": [
+      "s",
+      "·"
+    ],
+    "write overlapping 4T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "write overlapping 4T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "write overlapping 4T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "write overlapping 4T attempted_keys": [
+      "count",
+      "·"
+    ],
+    "write overlapping 4T committed_keys": [
+      "count",
+      "·"
+    ],
+    "write overlapping 4T committed/s": [
+      "keys/s",
+      "↑"
+    ],
+    "write overlapping 8T seconds": [
+      "s",
+      "·"
+    ],
+    "write overlapping 8T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "write overlapping 8T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "write overlapping 8T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "write overlapping 8T attempted_keys": [
+      "count",
+      "·"
+    ],
+    "write overlapping 8T committed_keys": [
+      "count",
+      "·"
+    ],
+    "write overlapping 8T committed/s": [
+      "keys/s",
+      "↑"
+    ],
+    "write overlapping 16T seconds": [
+      "s",
+      "·"
+    ],
+    "write overlapping 16T keys_per_s": [
+      "key-ops/s",
+      "↑"
+    ],
+    "write overlapping 16T calls_per_s": [
+      "calls/s",
+      "↑"
+    ],
+    "write overlapping 16T gc_seconds": [
+      "s",
+      "↓"
+    ],
+    "write overlapping 16T attempted_keys": [
+      "count",
+      "·"
+    ],
+    "write overlapping 16T committed_keys": [
+      "count",
+      "·"
+    ],
+    "write overlapping 16T committed/s": [
+      "keys/s",
+      "↑"
+    ],
+    "write disjoint 1T attempted/s": [
+      "keys/s",
+      "·"
+    ],
+    "write disjoint 1T success_pct": [
+      "%",
+      "↑"
+    ],
+    "write disjoint 2T attempted/s": [
+      "keys/s",
+      "·"
+    ],
+    "write disjoint 2T success_pct": [
+      "%",
+      "↑"
+    ],
+    "write disjoint 4T attempted/s": [
+      "keys/s",
+      "·"
+    ],
+    "write disjoint 4T success_pct": [
+      "%",
+      "↑"
+    ],
+    "write disjoint 8T attempted/s": [
+      "keys/s",
+      "·"
+    ],
+    "write disjoint 8T success_pct": [
+      "%",
+      "↑"
+    ],
+    "write disjoint 16T attempted/s": [
+      "keys/s",
+      "·"
+    ],
+    "write disjoint 16T success_pct": [
+      "%",
+      "↑"
+    ],
+    "write overlapping 1T attempted/s": [
+      "keys/s",
+      "·"
+    ],
+    "write overlapping 1T success_pct": [
+      "%",
+      "↑"
+    ],
+    "write overlapping 2T attempted/s": [
+      "keys/s",
+      "·"
+    ],
+    "write overlapping 2T success_pct": [
+      "%",
+      "↑"
+    ],
+    "write overlapping 4T attempted/s": [
+      "keys/s",
+      "·"
+    ],
+    "write overlapping 4T success_pct": [
+      "%",
+      "↑"
+    ],
+    "write overlapping 8T attempted/s": [
+      "keys/s",
+      "·"
+    ],
+    "write overlapping 8T success_pct": [
+      "%",
+      "↑"
+    ],
+    "write overlapping 16T attempted/s": [
+      "keys/s",
+      "·"
+    ],
+    "write overlapping 16T success_pct": [
+      "%",
+      "↑"
+    ],
+    "GC total (s)": [
+      "s",
+      "↓"
+    ]
+  },
+  "production": {
+    "random reserve median_ms": [
+      "ms",
+      "↓"
+    ],
+    "random reserve p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "random reserve mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "random reserve p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "random storage median_ms": [
+      "ms",
+      "↓"
+    ],
+    "random storage p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "random storage mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "random storage p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "random finish median_ms": [
+      "ms",
+      "↓"
+    ],
+    "random finish p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "random finish mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "random finish p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "random cycle median_ms": [
+      "ms",
+      "↓"
+    ],
+    "random cycle p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "random cycle mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "random cycle p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "random ordered median_ms": [
+      "ms",
+      "↓"
+    ],
+    "random ordered p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "random ordered mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "random ordered p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping reserve median_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping reserve p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping reserve mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping reserve p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping storage median_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping storage p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping storage mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping storage p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping finish median_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping finish p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping finish mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping finish p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping cycle median_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping cycle p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping cycle mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping cycle p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping ordered median_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping ordered p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping ordered mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping ordered p99_ms": [
+      "ms",
+      "↓"
+    ]
+  },
+  "inline": {
+    "random clone and finish median_ms": [
+      "ms",
+      "↓"
+    ],
+    "random clone and finish p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "random clone and finish mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "random clone and finish p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "random inline cycle median_ms": [
+      "ms",
+      "↓"
+    ],
+    "random inline cycle p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "random inline cycle mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "random inline cycle p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping clone and finish median_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping clone and finish p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping clone and finish mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping clone and finish p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping inline cycle median_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping inline cycle p90_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping inline cycle mean_ms": [
+      "ms",
+      "↓"
+    ],
+    "overlapping inline cycle p99_ms": [
+      "ms",
+      "↓"
+    ]
+  },
+  "workers": {
+    "1T switches": [
+      "count",
+      "↓"
+    ],
+    "1T p50_ms": [
+      "ms",
+      "↓"
+    ],
+    "1T p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "1T max_ms": [
+      "ms",
+      "↓"
+    ],
+    "1T min_cycles": [
+      "count",
+      "·"
+    ],
+    "1T max_cycles": [
+      "count",
+      "·"
+    ],
+    "1T total_cycles": [
+      "count",
+      "·"
+    ],
+    "2T switches": [
+      "count",
+      "↓"
+    ],
+    "2T p50_ms": [
+      "ms",
+      "↓"
+    ],
+    "2T p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "2T max_ms": [
+      "ms",
+      "↓"
+    ],
+    "2T min_cycles": [
+      "count",
+      "·"
+    ],
+    "2T max_cycles": [
+      "count",
+      "·"
+    ],
+    "2T total_cycles": [
+      "count",
+      "·"
+    ],
+    "4T switches": [
+      "count",
+      "↓"
+    ],
+    "4T p50_ms": [
+      "ms",
+      "↓"
+    ],
+    "4T p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "4T max_ms": [
+      "ms",
+      "↓"
+    ],
+    "4T min_cycles": [
+      "count",
+      "·"
+    ],
+    "4T max_cycles": [
+      "count",
+      "·"
+    ],
+    "4T total_cycles": [
+      "count",
+      "·"
+    ],
+    "8T switches": [
+      "count",
+      "↓"
+    ],
+    "8T p50_ms": [
+      "ms",
+      "↓"
+    ],
+    "8T p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "8T max_ms": [
+      "ms",
+      "↓"
+    ],
+    "8T min_cycles": [
+      "count",
+      "·"
+    ],
+    "8T max_cycles": [
+      "count",
+      "·"
+    ],
+    "8T total_cycles": [
+      "count",
+      "·"
+    ],
+    "16T switches": [
+      "count",
+      "↓"
+    ],
+    "16T p50_ms": [
+      "ms",
+      "↓"
+    ],
+    "16T p99_ms": [
+      "ms",
+      "↓"
+    ],
+    "16T max_ms": [
+      "ms",
+      "↓"
+    ],
+    "16T min_cycles": [
+      "count",
+      "·"
+    ],
+    "16T max_cycles": [
+      "count",
+      "·"
+    ],
+    "16T total_cycles": [
+      "count",
+      "·"
+    ]
+  }
+}
