@@ -1,0 +1,305 @@
+{
+  "fill": {
+    "seconds": 1.8184201449621469,
+    "keys_per_s": 549927.9155977545
+  },
+  "rss_mb_after_fill": 762.71875,
+  "latency": {
+    "reserve_write": {
+      "median_ms": 1.4550751075148582,
+      "p90_ms": 1.6554309986531734,
+      "mean_ms": 1.4757817463638883,
+      "p99_ms": 1.8770350143313408
+    },
+    "finish_write": {
+      "median_ms": 0.3321025287732482,
+      "p90_ms": 0.37282099947333336,
+      "mean_ms": 0.33907129894942045,
+      "p99_ms": 0.4377069417387247
+    },
+    "reserve_read": {
+      "median_ms": 1.382765593007207,
+      "p90_ms": 1.5598831232637167,
+      "mean_ms": 1.4050522291411955,
+      "p99_ms": 1.7371061258018017
+    },
+    "unsafe_read": {
+      "median_ms": 0.32878201454877853,
+      "p90_ms": 0.7343720644712448,
+      "mean_ms": 0.3822275041602552,
+      "p99_ms": 0.9507699869573116
+    },
+    "finish_read": {
+      "median_ms": 0.061816535890102386,
+      "p90_ms": 0.07440405897796154,
+      "mean_ms": 0.06332198856398463,
+      "p99_ms": 0.08994108065962791
+    },
+    "touch": {
+      "median_ms": 0.47950143925845623,
+      "p90_ms": 0.5214959383010864,
+      "mean_ms": 0.48141014218951267,
+      "p99_ms": 0.5715040024369955
+    },
+    "evict": {
+      "median_ms": 0.4801754839718342,
+      "p90_ms": 0.5192779935896397,
+      "mean_ms": 0.48952813570698106,
+      "p99_ms": 0.6473080720752478
+    }
+  },
+  "gc": {
+    "collect_ms_median": 32.85539988428354,
+    "collect_ms_all": [
+      36.947747925296426,
+      31.700659077614546,
+      32.85539988428354
+    ],
+    "tracked_objects": 210530
+  },
+  "scaling": [
+    {
+      "workload": "read",
+      "key_set": "disjoint",
+      "threads": 1,
+      "seconds": 2.0012308179866523,
+      "keys_per_s": 2329566.3639091,
+      "calls_per_s": 2329.5663639091003,
+      "gc_seconds": 0.0,
+      "attempted_keys": 0,
+      "committed_keys": 0
+    },
+    {
+      "workload": "read",
+      "key_set": "disjoint",
+      "threads": 2,
+      "seconds": 2.0014664141926914,
+      "keys_per_s": 2459696.533047113,
+      "calls_per_s": 2459.696533047113,
+      "gc_seconds": 0.0,
+      "attempted_keys": 0,
+      "committed_keys": 0
+    },
+    {
+      "workload": "read",
+      "key_set": "disjoint",
+      "threads": 4,
+      "seconds": 2.00096145295538,
+      "keys_per_s": 2482806.4492008896,
+      "calls_per_s": 2482.8064492008893,
+      "gc_seconds": 0.0,
+      "attempted_keys": 0,
+      "committed_keys": 0
+    },
+    {
+      "workload": "read",
+      "key_set": "disjoint",
+      "threads": 8,
+      "seconds": 2.009324804879725,
+      "keys_per_s": 2335112.7645492116,
+      "calls_per_s": 2335.1127645492115,
+      "gc_seconds": 0.0,
+      "attempted_keys": 0,
+      "committed_keys": 0
+    },
+    {
+      "workload": "read",
+      "key_set": "disjoint",
+      "threads": 16,
+      "seconds": 2.014020456932485,
+      "keys_per_s": 2136025.969940887,
+      "calls_per_s": 2136.025969940887,
+      "gc_seconds": 0.0,
+      "attempted_keys": 0,
+      "committed_keys": 0
+    },
+    {
+      "workload": "read",
+      "key_set": "overlapping",
+      "threads": 1,
+      "seconds": 2.0003084801137447,
+      "keys_per_s": 12469076.768890021,
+      "calls_per_s": 12469.07676889002,
+      "gc_seconds": 0.0,
+      "attempted_keys": 0,
+      "committed_keys": 0
+    },
+    {
+      "workload": "read",
+      "key_set": "overlapping",
+      "threads": 2,
+      "seconds": 2.000513877021149,
+      "keys_per_s": 11410568.185605584,
+      "calls_per_s": 11410.568185605583,
+      "gc_seconds": 0.0,
+      "attempted_keys": 0,
+      "committed_keys": 0
+    },
+    {
+      "workload": "read",
+      "key_set": "overlapping",
+      "threads": 4,
+      "seconds": 2.0006509681697935,
+      "keys_per_s": 11409786.296148531,
+      "calls_per_s": 11409.78629614853,
+      "gc_seconds": 0.0,
+      "attempted_keys": 0,
+      "committed_keys": 0
+    },
+    {
+      "workload": "read",
+      "key_set": "overlapping",
+      "threads": 8,
+      "seconds": 2.0016693340148777,
+      "keys_per_s": 11239119.078112822,
+      "calls_per_s": 11239.119078112823,
+      "gc_seconds": 0.0,
+      "attempted_keys": 0,
+      "committed_keys": 0
+    },
+    {
+      "workload": "read",
+      "key_set": "overlapping",
+      "threads": 16,
+      "seconds": 2.003558024065569,
+      "keys_per_s": 9999211.282809528,
+      "calls_per_s": 9999.211282809527,
+      "gc_seconds": 0.0,
+      "attempted_keys": 0,
+      "committed_keys": 0
+    },
+    {
+      "workload": "write",
+      "key_set": "disjoint",
+      "threads": 1,
+      "seconds": 2.0006546578370035,
+      "keys_per_s": 1451524.8739328373,
+      "calls_per_s": 1451.5248739328372,
+      "gc_seconds": 0.0,
+      "attempted_keys": 968000,
+      "committed_keys": 968000
+    },
+    {
+      "workload": "write",
+      "key_set": "disjoint",
+      "threads": 2,
+      "seconds": 2.0011661159805954,
+      "keys_per_s": 1140834.8271384272,
+      "calls_per_s": 1140.834827138427,
+      "gc_seconds": 0.0,
+      "attempted_keys": 761000,
+      "committed_keys": 761000
+    },
+    {
+      "workload": "write",
+      "key_set": "disjoint",
+      "threads": 4,
+      "seconds": 2.005824554944411,
+      "keys_per_s": 1132202.7115491854,
+      "calls_per_s": 1132.2027115491853,
+      "gc_seconds": 0.0,
+      "attempted_keys": 757000,
+      "committed_keys": 757000
+    },
+    {
+      "workload": "write",
+      "key_set": "disjoint",
+      "threads": 8,
+      "seconds": 2.014661493944004,
+      "keys_per_s": 875581.3347813104,
+      "calls_per_s": 875.5813347813104,
+      "gc_seconds": 0.0,
+      "attempted_keys": 588000,
+      "committed_keys": 588000
+    },
+    {
+      "workload": "write",
+      "key_set": "disjoint",
+      "threads": 16,
+      "seconds": 2.0412682951427996,
+      "keys_per_s": 824487.4052101336,
+      "calls_per_s": 824.4874052101336,
+      "gc_seconds": 0.0,
+      "attempted_keys": 561000,
+      "committed_keys": 561000
+    },
+    {
+      "workload": "write",
+      "key_set": "overlapping",
+      "threads": 1,
+      "seconds": 2.001590339001268,
+      "keys_per_s": 1356421.4150607367,
+      "calls_per_s": 1356.4214150607368,
+      "gc_seconds": 0.0,
+      "attempted_keys": 905000,
+      "committed_keys": 905000
+    },
+    {
+      "workload": "write",
+      "key_set": "overlapping",
+      "threads": 2,
+      "seconds": 2.0016103780362755,
+      "keys_per_s": 1536263.0178890247,
+      "calls_per_s": 1536.2630178890247,
+      "gc_seconds": 0.0,
+      "attempted_keys": 1230000,
+      "committed_keys": 615000
+    },
+    {
+      "workload": "write",
+      "key_set": "overlapping",
+      "threads": 4,
+      "seconds": 2.0017592408694327,
+      "keys_per_s": 1681520.899855085,
+      "calls_per_s": 1681.520899855085,
+      "gc_seconds": 0.3080138419754803,
+      "attempted_keys": 1496000,
+      "committed_keys": 374000
+    },
+    {
+      "workload": "write",
+      "key_set": "overlapping",
+      "threads": 8,
+      "seconds": 2.0024133671540767,
+      "keys_per_s": 2525951.975235096,
+      "calls_per_s": 2525.951975235096,
+      "gc_seconds": 0.0,
+      "attempted_keys": 2380000,
+      "committed_keys": 298000
+    },
+    {
+      "workload": "write",
+      "key_set": "overlapping",
+      "threads": 16,
+      "seconds": 2.0097884780261666,
+      "keys_per_s": 3117243.465418271,
+      "calls_per_s": 3117.243465418271,
+      "gc_seconds": 0.0,
+      "attempted_keys": 3035000,
+      "committed_keys": 195000
+    }
+  ],
+  "impl": "integrated_keys",
+  "params": {
+    "objects": 1000000,
+    "batch": 1000,
+    "calls": 300,
+    "hash_len": 32,
+    "threads": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "scaling_seconds": 2.0,
+    "seed": 0
+  },
+  "env": {
+    "python": "3.12.16",
+    "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+    "machine": "x86_64",
+    "cpu_count": 160,
+    "gil_enabled": true
+  }
+}

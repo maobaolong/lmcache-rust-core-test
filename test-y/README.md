@@ -1,5 +1,7 @@
 # Y series · CPU acceptance on yotta-26
 
+[y-step9 (line1) · Server read optimization](05-y-step9/) · **PASS** vs #75. Across 162 checks, 74 improved, 88 regressed, worst -8.21%. [Full Server](05-y-step9/findings.md) reduced warm read p50 by 3.91%, 13.72% and 16.01% at 4, 128 and 512 chunks. [Stage gates](05-y-step9/gates.md) · [Long-tail checks](05-y-step9/workers.md) · [Replay](05-y-step9/METHOD.md).
+
 [Server refactor retest](04-recheck/) · **PASS after [17 inline pairs](04-recheck/tuned/confirmation/tables.md)**. Of 162 checks, 74 improved and 88 regressed against pre-refactor y-step8 (line1), worst −8.93%. Both earlier failures remain visible. [Reader handoff](04-recheck/tuned/) · [Server read breakdown](04-recheck/tuned/profile/).
 
 [Standard Server integration and gRPC read latency](03-server/README.md) covers the updated #70–75. The original tables below describe earlier revisions.

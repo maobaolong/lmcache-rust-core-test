@@ -1,0 +1,2 @@
+SKIPPED [1] tests/v1/multiprocess/test_engine_driven_transfer.py:941: needs CUDA and compiled block-transfer ops
+======================== 157 passed, 1 skipped in 1.36s ========================
