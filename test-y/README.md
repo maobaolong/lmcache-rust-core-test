@@ -1,5 +1,7 @@
 # Y series · CPU acceptance on yotta-26
 
+[Standard Server integration and gRPC read latency](03-server/README.md) covers the updated #70–75. The original tables below describe earlier revisions.
+
 [Findings and regressions](FINDINGS.md) · [Protocol, revisions and replay](METHOD.md) · [All blocks](BLOCKS.md) · [GC windows](GC.md) · [Controls](controls/raw/) · [Diagnostics](diagnostic/) · [Issue #54](https://github.com/maobaolong/LMCache/issues/54)
 
 |Report (A)|Question|Gate|Wins vs Python|Wins vs paired x-step8 (line1)|Losses >10% vs paired x-step8 (line1)|Lowest change vs paired x-step8 (line1)|
