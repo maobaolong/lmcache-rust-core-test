@@ -1,0 +1,27 @@
+f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  /bench/model.json
+CPU(s):                             224
+Model name:                         Intel(R) Xeon(R) Platinum 8480C
+Thread(s) per core:                 2
+Core(s) per socket:                 56
+Socket(s):                          2
+NUMA node0 CPU(s):                  0-55,112-167
+NUMA node1 CPU(s):                  56-111,168-223
+name, memory.total [MiB], driver_version
+NVIDIA H200, 143771 MiB, 580.105.08
+Python 3.12.3
+rustc 1.100.0 (0ef1bc386 2026-11-09)
+cargo 1.100.0 (3acc79c0c 2026-11-05)
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+Cpus_allowed_list:	80-87
+torch=2.14.0+cu130
+vllm=0.34.0
+grpcio-tools=1.78.0
+grpcio=1.78.0
+protobuf=6.33.6
+setuptools=80.10.2
+pygrpc-native=0.8.1
+ninja=1.13.2
+blake3=1.0.11
+pytest=9.2.0

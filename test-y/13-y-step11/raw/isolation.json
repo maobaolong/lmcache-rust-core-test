@@ -1,0 +1,326 @@
+{
+  "pre-main": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:51:07Z",
+      "to": "2026-12-17T06:52:19Z",
+      "final": false
+    },
+    "verdict": "unverified",
+    "coverage": null,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "post-main": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:52:22Z",
+      "to": "2026-12-17T06:59:27Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "pre-extra": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:51:07Z",
+      "to": "2026-12-17T06:59:36Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "post-extra": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:59:38Z",
+      "to": "2026-12-17T07:00:47Z",
+      "final": false
+    },
+    "verdict": "unverified",
+    "coverage": null,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "bracket": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:52:22Z",
+      "to": "2026-12-17T07:00:47Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "pre-wide": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:51:07Z",
+      "to": "2026-12-17T07:00:56Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "post-wide": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T07:00:57Z",
+      "to": "2026-12-17T07:06:07Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "pre-engine": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:51:07Z",
+      "to": "2026-12-17T07:06:15Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "post-engine": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T07:06:17Z",
+      "to": "2026-12-17T07:08:39Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "pre-route": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:51:07Z",
+      "to": "2026-12-17T07:08:48Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "post-route": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T07:08:50Z",
+      "to": "2026-12-17T07:09:23Z",
+      "final": false
+    },
+    "verdict": "unverified",
+    "coverage": null,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "pre-tail2": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:51:07Z",
+      "to": "2026-12-17T07:10:20Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "post-tail": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T07:10:22Z",
+      "to": "2026-12-17T07:11:34Z",
+      "final": false
+    },
+    "verdict": "unverified",
+    "coverage": null,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "final-all": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:52:22Z",
+      "to": "2026-12-17T07:11:34Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "pre-reference2": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:51:07Z",
+      "to": "2026-12-17T07:11:55Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "post-reference": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T07:11:57Z",
+      "to": "2026-12-17T07:16:39Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "complete": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:52:22Z",
+      "to": "2026-12-17T07:16:39Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "post-release": {
+    "reservation_id": "01a282c4-d45d-7324-b527-9bf9a0ab6018",
+    "gpus": {
+      "ali-h200-26": [
+        3
+      ]
+    },
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T06:52:22Z",
+      "to": "2026-12-17T07:16:39Z",
+      "final": true
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign_count": 0,
+    "unknown_count": 0
+  }
+}
