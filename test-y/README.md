@@ -1,5 +1,7 @@
 # Y series · CPU validation
 
+[Paired transfer modes · #75 (line1) on Ali H200](08-transfer-modes/) · CPU 44–51, Python controls and 56,040 reads. Inline delivery had lower p50 for 128 and 512 chunks. Server-driven reads include paged placement.
+
 [y-step10 (line1) · two Server transfer modes](06-y-step10/) · At 512 chunks, inline p50 fell 38.72% vs #76. CPU SHM token p50 rose 1.76%. [Original manager run](06-y-step10/gates.md) failed 10 checks and [expanded run](06-y-step10/extended/gates.md) failed three. [Same-core comparison](06-y-step10/matched/gates.md) passed. [Reproduce](06-y-step10/METHOD.md).
 
 [LMCache-driven RPC · Ali H200 host, CPU only](07-lmcache-driven/) · #75 vs #76 and Python. Token requests used lists. Client hashes enabled native batch reads with compatible subscriber settings. Keep #75 as the Core baseline.
