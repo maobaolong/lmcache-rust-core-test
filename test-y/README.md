@@ -1,5 +1,7 @@
 # Y series · CPU and GPU validation
 
+[Python-only direct GPU reads vs upstream dev](12-dev-nhd/) · On one Ali H200, contiguous warm retrieve p50 fell 16.79–26.24%. Random allocation was flat. Includes the stock CLI and repeated-hit measurements.
+
 [Matched GPU block coalescing · #79 (line1) vs Python](11-gpu-block-coalescing/) · With coalescing enabled for both, #79 won 94/108 metrics and all six throughput cases. GPU-ready p50 was slightly slower on two large four-caller workloads. [Full table](11-gpu-block-coalescing/combined.md).
 
 [Earlier native token reads · #79 (line1) on #75](10-native-token/) · Ali H200. Only #79 coalesced blocks in this 108/108 comparison with Python. GPU-ready p50 fell 19.54–40.39%. Inline won 61/108 and client hashes won 101/108. [Stage comparisons](10-native-token/scorecard.md).

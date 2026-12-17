@@ -1,0 +1,24 @@
+{
+  "before": {
+    "window": {
+      "from": "2026-12-17T05:58:09Z",
+      "to": "2026-12-17T06:00:24Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign": [],
+    "unknown": []
+  },
+  "measured": {
+    "window": {
+      "from": "2026-12-17T06:00:28Z",
+      "to": "2026-12-17T06:11:44Z",
+      "final": true
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "foreign": [],
+    "unknown": []
+  }
+}
