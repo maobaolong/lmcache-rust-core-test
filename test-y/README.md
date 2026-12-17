@@ -1,4 +1,6 @@
-# Y series · CPU validation
+# Y series · CPU and GPU validation
+
+[GPU-ready reads · #75 (line1) on Ali H200](09-gpu-transfer/) · CUDA IPC vs inline, with matched Python controls. Both modes write Qwen3-8B-shaped GPU pages. Inline took 27.32–116.31× as long at p50 for #75 Full (line1).
 
 [Paired transfer modes · #75 (line1) on Ali H200](08-transfer-modes/) · CPU 44–51, Python controls and 56,040 reads. Inline delivery had lower p50 for 128 and 512 chunks. Server-driven reads include paged placement.
 

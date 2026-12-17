@@ -1,0 +1,21 @@
+{
+  "token-engine_driven": {
+    "prepare_retrieve": 90
+  },
+  "token-lmcache_driven": {
+    "chunks": 210,
+    "list": 30,
+    "transfer_object_group": 33
+  },
+  "hash-engine_driven": {
+    "prepare_retrieve": 90
+  },
+  "hash-lmcache_driven": {
+    "RustTransferBatch": 30,
+    "_read_transfer_batch": 30,
+    "chunks": 210,
+    "finish_native_read": 30,
+    "lookup_native_prefix": 30,
+    "transfer_object_group": 33
+  }
+}

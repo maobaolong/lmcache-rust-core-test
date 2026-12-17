@@ -1,0 +1,30 @@
+Ali H200, physical GPU 6, container CUDA ordinal 0, one NVIDIA H200
+Docker image lmcache/vllm-openai@sha256:80f17c561c204eb8b9f9e541626cfa6b2011ca11b444474488fcb27704333e20
+Source bac1199e7b969ba7e966398c68b2906c000c2d10
+Qwen/Qwen3-8B b968826d9c46dd6066d109eabc6255188de91218
+f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30  model.json
+CPU(s):              224
+Thread(s) per core:  2
+Core(s) per socket:  56
+Socket(s):           2
+Model name:          Intel(R) Xeon(R) Platinum 8480C
+NUMA node0 CPU(s):   0-55,112-167
+NUMA node1 CPU(s):   56-111,168-223
+name, memory.total [MiB], driver_version
+NVIDIA H200, 143771 MiB, 580.105.08
+Python 3.12.3
+rustc 1.100.0 (0ef1bc386 2026-11-09)
+cargo 1.100.0 (3acc79c0c 2026-11-05)
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+Cpus_allowed_list:	100-107
+torch=2.14.0+cu130
+vllm=0.34.0
+grpcio-tools=1.78.0
+grpcio=1.78.0
+protobuf=6.33.6
+setuptools=80.10.2
+pygrpc-native=0.8.1
+ninja=1.13.2
+blake3=1.0.11

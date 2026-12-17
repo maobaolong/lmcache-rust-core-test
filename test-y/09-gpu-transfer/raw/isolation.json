@@ -1,0 +1,39 @@
+{
+  "pre": {
+    "reservation_id": "01a281ff-14b1-7cb0-bc43-be3f0cba6e40",
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T03:15:07Z",
+      "to": "2026-12-17T03:25:15Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "gpus": {
+      "ali-h200-26": [
+        6
+      ]
+    },
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "post": {
+    "reservation_id": "01a281ff-14b1-7cb0-bc43-be3f0cba6e40",
+    "perf_sensitive": true,
+    "window": {
+      "from": "2026-12-17T03:25:16Z",
+      "to": "2026-12-17T03:48:03Z",
+      "final": true
+    },
+    "verdict": "clean",
+    "coverage": 1.0,
+    "gpus": {
+      "ali-h200-26": [
+        6
+      ]
+    },
+    "foreign_count": 0,
+    "unknown_count": 0
+  },
+  "scope": "GPU Desk sampled processes on this GPU. No guarantee of CPU, PCIe, DRAM or sub-sampling-interval isolation."
+}
