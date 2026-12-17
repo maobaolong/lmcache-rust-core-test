@@ -1,0 +1,42 @@
+{
+  "first": {
+    "python": "Python",
+    "base": "#75 (line1)",
+    "a": "A (line1)"
+  },
+  "second": {
+    "python": "Python",
+    "a": "A (line1)",
+    "b": "B (line1)"
+  },
+  "third": {
+    "python": "Python",
+    "b": "B (line1)",
+    "c": "C (line1)"
+  },
+  "fourth": {
+    "python": "Python",
+    "c": "C (line1)",
+    "d": "D (line1)"
+  },
+  "fifth": {
+    "python": "Python",
+    "d": "D (line1)",
+    "e": "#79 (line1)"
+  },
+  "repeat": {
+    "python": "Python",
+    "d": "D (line1)",
+    "e": "#79 (line1)"
+  },
+  "gate": {
+    "python": "Python",
+    "base": "#75 (line1)",
+    "e": "#79 (line1)"
+  },
+  "hashes": {
+    "python": "Python",
+    "base": "#75 (line1)",
+    "e": "#79 (line1)"
+  }
+}

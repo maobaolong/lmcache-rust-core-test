@@ -1,0 +1,12 @@
+{
+  "RustTransferBatch": 30,
+  "_finish_token_batch": 30,
+  "_read_transfer_batch": 30,
+  "_try_token_batch": 30,
+  "chunks": 210,
+  "consume_token_lookup": 30,
+  "input_blocks": 3360,
+  "output_blocks": 210,
+  "reused": 30,
+  "transfer_object_group": 33
+}

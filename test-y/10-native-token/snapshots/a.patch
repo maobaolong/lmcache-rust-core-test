@@ -1,0 +1,12 @@
+--- a/lmcache/v1/distributed/l1_manager/rust_dram.py
++++ b/lmcache/v1/distributed/l1_manager/rust_dram.py
+@@ -792,8 +792,7 @@
+     ) -> None:
+         """Release the captured reader and retain per-key SM and L1 events."""
+         codes, removed = self._core.finish_read_arrays(batch, 1, deadline)
+-        good: list[ObjectKey] = []
+-        bad: list[ObjectKey] = []
++        good, bad = [], []
+         for pos, code in enumerate(codes):
+             (good if code == _SUCCESS else bad).append(_policy_key(batch[pos]))
+         self._notify("on_l1_keys_read_finished", EventType.L1_READ_FINISHED, good)
