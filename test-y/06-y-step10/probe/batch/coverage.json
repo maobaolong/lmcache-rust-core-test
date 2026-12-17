@@ -1,0 +1,12 @@
+{
+  "InlineContext, flag=False, legacy_owner=False, lookup_events=False": 30,
+  "_finish_inline": 30,
+  "compute_packed_chunk_hashes": 30,
+  "inline_hashes": 60,
+  "lookup": 30,
+  "lookup_native_prefix": 30,
+  "prepare_native": 30,
+  "read_native_batch": 30,
+  "resolve_obj_keys": 6,
+  "touch_native_batch": 30
+}

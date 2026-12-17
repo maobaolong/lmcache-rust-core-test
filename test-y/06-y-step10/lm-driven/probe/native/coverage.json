@@ -1,0 +1,6 @@
+{
+  "MPCacheServerContext, flag=False, legacy_owner=False, lookup_events=False": 30,
+  "compute_packed_chunk_hashes": 30,
+  "lookup": 30,
+  "resolve_obj_keys": 33
+}

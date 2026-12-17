@@ -1,0 +1,8 @@
+{
+  "MPCacheServerContext, flag=True, legacy_owner=True, lookup_events=False": 30,
+  "_read_transfer_batch": 30,
+  "finish_native_read": 30,
+  "lookup": 30,
+  "lookup_native_prefix": 30,
+  "touch_native_batch": 30
+}

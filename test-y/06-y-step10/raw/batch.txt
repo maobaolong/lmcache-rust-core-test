@@ -1,0 +1,10 @@
+SKIPPED [1] tests/v1/distributed/storage_controllers/test_prefetch_controller.py:91: Requires available cpu runtime
+SKIPPED [1] tests/v1/distributed/storage_controllers/test_store_controller.py:59: Requires available cpu runtime
+SKIPPED [1] tests/v1/distributed/test_distributed_storage_manager.py:41: Requires available cpu runtime
+SKIPPED [1] tests/v1/multiprocess/test_cache_server.py:50: requires available CUDA runtime
+SKIPPED [1] tests/v1/distributed/rust_core_contract/test_rust_dram_manager.py:122: requires CUDA DMA
+SKIPPED [1] tests/v1/multiprocess/modules/test_apc_covered_lookup.py:153: drives the vLLM connector, which imports vLLM at module top
+SKIPPED [1] tests/v1/multiprocess/modules/test_apc_covered_lookup.py:225: drives the vLLM connector, which imports vLLM at module top
+SKIPPED [1] tests/v1/multiprocess/modules/test_apc_covered_lookup.py:259: drives the vLLM connector, which imports vLLM at module top
+SKIPPED [1] tests/v1/multiprocess/modules/test_apc_covered_lookup.py:273: drives the vLLM connector, which imports vLLM at module top
+================= 718 passed, 9 skipped, 2 warnings in 15.67s ==================

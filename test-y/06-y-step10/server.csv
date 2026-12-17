@@ -1,0 +1,97 @@
+study,backend,chunks,metric,y9,batch,native
+standard,full,4,Lookup p50,1.0946785,0.8140835,0.8125565
+standard,full,4,Lookup p95,1.378744,0.937694,0.931937
+standard,full,4,Lookup p99,1.601841,1.046015,1.062946
+standard,full,4,Lookup max,1.965931,1.116252,1.168599
+standard,full,4,Complete read p50,2.687454,2.2747975,2.2195405
+standard,full,4,Complete read p95,3.199863,2.582554,2.472653
+standard,full,4,Complete read p99,3.543668,2.805872,2.737617
+standard,full,4,Complete read max,8.556575,2.919126,2.960012
+standard,full,128,Lookup p50,1.5565229999999999,1.0260825,0.904784
+standard,full,128,Lookup p95,1.68284,1.161991,1.000833
+standard,full,128,Lookup p99,1.853898,1.213339,1.040847
+standard,full,128,Lookup max,2.025084,1.276593,1.174115
+standard,full,128,Complete read p50,5.0022265,3.628425,3.2817805
+standard,full,128,Complete read p95,5.410423,3.960736,3.72452
+standard,full,128,Complete read p99,5.637305,4.333148,3.922296
+standard,full,128,Complete read max,71.300115,66.483751,64.744011
+standard,full,512,Lookup p50,2.992628,1.4926425,1.1285375
+standard,full,512,Lookup p95,3.242274,1.627167,1.259524
+standard,full,512,Lookup p99,3.521446,1.77276,1.406682
+standard,full,512,Lookup max,5.51378,1.841108,1.578283
+standard,full,512,Complete read p50,13.05667,8.526867,8.001641
+standard,full,512,Complete read p95,15.853318,9.800824,9.411092
+standard,full,512,Complete read p99,96.790621,90.688199,89.797449
+standard,full,512,Complete read max,105.155484,96.884302,98.345595
+standard,rust,4,Lookup p50,1.102372,1.1002475,1.160507
+standard,rust,4,Lookup p95,1.304658,1.33037,1.374423
+standard,rust,4,Lookup p99,1.393356,1.598587,1.53396
+standard,rust,4,Lookup max,1.471975,2.044939,1.598643
+standard,rust,4,Complete read p50,2.6549655000000003,2.668177,2.7563060000000004
+standard,rust,4,Complete read p95,3.035617,3.062759,3.205667
+standard,rust,4,Complete read p99,3.250162,3.658184,3.455606
+standard,rust,4,Complete read max,55.062903,62.224305,50.158632
+standard,rust,128,Lookup p50,1.6957165,1.687566,1.675148
+standard,rust,128,Lookup p95,1.938357,1.852737,1.905647
+standard,rust,128,Lookup p99,2.06003,2.023818,2.087891
+standard,rust,128,Lookup max,2.297705,2.854522,2.766307
+standard,rust,128,Complete read p50,5.3081575,5.306387,5.386176
+standard,rust,128,Complete read p95,5.813751,5.726541,5.820353
+standard,rust,128,Complete read p99,6.296448,6.207749,6.054523
+standard,rust,128,Complete read max,6.545443,6.790261,6.213104
+standard,rust,512,Lookup p50,3.4726865,3.485348,3.5216545
+standard,rust,512,Lookup p95,3.879332,3.815441,3.904562
+standard,rust,512,Lookup p99,4.109875,3.975947,4.08654
+standard,rust,512,Lookup max,4.245832,4.254369,6.655559
+standard,rust,512,Complete read p50,14.2573675,14.4550555,14.514661499999999
+standard,rust,512,Complete read p95,17.24863,16.759822,17.099109
+standard,rust,512,Complete read p99,94.138581,100.936518,97.978611
+standard,rust,512,Complete read max,102.872156,108.882254,109.91103
+standard,python,4,Lookup p50,1.0780585,1.0515435,1.0769265
+standard,python,4,Lookup p95,1.288524,1.293427,1.251099
+standard,python,4,Lookup p99,1.362533,1.529927,1.430266
+standard,python,4,Lookup max,1.513952,2.028387,1.461991
+standard,python,4,Complete read p50,2.7381335,2.6469755,2.695374
+standard,python,4,Complete read p95,3.100902,3.119101,3.154202
+standard,python,4,Complete read p99,3.384534,3.3129,3.36486
+standard,python,4,Complete read max,4.319354,4.247757,3.748535
+standard,python,128,Lookup p50,1.9781870000000001,1.963645,2.0043189999999997
+standard,python,128,Lookup p95,2.200193,2.183327,2.357597
+standard,python,128,Lookup p99,2.396699,2.399593,2.858769
+standard,python,128,Lookup max,2.582692,7.092158,4.016504
+standard,python,128,Complete read p50,6.991901,7.017034499999999,7.0666625
+standard,python,128,Complete read p95,7.93827,7.640912,7.912868
+standard,python,128,Complete read p99,85.905555,12.067666,9.580994
+standard,python,128,Complete read max,93.29234,90.594991,86.896668
+standard,python,512,Lookup p50,4.6525745,4.6756915,4.7076519999999995
+standard,python,512,Lookup p95,5.034124,5.112119,5.211693
+standard,python,512,Lookup p99,87.746156,84.631361,90.588188
+standard,python,512,Lookup max,101.436406,99.051736,98.676507
+standard,python,512,Complete read p50,21.144524,21.246958499999998,21.376682
+standard,python,512,Complete read p95,99.015203,94.258836,101.094005
+standard,python,512,Complete read p99,116.030504,108.337664,112.158207
+standard,python,512,Complete read max,188.871547,156.060491,153.89833
+long,full,4,Lookup p50,1.07113675,0.81662525,0.80705125
+long,full,4,Lookup p95,1.267108,0.932588,0.92363
+long,full,4,Lookup p99,1.425541,1.073067,1.02517
+long,full,4,Lookup max,10.011118,2.552486,1.286375
+long,full,4,Complete read p50,2.6681627499999996,2.244714,2.1844332499999997
+long,full,4,Complete read p95,3.047023,2.609919,2.481341
+long,full,4,Complete read p99,3.40754,2.878089,2.878402
+long,full,4,Complete read max,11.930433,4.402544,4.087212
+long,full,128,Lookup p50,1.5970095,1.0096645000000002,0.91143
+long,full,128,Lookup p95,1.801148,1.117505,1.046053
+long,full,128,Lookup p99,2.034538,1.20478,1.229202
+long,full,128,Lookup max,3.282456,2.789173,2.391392
+long,full,128,Complete read p50,5.04368925,3.6348065,3.3502729999999996
+long,full,128,Complete read p95,5.673754,3.927906,3.759305
+long,full,128,Complete read p99,6.466416,4.162419,4.012305
+long,full,128,Complete read max,89.479044,10.247284,7.844312
+long,full,512,Lookup p50,3.0873735,1.51789175,1.12074425
+long,full,512,Lookup p95,3.486928,1.69983,1.261773
+long,full,512,Lookup p99,4.87895,1.847626,1.395559
+long,full,512,Lookup max,7.530722,6.879719,2.898533
+long,full,512,Complete read p50,13.591992000000001,8.7394705,7.9490792500000005
+long,full,512,Complete read p95,68.464527,10.200498,9.358826
+long,full,512,Complete read p99,100.955742,61.681861,58.154562
+long,full,512,Complete read max,112.226593,108.027449,104.748863

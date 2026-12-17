@@ -1,0 +1,18 @@
+# Where the manager checks failed
+
+[Original 162](gates.md) · [Expanded](extended/gates.md) · [Order control](order-control/gates.md) · [Matched CPUs](matched/gates.md) · [Reproduce](METHOD.md)
+
+The tests use the same two commits and a fresh y-step9 (line1). We did not change candidate code, normalize clocks, disable GC or remove trials between these comparisons.
+
+- The original final build failed 10 of 162 individual checks. Eight were in StorageManager and two in the reference inline copy. All 58 public ObjectKey measurements beat Python. Four aggregate changes against y-step9 (line1) were −2.15% for read, −0.05% for write, +0.10% for successful writes and −1.20% for batch latency. They pass the 3% rule.
+- Pooling all 34 inline and 21 packed trials brought the worst changes in those groups to −8.45% and −3.24%. The independent second set of 17 inline trials still lost 24.40% on overlapping cycle p99. The original worst loss was on **random** clone and finish p99. The identity of the worst tail changed.
+- [StorageManager](placement.md) showed eight failures after seven trials and six after 21. Across all 45 trials three p99 measurements remained outside tolerance. Random reserve went from 0.628 to 0.726 ms (−15.65%), finish from 0.246 to 0.285 ms (−15.95%) and cycle from 0.976 to 1.169 ms (−19.83%). The independent 24-trial block with all six orders failed two checks, worst −10.96%.
+- The [per-CPU checks](locality.md) on CPU 7 missed one limit, overlapping cycle p90 by 13.52%. The [CPU 44 diagnostic](pinned.md) used memory on the other socket. It cannot replace the comparison on node 0. [Worker results](workers.md) showed the four-thread p50 improving by 1.11% over 14 initial pairs and 2.02% in the separate 16-pair follow-up. The initial eight-thread maximum was 1.32% worse.
+- A source comparison found [98 existing Rust DRAM and 70 StorageManager Python method definitions unchanged](raw/api-parity.txt). Even the batch-only candidate with an [identical Rust binary](raw/extensions.txt) lost 18.60% in random cycle p99 over 45 trials. The manager-only benchmark does not invoke the Server session. The original inline driver uses the copy routine from #61. The gRPC speedup cannot explain those changes.
+- The external observer saw a change of CPU in all 24 runs per build and similar median frequencies. That says little about any specific 0.7 ms interval. In a [separate CPU 6 trace](tails.md) the 24 slowest sampled random reserves per build (four per trial) had median wall times of 761.05 µs on y-step9 (line1) and 762.26 µs on Rust Session (line1), almost entirely scheduled thread time. Neither group overlapped a GC callback. These observations do not isolate a single cause for the unpinned losses.
+
+## Same-core comparison
+
+CPU placement can vary across builds within a trial. To control this, [paired.sh](paired.sh) tested each CPU from 8 to 39 exactly once for each build. Each triplet used the same CPU and memory node. The driver, input, iterations and statistic stayed the same. The [result](matched/gates.md) changes **only the 40 StorageManager checks** from the expanded comparison. No other sample is substituted.
+
+Across these 32 triplets the worst StorageManager change was −0.39% on random storage p90 for Rust Session (line1) and −2.28% on overlapping cycle p99 for Native batches (line1). Both passed all thresholds in this comparison. This is evidence that the result depends on test conditions. Changing the scheduling, host load and trial count together prevents attributing the entire difference to CPU migration. The original and pooled failures are still failures. The scorer returns nonzero for them.

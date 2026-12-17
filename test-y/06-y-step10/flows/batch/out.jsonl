@@ -1,0 +1,12 @@
+{"case": "pages-tokens", "remaining": [0, 0, 0]}
+{"case": "early-tokens", "remaining": [0, 0, 0]}
+{"case": "covered-tokens", "remaining": [0, 0, 0]}
+{"case": "free-tokens", "remaining": [0, 0, 0]}
+{"case": "salt-tokens", "remaining": [0, 0, 0]}
+{"case": "pages-packed", "remaining": [0, 0, 0]}
+{"case": "early-packed", "remaining": [0, 0, 0]}
+{"case": "covered-packed", "remaining": [0, 0, 0]}
+{"case": "free-packed", "remaining": [0, 0, 0]}
+{"case": "salt-packed", "remaining": [0, 0, 0]}
+{"case": "partial", "remaining": [0, 0, 0]}
+{"case": "past-hits-response", "success": false, "locks": 0}
