@@ -1,5 +1,7 @@
 # Y series · CPU and GPU validation
 
+[#79 (line1) without GPU block coalescing](14-native-token-abde/) · Ali H200. On token IDs with GPU IPC, #79 won 96/108 metrics vs each of Python and #75. All 12 losses were single-caller tail latencies. Both controls and all 324 comparisons are included.
+
 [Python-only direct GPU reads vs upstream dev](12-dev-nhd/) · On one Ali H200, contiguous warm retrieve p50 fell 16.79–26.24%. Random allocation was flat. Includes the stock CLI and repeated-hit measurements.
 
 [Matched GPU block coalescing · #79 (line1) vs Python](11-gpu-block-coalescing/) · With coalescing enabled for both, #79 won 94/108 metrics and all six throughput cases. GPU-ready p50 was slightly slower on two large four-caller workloads. [Full table](11-gpu-block-coalescing/combined.md).

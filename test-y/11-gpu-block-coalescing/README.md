@@ -1,5 +1,7 @@
 # Matched GPU block coalescing · #79 (line1) vs Python
 
+> **Historical head `7ae8262e4`.** [The new #79 (line1) run](../14-native-token-abde/) uses `12eb53d3a` with C reverted and all three backends on the same #75 copy plan.
+
 [All 108 metrics](combined.md) · [Unrounded CSV](combined-metrics.csv) · [Eight paired rounds](combined-rounds.csv) · [Reproduce](#reproduce) · [Issue #77](https://github.com/maobaolong/LMCache/issues/77)
 
 **With coalescing on for both, #79 (line1) won 94/108 metrics against Python.** GPU-ready p50 improved on four of six workloads. Throughput rose 2.38–15.81% on all six. The [earlier 108/108 result](../10-native-token/) compared different copy plans. Use the matched comparison here to evaluate the backend change.

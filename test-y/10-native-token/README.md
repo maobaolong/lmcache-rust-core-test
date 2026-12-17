@@ -1,5 +1,7 @@
 # Native token reads · [#79 (line1)](https://github.com/maobaolong/LMCache/pull/79) on [#75 (line1)](https://github.com/maobaolong/LMCache/pull/75)
 
+> **Historical head `7ae8262e4`.** [The new #79 (line1) run](../14-native-token-abde/) uses `12eb53d3a` with C reverted and all three backends on the same #75 copy plan.
+
 > **Updated comparison.** This experiment gave #79 (line1) contiguous block coalescing while Python used the original copy plan. With coalescing enabled for both backends, #79 won 94/108 against Python. See the [matched results](../11-gpu-block-coalescing/combined.md).
 
 [Tracking issue](https://github.com/maobaolong/LMCache/issues/77) · [Final matched controls](gate.md) · [All stages](scorecard.md) · [Every metric](tables.md) · [Reproduce](METHOD.md) · [Functional validation](VALIDATION.md) · [Raw data](raw/) · [GPU Desk](raw/isolation.json)

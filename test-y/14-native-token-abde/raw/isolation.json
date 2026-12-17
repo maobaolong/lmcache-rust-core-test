@@ -1,0 +1,114 @@
+{
+  "gate": {
+    "pre": {
+      "reservation_id": "01a282c2-3ff0-7810-beca-789b2128416e",
+      "perf_sensitive": true,
+      "gpus": {
+        "ali-h200-24": [
+          1
+        ]
+      },
+      "window": {
+        "from": "2026-12-17T06:54:19Z",
+        "to": "2026-12-17T06:56:34Z",
+        "final": false
+      },
+      "coverage": 1.0,
+      "verdict": "clean",
+      "foreign_count": 0,
+      "unknown_count": 0
+    },
+    "post": {
+      "reservation_id": "01a282c2-3ff0-7810-beca-789b2128416e",
+      "perf_sensitive": true,
+      "gpus": {
+        "ali-h200-24": [
+          1
+        ]
+      },
+      "window": {
+        "from": "2026-12-17T06:56:37Z",
+        "to": "2026-12-17T07:09:28Z",
+        "final": false
+      },
+      "coverage": 1.0,
+      "verdict": "clean",
+      "foreign_count": 0,
+      "unknown_count": 0
+    },
+    "final": {
+      "reservation_id": "01a282c2-3ff0-7810-beca-789b2128416e",
+      "perf_sensitive": true,
+      "gpus": {
+        "ali-h200-24": [
+          1
+        ]
+      },
+      "window": {
+        "from": "2026-12-17T06:56:37Z",
+        "to": "2026-12-17T07:09:28Z",
+        "final": true
+      },
+      "coverage": 1.0,
+      "verdict": "clean",
+      "foreign_count": 0,
+      "unknown_count": 0
+    }
+  },
+  "hashes": {
+    "pre": {
+      "reservation_id": "01a282c2-3ff0-7810-beca-789b2128416e",
+      "perf_sensitive": true,
+      "gpus": {
+        "ali-h200-24": [
+          1
+        ]
+      },
+      "window": {
+        "from": "2026-12-17T07:07:20Z",
+        "to": "2026-12-17T07:09:35Z",
+        "final": false
+      },
+      "coverage": 1.0,
+      "verdict": "clean",
+      "foreign_count": 0,
+      "unknown_count": 0
+    },
+    "post": {
+      "reservation_id": "01a282c2-3ff0-7810-beca-789b2128416e",
+      "perf_sensitive": true,
+      "gpus": {
+        "ali-h200-24": [
+          1
+        ]
+      },
+      "window": {
+        "from": "2026-12-17T07:09:38Z",
+        "to": "2026-12-17T07:12:26Z",
+        "final": false
+      },
+      "coverage": 1.0,
+      "verdict": "clean",
+      "foreign_count": 0,
+      "unknown_count": 0
+    },
+    "final": {
+      "reservation_id": "01a282c2-3ff0-7810-beca-789b2128416e",
+      "perf_sensitive": true,
+      "gpus": {
+        "ali-h200-24": [
+          1
+        ]
+      },
+      "window": {
+        "from": "2026-12-17T07:09:38Z",
+        "to": "2026-12-17T07:12:26Z",
+        "final": true
+      },
+      "coverage": 1.0,
+      "verdict": "clean",
+      "foreign_count": 0,
+      "unknown_count": 0
+    }
+  }
+}

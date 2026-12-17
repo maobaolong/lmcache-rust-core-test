@@ -1,0 +1,12 @@
+{
+  "gate": {
+    "python": "Python",
+    "base": "#75 (line1)",
+    "e": "#79 (line1)"
+  },
+  "hashes": {
+    "python": "Python",
+    "base": "#75 (line1)",
+    "e": "#79 (line1)"
+  }
+}
