@@ -1,0 +1,44 @@
+{
+  "probe-on-python": {
+    "chunks": 210,
+    "copied": 210,
+    "direct_h2d": 30,
+    "input_blocks": 3360,
+    "list": 30,
+    "output_blocks": 210,
+    "transfer_object_group": 33
+  },
+  "probe-on-full": {
+    "RustTransferBatch": 30,
+    "_finish_token_batch": 30,
+    "_read_transfer_batch": 30,
+    "_try_token_batch": 30,
+    "chunks": 210,
+    "consume_token_lookup": 30,
+    "copied": 210,
+    "direct_h2d": 30,
+    "input_blocks": 3360,
+    "output_blocks": 210,
+    "reused": 30,
+    "transfer_object_group": 33
+  },
+  "probe-off-python": {
+    "chunks": 210,
+    "copied": 210,
+    "direct_h2d": 30,
+    "list": 30,
+    "transfer_object_group": 33
+  },
+  "probe-off-full": {
+    "RustTransferBatch": 30,
+    "_finish_token_batch": 30,
+    "_read_transfer_batch": 30,
+    "_try_token_batch": 30,
+    "chunks": 210,
+    "consume_token_lookup": 30,
+    "copied": 210,
+    "direct_h2d": 30,
+    "reused": 30,
+    "transfer_object_group": 33
+  }
+}

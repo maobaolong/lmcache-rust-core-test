@@ -1,5 +1,7 @@
 # Native token reads · [#79 (line1)](https://github.com/maobaolong/LMCache/pull/79) on [#75 (line1)](https://github.com/maobaolong/LMCache/pull/75)
 
+> **Updated comparison.** This experiment gave #79 (line1) contiguous block coalescing while Python used the original copy plan. With coalescing enabled for both backends, #79 won 94/108 against Python. See the [matched results](../11-gpu-block-coalescing/combined.md).
+
 [Tracking issue](https://github.com/maobaolong/LMCache/issues/77) · [Final matched controls](gate.md) · [All stages](scorecard.md) · [Every metric](tables.md) · [Reproduce](METHOD.md) · [Functional validation](VALIDATION.md) · [Raw data](raw/) · [GPU Desk](raw/isolation.json)
 
 **Default token IDs, `lmcache_driven` on one Ali H200.** The final interleaved comparison beat Python and #75 on 108/108 reported metrics each. GPU-ready p50 dropped 19.54–40.39% vs Python and 20.25–44.06% vs #75. Throughput rose 19.44–46.80% and 21.63–51.57% respectively. All 24 paired GPU-ready p50 comparisons against Python favored #79. This is the synchronized warm-hit path with actual GPU writes and model-shaped KV data. Inference and production traffic mixes remain unmeasured.

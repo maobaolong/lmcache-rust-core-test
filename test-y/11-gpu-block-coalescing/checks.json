@@ -1,0 +1,92 @@
+{
+  "pre-paired": {
+    "gpus": {
+      "ali-h200-26": [
+        7
+      ]
+    },
+    "reservation_id": "01a2826c-818f-7d50-aeae-bf62f78b8b2f",
+    "window": {
+      "from": "2026-12-17T05:20:16Z",
+      "to": "2026-12-17T05:22:31Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0
+  },
+  "post-paired": {
+    "gpus": {
+      "ali-h200-26": [
+        7
+      ]
+    },
+    "reservation_id": "01a2826c-818f-7d50-aeae-bf62f78b8b2f",
+    "window": {
+      "from": "2026-12-17T05:22:35Z",
+      "to": "2026-12-17T05:26:39Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0
+  },
+  "final-paired": {
+    "gpus": {
+      "ali-h200-26": [
+        7
+      ]
+    },
+    "reservation_id": "01a2826c-818f-7d50-aeae-bf62f78b8b2f",
+    "window": {
+      "from": "2026-12-17T05:22:35Z",
+      "to": "2026-12-17T05:26:39Z",
+      "final": true
+    },
+    "verdict": "clean",
+    "coverage": 1.0
+  },
+  "pre-confirm": {
+    "gpus": {
+      "ali-h200-26": [
+        7
+      ]
+    },
+    "reservation_id": "01a2826c-818f-7d50-aeae-bf62f78b8b2f",
+    "window": {
+      "from": "2026-12-17T05:24:32Z",
+      "to": "2026-12-17T05:26:47Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0
+  },
+  "post-confirm": {
+    "gpus": {
+      "ali-h200-26": [
+        7
+      ]
+    },
+    "reservation_id": "01a2826c-818f-7d50-aeae-bf62f78b8b2f",
+    "window": {
+      "from": "2026-12-17T05:26:50Z",
+      "to": "2026-12-17T05:30:35Z",
+      "final": false
+    },
+    "verdict": "clean",
+    "coverage": 1.0
+  },
+  "final-confirm": {
+    "gpus": {
+      "ali-h200-26": [
+        7
+      ]
+    },
+    "reservation_id": "01a2826c-818f-7d50-aeae-bf62f78b8b2f",
+    "window": {
+      "from": "2026-12-17T05:26:50Z",
+      "to": "2026-12-17T05:30:35Z",
+      "final": true
+    },
+    "verdict": "clean",
+    "coverage": 1.0
+  }
+}
