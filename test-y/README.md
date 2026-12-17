@@ -1,4 +1,8 @@
-# Y series · CPU acceptance on yotta-26
+# Y series · CPU validation
+
+[LMCache-driven RPC · Ali H200 host, CPU only](07-lmcache-driven/) · #75 vs #76 and Python. Token requests used lists. Client hashes enabled native batch reads with compatible subscriber settings. Keep #75 as the Core baseline.
+
+## Yotta-26
 
 [y-step9 (line1) · Server read optimization](05-y-step9/) · **PASS** vs #75. Across 162 checks, 74 improved, 88 regressed, worst -8.21%. [Full Server](05-y-step9/findings.md) reduced warm read p50 by 3.91%, 13.72% and 16.01% at 4, 128 and 512 chunks. [Stage gates](05-y-step9/gates.md) · [Long-tail checks](05-y-step9/workers.md) · [Replay](05-y-step9/METHOD.md).
 
